@@ -167,3 +167,79 @@ no unverified or out-of-date facts.
   to the main product") is right but could be clearer for owners: "if each
   colour or size has its own address, make sure Google can see they belong
   to one product".
+
+## Round 2 (2026-11-30)
+
+Re-checked the revised draft in full (diffed against the round 1 version,
+commit `9376043`).
+
+- Sanity check: 2,330 words, 6 FAQs, images B10-1 to B10-3. No PROBLEM lines
+  (missing image files only, expected).
+- Required changes:
+  1. Cookie paragraph: done. It links the ICO guidance on storage and
+     access technologies. I re-opened that page and its "About this
+     guidance", "What are the exceptions?" and online advertising pages.
+     They confirm the April 2026 update finalised the guidance, the basket
+     (strictly necessary) exception, the statistical purposes and
+     appearance exceptions with "clear and comprehensive information" and
+     "a simple and free means to object", and that online advertising
+     "requires consent". Every claim in the paragraph is supported.
+  2. Cookie FAQ: done (68 words, within 40 to 70). Accurate.
+  3. "More than a quarter of retail spending": done. Matches ONS (29.3% in
+     October 2026, 27.5% for 2025).
+  4. GOV.UK online-selling page: linked in the body and split into its own
+     `sources` entry. Re-opened (200). It supports the pay-now button, order
+     steps, error correction, email, VAT number, consent for extras,
+     storable terms and confirmation. The distance-selling entry now
+     includes "prison", which matches the page.
+  5. Platform-change FAQ: done ("this keeps the value your old pages have
+     built up").
+  6. Word count: 2,330, within limits.
+- Suggestions taken: the CMA sentence is reworded (accurate, matches the
+  guide published 4 April 2025); the seoDescription is 151 characters and
+  more clickable; step 4 is clearer; "ecommerce SEO" links to
+  `/services/seo/`.
+- Kama Health India link dropped and both `/get-a-quote/` links kept:
+  **accepted.** It is the right call. The hard rule (every mention of
+  Nirman's services ends in "Get a quote") outranks a proof link. The Kama
+  figures and period are still exact and still presented as an Indian
+  store. Badowl and Khadi Organique stay linked, so the proof is
+  verifiable. Internal links are 7 unique, all existing routes:
+  `/services/seo/`, `/work/seo/badowl/`, `/work/seo/khadi-organique/`,
+  `/get-a-quote/`, `/tools/seo-audit/`, `/services/websites/`,
+  `/nirman-crm/`.
+- Nothing new broke:
+  - Question-heading answers are still 54 to 59 words; FAQs are 53 to 68.
+  - No em or en dashes, banned words or American spellings.
+  - No prices, and the CTAs are correct.
+  - There are 7 external links in the body (limit 8). Every statistic and
+    legal claim is linked in the body.
+  - The image brief is unchanged and still valid.
+
+### Scores (round 2)
+
+- Search intent and coverage vs UK top 3: 21 / 25
+- On-page SEO: 18 / 20
+- AEO: 15 / 15
+- GEO: 14 / 15
+- Writing quality and voice: 9 / 10
+- Conversion: 10 / 10
+- Image brief: 5 / 5
+
+**Total: 92 / 100**
+
+Verdict: PASS
+
+### Remaining required changes
+
+None.
+
+### Suggestions (round 2, optional)
+
+- Front matter only (not published): the ICO `supports` note says
+  "finalised 29 April 2026". The ICO page says only "April 2026 update". Make
+  it "finalised April 2026" so the record states only what was verified.
+- The coverage suggestions from round 1 still stand, each only with a
+  linked, verified source: SCA / 3D Secure, the Equality Act 2010 with
+  WCAG 2.2 AA, and a short "How to choose an ecommerce web designer" H3.
+  There is room within 2,400 words.
