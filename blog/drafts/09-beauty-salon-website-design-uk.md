@@ -10,11 +10,11 @@ seoDescription: "Beauty salon website design for UK salons and aesthetics clinic
 mainImage: { id: "B09-1", alt: "A beautician in a bright UK high street salon shows a client the salon's booking page on a mobile phone." }
 faq:
   - q: "Should I show prices on my salon website?"
-    a: "Yes, for most treatments. Clients compare salons on their phones before they call, and a menu with prices and durations answers the first question they would ask. Use \"from\" prices where the final cost depends on hair length or a consultation. Aesthetics clinics may list prices, but the ASA warns that a price list must not include product claims or push a medicine on price."
+    a: "Yes, for most treatments. Clients compare salons on their phones, and a menu with prices and durations answers their first question. Use \"from\" prices where the cost depends on hair length or a consultation. Clinics must keep prescription-only medicines off the homepage, and the ASA says a price list must not include product claims or push a medicine on price, so avoid money-off offers on anti-wrinkle treatment."
   - q: "Can I put client photos from social media on my website?"
     a: "Only photos you took, or have the rights to, of clients who agreed to their picture being used. Ask each client in writing and keep the record. Use the images themselves rather than embedded posts with platform logos. For aesthetics, check the ASA rules first: before-and-after pictures of Botox treatments are not allowed, and others must show genuine results."
   - q: "Can an aesthetics clinic mention Botox anywhere on its website?"
-    a: "Not on the homepage, in logos, testimonials, hover text or sponsored ads, says the ASA. Clinic websites may give balanced, factual information about a prescription-only treatment, but only as a possible option after a consultation, on inner pages. Lead with the consultation, for example \"a consultation for the treatment of lines and wrinkles\", and let the prescriber decide on treatment face to face."
+    a: "Not on the homepage or its small print, in logos, testimonials, hover text or sponsored ads, says the ASA. Clinic websites may give balanced, factual information about a prescription-only treatment, but only as a possible option after a consultation, on inner pages a casual visitor does not reach with ease. Lead with \"a consultation for the treatment of lines and wrinkles\" and let the prescriber decide face to face."
   - q: "Is Wix or Squarespace good enough for a salon website?"
     a: "They can be, for a new salon with a short menu that needs a simple site quickly. The limits show later: pages that can be slow on mobile, less control over how each treatment page is built for search, and templates that look like many other salons. A custom site makes sense once you rely on Google for new clients or run more than one location."
   - q: "Do I need a separate website for each salon location?"
@@ -29,7 +29,9 @@ sources:
   - url: "https://www.asa.org.uk/news/new-targeting-rules-for-cosmetic-interventions-advertising-come-into-force-today.html"
     supports: "CAP Code rule 12.25: marketing communications for cosmetic interventions must not be directed at those aged below 18; in force from 25 May 2022; covers surgical and non-surgical procedures."
   - url: "https://www.asa.org.uk/news/cosmetic-interventions-and-the-cap-code.html"
-    supports: "Before-and-after images for cosmetic interventions must accurately reflect genuine results; retouching must not enhance the area the treatment relates to; 'anti-wrinkle injections' is an indirect reference to a prescription-only medicine."
+    supports: "Before-and-after images for cosmetic interventions must accurately reflect genuine results; retouching must not enhance the area the treatment relates to; 'anti-wrinkle injections' is an indirect reference to a prescription-only medicine.; rule 12.25 applies to marketers' own websites, social media and influencer marketing; no placement in media aimed at under-18s or where 25% or more of the audience is under 18."
+  - url: "https://www.asa.org.uk/news/botox-frequently-asked-questions-faqs.html"
+    supports: "A Botox price on the homepage or a direct 'Prices' link is unlikely to be acceptable; price promotions such as money off are unlikely to be acceptable even on your own website."
   - url: "https://www.asa.org.uk/advice-and-resources/bespoke-copy-advice.html"
     supports: "The CAP Copy Advice team offers free (standard) and paid advice on non-broadcast advertising copy."
   - url: "https://www.gov.uk/government/consultations/restrictions-on-the-performance-of-high-risk-cosmetic-and-wellbeing-procedures-in-england"
@@ -38,8 +40,8 @@ sources:
     supports: "Government will continue to develop local authority licensing for lower-risk procedures; further consultations and Parliamentary debate before implementation (response updated 7 August 2025)."
   - url: "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/lawful-basis/special-category-data/what-is-special-category-data/"
     supports: "Data concerning health is special category data under the UK GDPR and must be identified and handled carefully."
-  - url: "https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guide-to-pecr/cookies-and-similar-technologies/"
-    supports: "Websites must tell people about cookies and get consent, with an exception for cookies essential to a service the user requested."
+  - url: "https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guidance-on-the-use-of-storage-and-access-technologies/"
+    supports: "Current ICO guidance after the Data (Use and Access) Act 2025: strictly necessary, statistical (analytics) and appearance exceptions; the last two need clear information and a simple, free means of objecting; other uses, such as advertising, need consent."
   - url: "https://www.nhbf.co.uk/documents/nhbf-faqs-allergy-alert-testing-protocols/factsheet-faqs-allergy-alert-testing-protocols-2025.pdf"
     supports: "NHBF: allergy alert tests should be done at least 48 hours before the service."
   - url: "https://support.google.com/business/answer/7091?hl=en-GB"
@@ -58,9 +60,9 @@ This guide covers what a salon website should include, how online booking should
 
 Yes, if you want new clients to choose you rather than the salon listed next to you. A booking marketplace is built to show a client several salons; your website shows only yours. It is also the page your Google Business Profile can point to, and the one place where you control the words, photos and policies.
 
-Booking apps such as Fresha, Treatwell and Booksy are good at running a diary, and most salons should keep using one. The question is where the client starts. A woman searching "balayage Harrogate" at 10 pm sees a map, a few Business Profiles and some websites. If your profile sends her to a marketplace page, she lands on a page designed to offer her alternatives.
+Booking apps such as Fresha, Treatwell and Booksy are good at running a diary, and most salons should keep using one. The question is where the client starts. A client searching "balayage Harrogate" at 10 pm, or "skin fade Croydon" on a lunch break, sees a map, a few Business Profiles and some websites. If your profile sends them to a marketplace page, they land on a page designed to offer alternatives.
 
-Your own site fixes that by putting your booking tool inside your brand. Most salon software gives you a widget or a booking link to embed, so the diary stays in the app and the shop window stays yours. You decide what a client reads first, and you build pages that rank for your name and your treatments for years, whichever app you use next.
+Your own site fixes that by putting your booking tool inside your brand. Most salon software gives you a widget or a booking link to embed, so the diary stays in the app and the shop window stays yours. And the pages you build keep ranking, whichever app you use next.
 
 ## What should a salon website include?
 
@@ -72,7 +74,7 @@ Group treatments the way clients think: hair, brows and lashes, nails, facials, 
 
 ### Booking that never makes a client hunt
 
-Put a "Book now" button in the header of every page and repeat it under each treatment. On a mobile phone it should stay within reach of the thumb as she scrolls. If you take consultations, for a colour correction or a first aesthetics appointment, give them their own button so nobody books a treatment by mistake.
+Put a "Book now" button in the header of every page and repeat it under each treatment. On a mobile phone it should stay within reach of the thumb while scrolling. If you take consultations, for a colour correction or a first aesthetics appointment, give them their own button so nobody books a treatment by mistake.
 
 ### Photos of your own work
 
@@ -84,13 +86,13 @@ Many clients book a person, not a salon. A short profile for each stylist or the
 
 ### Policies that prevent no-shows and disputes
 
-State your deposit, cancellation and late-arrival rules in plain words before the client pays. Explain the skin test for colour and tints: the National Hair & Beauty Federation's [allergy alert testing factsheet](https://www.nhbf.co.uk/documents/nhbf-faqs-allergy-alert-testing-protocols/factsheet-faqs-allergy-alert-testing-protocols-2025.pdf) says the test should be done at least 48 hours before the service. Saying so on the site saves an awkward phone call on the day.
+State your deposit, cancellation and late-arrival rules in plain words before the client pays. Explain the skin test for colour and tints: the National Hair & Beauty Federation's [allergy alert testing factsheet](https://www.nhbf.co.uk/documents/nhbf-faqs-allergy-alert-testing-protocols/factsheet-faqs-allergy-alert-testing-protocols-2025.pdf) says the test should be done at least 48 hours before the service.
 
-This is the work we do at Nirman: we design and build salon and clinic websites around the treatment menu and the booking button, connect the booking software you already use, and write treatment pages that bring in local searches. See our [website design service](/services/websites/), then [Get a quote](/get-a-quote/).
+This is the work we do at Nirman: we design and build salon and clinic websites around the treatment menu and the booking button, connect the booking software you already use, and write treatment pages that bring in local searches. See our [website design service](/services/websites/) and [websites we have built](/work/websites/), then [Get a quote](/get-a-quote/).
 
 ## How should online booking work on a salon website?
 
-A salon website with online booking should take a client from treatment to confirmed appointment in about a minute, on a mobile phone, without making her create an account first. She chooses the treatment, the person and the time; the system flags any skin test or consultation, takes a deposit if you use one and confirms at once.
+A salon website with online booking should take a client from treatment to confirmed appointment in about a minute, on a mobile phone, without an account to create first. The client chooses the treatment, the person and the time; the system flags any skin test or consultation, takes a deposit if you use one and confirms at once.
 
 The order matters. Clients think treatment first, then person, then time, so build the flow that way:
 
@@ -102,9 +104,9 @@ The order matters. Clients think treatment first, then person, then time, so bui
 6. Pay a deposit, if your policy asks for one.
 7. Get a confirmation at once and a reminder a day or two before.
 
-Each trade bends this a little. A hair salon needs the tool to handle long colour appointments with processing time, so one stylist can start a second client while a colour develops. A beauty salon selling courses of treatments needs packages and repeat bookings. An aesthetics clinic should book a consultation, not an injectable treatment, for a new client, for reasons the next section explains.
+A hair salon needs the tool to handle long colour appointments with processing time, so one stylist can start a second client while a colour develops. A beauty salon selling courses of treatments needs packages and repeat bookings. An aesthetics clinic should book a consultation, not an injectable treatment, for a new client, for reasons the next section explains.
 
-![A mobile phone booking flow in four steps: choose a treatment, choose a therapist, pick a time, confirm with a deposit.](B09-2 "Treatment, person, time, confirm: the order clients think in.")
+![A mobile phone booking flow in four stages: choose a treatment, choose a therapist, pick a time, confirm with a deposit.](B09-2 "The seven steps in four stages: treatment, person, time, confirm.")
 
 ## What are the advertising rules for aesthetics clinic websites?
 
@@ -117,8 +119,10 @@ The rules come from the Advertising Standards Authority (ASA) and the Committee 
 The ASA's [guidance on botulinum toxin products](https://www.asa.org.uk/advice-online/beauty-and-cosmetics-botulinum-toxin-products.html), last updated in October 2025, is specific:
 
 - No reference to the medicine in a sponsored ad, on the homepage, in logos, testimonials or hover text.
+- No mention in small print at the foot of the homepage, and no direct link from the homepage to a page that names the medicine.
+- No price list that makes claims or encourages a client to choose the medicine on price.
 - No nicknames or hints that imply it, such as "Beautox".
-- No before-and-after photos of Botox treatments: the ASA reads them as efficacy claims.
+- No before-and-after photos of Botox treatments: the ASA is likely to treat them as efficacy claims.
 - No endorsement by health professionals or celebrities (rule 12.18).
 - No mentions in social media hashtags, which the ASA treats as implied ads.
 
@@ -126,17 +130,17 @@ Hints count. In December 2024 the ASA upheld a complaint against Valterous Ltd: 
 
 ### What you can do
 
-Lead with the consultation. The ASA says a phrase such as "a consultation for the treatment of lines and wrinkles" is likely to be acceptable. Inner pages may give balanced, factual information about treatment options, but only as possible outcomes of that consultation. Dermal fillers are not prescription-only medicines, and the ASA says clinics may advertise them as "cosmetic fillers" or "injected fillers".
+Lead with the consultation. The ASA says a phrase such as "a consultation for the treatment of lines and wrinkles" is likely to be acceptable. Inner pages may give balanced, factual information about treatment options, but only as possible outcomes of that consultation, and the ASA says a casual visitor should not come across them with ease: link to them from the consultation page, not the main menu. Dermal fillers are not prescription-only medicines, and the ASA says clinics may advertise them as "cosmetic fillers" or "injected fillers".
 
-For every other cosmetic procedure, the ASA's note on cosmetic interventions and the CAP Code says before-and-after images must reflect genuine results, and retouching must not improve the treated area. Since 25 May 2022, CAP rule 12.25 has said that [ads for cosmetic interventions must not be directed at under-18s](https://www.asa.org.uk/news/new-targeting-rules-for-cosmetic-interventions-advertising-come-into-force-today.html), so keep teenagers out of your imagery and your targeting.
+For other cosmetic procedures, the ASA's note on [cosmetic interventions and the CAP Code](https://www.asa.org.uk/news/cosmetic-interventions-and-the-cap-code.html) says before-and-after images must reflect genuine results, and retouching must not improve the treated area. CAP rule 12.25 says ads for cosmetic interventions must not be directed at under-18s, and that includes your own website and social media: no media aimed at under-18s, or where a quarter or more of the audience is under 18. Keep teenagers out of your imagery and your targeting.
 
 :::note Check before you publish
 The CAP Copy Advice team gives free advice on standard enquiries about non-broadcast ads, including web pages. For a new clinic site, it is worth asking before launch.
 :::
 
-### Rules that are coming
+### Proposed rules for clinics
 
-On 21 October 2026 the Department of Health and Social Care [opened a consultation](https://www.gov.uk/government/consultations/restrictions-on-the-performance-of-high-risk-cosmetic-and-wellbeing-procedures-in-england) on high-risk cosmetic procedures in England. It closes on 13 January 2027. The proposals would allow procedures such as non-resorbable facial fillers, deep chemical peels, PRP and specified high-risk laser treatments only by doctors, dentists and independent prescribing nurses, midwives and pharmacists, at providers registered with the Care Quality Commission (CQC), for clients aged 18 and over. A local authority licensing scheme for lower-risk treatments is to follow.
+On 21 October 2026 the Department of Health and Social Care [opened a consultation](https://www.gov.uk/government/consultations/restrictions-on-the-performance-of-high-risk-cosmetic-and-wellbeing-procedures-in-england) on high-risk cosmetic procedures in England. It closes on 13 January 2027. The proposals would allow procedures such as non-resorbable facial fillers, deep chemical peels, PRP and specified high-risk laser treatments only by doctors, dentists and independent prescribing nurses, midwives and pharmacists, at providers registered with the Care Quality Commission (CQC), for clients aged 18 and over. The government also plans [local authority licensing for lower-risk treatments](https://www.gov.uk/government/consultations/licensing-of-non-surgical-cosmetic-procedures/outcome/the-licensing-of-non-surgical-cosmetic-procedures-in-england-consultation-response), which is likely to cover many high street salons, after further consultation and a vote in Parliament.
 
 Your website can get ahead of this. Name each practitioner, state their profession and regulator (the GMC, NMC, GDC or General Pharmaceutical Council), and show the clinic's CQC registration where you hold one.
 
@@ -146,9 +150,9 @@ Your website can get ahead of this. Name each practitioner, state their professi
 
 Treat medical history, allergies and medication as health data, which the ICO lists as [special category data](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/lawful-basis/special-category-data/what-is-special-category-data/) under the UK GDPR. Ask only what the treatment needs, collect it through a secure form rather than open email, explain in your privacy notice why you hold it, and limit which staff can see it.
 
-This matters more for clinics, where a consultation form may cover pregnancy, skin conditions and current medicines, but it applies to a salon recording a client's reaction to a skin test too. A good booking system or client record keeps this out of shared inboxes and paper folders.
+This matters more for clinics, where a consultation form may cover pregnancy, skin conditions and current medicines, but it applies to a salon recording a client's reaction to a skin test too. Good booking software keeps it out of shared inboxes.
 
-Cookies are the other half. The ICO's guidance says you must tell visitors about cookies and get their consent, with an exception for cookies essential to a service the visitor asked for, such as the booking itself. Advertising and tracking cookies need consent, so your banner should offer a clear choice.
+Cookies are the other half. Since the Data (Use and Access) Act 2025, the ICO's [guidance on cookies and similar technologies](https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guidance-on-the-use-of-storage-and-access-technologies/) lets you set strictly necessary cookies, some analytics cookies and cookies that remember display choices without consent, as long as visitors are told and can object simply and free of charge. Advertising and most tracking cookies still need consent, so your banner should offer a clear choice.
 
 ## Beauty salon SEO: how do clients find you on Google?
 
@@ -162,6 +166,8 @@ Choose the most precise category, such as hair salon, beauty salon or nail salon
 
 Clients search for treatments, not for salons: "lash extensions Leeds", "brow lamination near me", "Brazilian blow dry Bristol". Give each main treatment its own page with what happens, how long it takes, aftercare, price, a short FAQ and a booking button. Clinics should frame pages for prescription-only treatments around the consultation, as above.
 
+![The anatomy of a treatment page on a mobile phone: photo, short description, duration and price, booking button, aftercare and questions.](B09-4 "One treatment, one page, one booking button.")
+
 ### Reviews, asked for every time
 
 Google says more reviews and positive ratings can help a business's local ranking. Ask every happy client, by text or email after the visit, with a direct link. Reply to reviews, good and bad, in a calm, personal way.
@@ -172,11 +178,9 @@ Pages should load quickly on a mobile phone and pass Google's Core Web Vitals. A
 
 To see where your current site stands, run it through our free [SEO, AEO and GEO audit](/tools/seo-audit/).
 
-![The anatomy of a treatment page on a mobile phone: photo, short description, duration and price, booking button, aftercare and questions.](B09-4 "One treatment, one page, one booking button.")
-
 ## How much does a beauty salon website cost?
 
-The cost of a beauty salon website depends on how many pages and treatments it covers, whether it embeds your existing booking software or needs custom booking, who supplies photos and copy, and how many locations it serves. Aesthetics clinics add the cost of copy checked against the ASA rules. Ongoing SEO and hosting are separate.
+The cost of a beauty salon website depends on how many pages and treatments it covers, whether it embeds your existing booking software or needs custom booking, who supplies photos and copy, and how many locations it serves. Aesthetics clinics add the cost of copy checked against the ASA rules.
 
 The factors that move the figure most:
 

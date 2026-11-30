@@ -1,4 +1,4 @@
-# Image brief: 04 law-firm-website-design-uk-solicitors
+# Image brief: 04 law-firm-website-design-uk
 
 ### B04-1 Banner: Solicitor and client at a laptop
 - Use: banner at the top of the article and the share picture (cropped to 1200 x 630).

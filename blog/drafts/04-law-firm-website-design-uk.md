@@ -1,7 +1,7 @@
 ---
 title: "Law Firm Website Design: A Practical UK Guide for Solicitors"
 slug: "law-firm-website-design-uk"
-excerpt: "Good law firm website design earns a worried client's trust and makes contact easy. It must show your SRA number, live digital badge, complaints procedure and, for listed services, prices; the rest is clear pages per problem and fast replies."
+excerpt: "Law firm website design starts with the SRA basics: your SRA number, live digital badge, complaints procedure and, for listed services, prices. The rest is one clear page per problem and fast replies."
 category: "Solicitors"
 primaryKeyword: "law firm website design"
 secondaryKeywords: ["website design for solicitors", "solicitor website", "law firm SEO", "best solicitor websites", "how to get more clients for a law firm"]
@@ -52,9 +52,9 @@ This guide covers what the SRA rules say a site must show, the pages that turn v
 
 Good law firm website design starts from the client's problem, not the firm's history. A visitor arrives anxious about a divorce, a house purchase or a dismissal. They need a clear page for that problem, proof that you are qualified and regulated, an idea of cost and process, and one obvious way to contact you.
 
-Most solicitor websites fail on the same few points. The homepage talks about "excellence" and "tradition" instead of the services clients search for. Practice areas sit on one long page. The phone number hides in the footer. Price information, where the rules require it, is a PDF three clicks deep.
+Common failings are easy to spot: a homepage about "excellence" instead of the services clients search for, practice areas crammed onto one page, a phone number hidden in the footer, and price information in a PDF three clicks deep.
 
-The fix is structure. Think of the site as a set of answers, one per problem a client might have, each leading to a person and a way to contact them. Design then does its job: clean type, enough white space, photographs of your real team and offices, and a layout that works on a mobile phone held in one hand on the bus home.
+The fix is structure: one answer per client problem, each leading to a person and a way to get in touch. Then design does its job: clean type, white space, real photographs of your team, and a layout that works on a mobile phone held in one hand.
 
 ## What must a solicitor's website show under SRA rules?
 
@@ -100,11 +100,11 @@ Clients search for their problem, not your department name. "Divorce solicitor L
 
 ### People pages that show expertise
 
-Clients instruct a person, not a logo. Each profile should give the solicitor's role, admission year, specialisms, accreditations (such as Law Society accreditation schemes), and a recent photograph. It also gives you the material for the SRA rule that price pages describe the experience and qualifications of the people doing the work and their supervisors.
+Each profile should give the solicitor's role, admission year, specialisms, accreditations (such as Law Society accreditation schemes), and a recent photograph. It also gives you the material for the SRA rule that price pages describe the experience and qualifications of the people doing the work and their supervisors.
 
 ### An enquiry route that works at 9 pm
 
-Legal problems do not keep office hours: the letter from the landlord, the call from the police station, the estate agent chasing a conveyancing quote. Your site should make it easy to leave details at any hour, ask only what you need (name, contact, matter type, a short description), and tell the person exactly when they will hear back. Keep in mind that clients may share sensitive facts in a form, so explain how you use the data in your privacy notice.
+Legal problems do not keep office hours: the letter from the landlord, the call from the police station, the estate agent chasing a conveyancing quote. Let people leave details at any hour, ask only what you need (name, contact, matter type, a short description), and say when they will hear back. Clients may share sensitive facts in a form, so explain how you use the data in your privacy notice.
 
 This is the kind of site we build at Nirman: [website design](/services/websites/) built around a firm's real practice areas, with the compliance pages, enquiry forms and search foundations in place from day one. [Get a quote](/get-a-quote/).
 
@@ -118,7 +118,7 @@ Law firms get more clients online by being found for the problems clients search
 
 ### Law firm SEO starts with local search
 
-Most legal searches have a place in them, stated or implied. Google's [Business Profile guidelines](https://support.google.com/business/answer/3038177?hl=en-GB) treat lawyers as "individual practitioners": a public-facing solicitor who can be contacted at the verified office may have their own profile, but should not create several profiles to cover each specialism. Keep one accurate profile per office, choose the right categories, add real photographs, and ask satisfied clients for reviews.
+Clients often want a solicitor near them, so local results matter. Google's [Business Profile guidelines](https://support.google.com/business/answer/3038177?hl=en-GB) treat lawyers as "individual practitioners": a public-facing solicitor who can be contacted at the verified office may have their own profile, but should not create several profiles to cover each specialism. Keep one accurate profile per office, choose the right categories, add real photographs, and ask satisfied clients for reviews.
 
 ### Expertise matters more in law
 
@@ -136,7 +136,7 @@ Want to see how your current site measures up? Run it through our [free SEO, AEO
 
 ### Follow up every enquiry
 
-A website that produces enquiries nobody answers until next week wastes the work that won them. Agree who replies to each matter type and how fast, send an immediate acknowledgement, and track every enquiry to an outcome. If you already run ads, a well-built landing page per service will make that spend work harder too.
+A website that produces enquiries nobody answers until next week wastes the work that won them. Agree who replies to each matter type and how fast, acknowledge every enquiry at once, and track each one to an outcome.
 
 ![An illustration of the path from a Google search to a practice area page, an enquiry form and a reply from the firm.](B04-3 "Each step from search to instruction is a place to win or lose a client.")
 

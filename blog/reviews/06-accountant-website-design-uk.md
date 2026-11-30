@@ -80,3 +80,66 @@ After these changes the body is still under 2,400 words (about +110 words).
 - "A single page listing twelve services ranks for none of them" is absolute. "rarely ranks for any of them" is safer.
 - B06-2 alt text omits the legal page that the prompt draws; add "and a legal information page".
 - Remove the ICAEW member-logos entry from `sources` if change 9 removes the claim it supports, or keep it as background; either is fine.
+
+## Round 2
+
+Reviewed: 2026-11-30 (revised draft and image brief).
+
+### Checks run
+
+- `tools/blog/sanity_import.py check`: 2,371 words, 7 FAQs, images B06-1 to B06-3. No PROBLEM lines (only the expected missing image files). Body under the 2,400 ceiling. The `:::note` block is plain text (no links or formatting).
+- Lengths: title 54 (was 64), seoTitle 47, seoDescription 151, excerpt 203, slug unchanged.
+- Answers under question H2s: 59, 58, 55, 55, 55, 50, 56 words. FAQ answers: 58, 60, 62, 63, 58, 55, 56 words (all within 40 to 70).
+- External links in the body: 8 (the maximum). Internal links: 6, all routes exist.
+- No em or en dashes, no banned words, no leftovers of the round 1 problem text.
+- Re-opened: the ICO "What are the exceptions?" page (200; statistical purposes exception and "a simple means of objecting, free of charge" confirmed), the new MTD guidance URL (200), the ACCA logo page (200), the new AAT page (200; "AAT licensed members offer a broad range of accountancy and bookkeeping services", with the directory), and Google help 7091 (200; prominence wording now matches).
+- Image brief: B06-2 alt text now includes the legal information page and matches the draft.
+
+### Required changes from round 1
+
+1. Cookies, body: done, linked to the ICO exceptions page. Correct.
+2. Cookies, FAQ: done (63 words). Correct.
+3. Cookies, checklist: done.
+4. Cookies, sources: done.
+5. HMRC line: done.
+6. MTD link removed, guidance URL updated in sources: done.
+7. ACCA linked in the body: done.
+8. AAT link fixed in body and sources: done.
+9. ICAEW logo FAQ generalised: done.
+10. Google prominence wording: done.
+11. "Ask every client" with the Google policy line: done.
+12. Track-record lines: both fixed ("we design [websites]", "Nirman would design and build").
+13. Accessibility: done (WCAG 2.2 AA sentence; checklist "Fast, accessible mobile pages"). Shorter than suggested, still fine.
+14. Publicity rules sentence: done.
+15. Clichés: both replaced.
+
+### New content checked
+
+- Title "Accountant Website Design UK: What Your Practice Needs": keyword first, 54 characters. Good.
+- New FAQ "Should my accountancy website have a client portal?": a real question, does not repeat an H2, no prices, no unverifiable figure. Good.
+- Secondary keywords now used as phrases ("accounting firm website design", "chartered accountant website design").
+
+### Scores (round 2)
+
+- Search intent and coverage: 23/25
+- On-page SEO: 19/20
+- AEO: 15/15
+- GEO: 14/15
+- Writing quality and voice: 9/10
+- Conversion: 9/10
+- Image brief: 5/5
+
+**Total: 94/100**
+
+Hard rules: none broken. All statistics and legal claims are linked in the body and checked against their sources.
+
+Verdict: PASS
+
+### Required changes
+
+None.
+
+### Suggestions (optional)
+
+- "Membership badges build trust, and chartered accountant website design has to follow their rules." reads a little forced for the keyword. "Membership badges build trust, but chartered accountant website design has to follow the bodies' rules." is smoother.
+- The ICAEW member-logos entry in `sources` no longer supports a specific claim; it can stay as background or be removed.
