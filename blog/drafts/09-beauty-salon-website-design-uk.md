@@ -54,7 +54,7 @@ sources:
 
 Beauty salon website design has one job: to turn a search on a mobile phone into a booked appointment. A site that does it shows your treatments with durations and prices, lets a client book in a few taps, and proves your skill with your own photos and reviews. An aesthetics clinic's site must also follow the UK advertising rules on Botox and before-and-after pictures.
 
-This guide covers what a salon website should include, how online booking should work, the rules for aesthetics clinics, how clients find you on Google and what drives the cost. It applies to hair salons, beauty salons, nail and lash studios, barbers and clinics alike.
+This guide covers what a salon website should include, how online booking should work, the rules for aesthetics clinics, how clients find you on Google and what drives the cost.
 
 ## Do you need a website if you already use a booking app?
 
@@ -78,7 +78,7 @@ Put a "Book now" button in the header of every page and repeat it under each tre
 
 ### Photos of your own work
 
-Clients book on what they see. Use your own photographs of finished work in good daylight, your real treatment rooms and your real team. A stock model with a towel on her head tells a client nothing about you. Good hair salon website design puts colour work up front, because colour is where clients most want proof. Aesthetics clinics have stricter rules on photos, covered below.
+Clients book on what they see. Use your own photographs of finished work in good daylight, your real treatment rooms and your real team. Good hair salon website design puts colour work up front, because colour is where clients most want proof. Aesthetics clinics have stricter rules on photos, covered below.
 
 ### The people, their training and your reviews
 
@@ -112,7 +112,7 @@ A hair salon needs the tool to handle long colour appointments with processing t
 
 Botulinum toxin, sold as Botox, Azzalure and other brands, is a prescription-only medicine, and CAP Code rule 12.12 bars advertising it to the public. That includes your website. You may promote a consultation for lines and wrinkles, but not the medicine by name or by hint, and no ad for a cosmetic treatment may be aimed at under-18s.
 
-The rules come from the Advertising Standards Authority (ASA) and the Committee of Advertising Practice (CAP), which writes the code. They apply to websites, social media posts, paid ads and influencers. An aesthetics clinic website design that ignores them can be the subject of an upheld ASA ruling, published with the clinic's name.
+The Advertising Standards Authority (ASA) enforces the CAP Code on websites, social media posts, paid ads and influencers. An aesthetics clinic website design that ignores them can be the subject of an upheld ASA ruling, published with the clinic's name.
 
 ### What you cannot say
 
@@ -150,7 +150,7 @@ Your website can get ahead of this. Name each practitioner, state their professi
 
 Treat medical history, allergies and medication as health data, which the ICO lists as [special category data](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/lawful-basis/special-category-data/what-is-special-category-data/) under the UK GDPR. Ask only what the treatment needs, collect it through a secure form rather than open email, explain in your privacy notice why you hold it, and limit which staff can see it.
 
-This matters more for clinics, where a consultation form may cover pregnancy, skin conditions and current medicines, but it applies to a salon recording a client's reaction to a skin test too. Good booking software keeps it out of shared inboxes.
+Clinic forms may cover pregnancy, skin conditions and medicines, and a salon's skin test records count too. Good booking software keeps it out of shared inboxes.
 
 Cookies are the other half. Since the Data (Use and Access) Act 2025, the ICO's [guidance on cookies and similar technologies](https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guidance-on-the-use-of-storage-and-access-technologies/) lets you set strictly necessary cookies, some analytics cookies and cookies that remember display choices without consent, as long as visitors are told and can object simply and free of charge. Advertising and most tracking cookies still need consent, so your banner should offer a clear choice.
 
