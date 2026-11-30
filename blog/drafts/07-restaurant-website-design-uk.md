@@ -1,5 +1,5 @@
 ---
-title: "Restaurant website design: a UK guide to menus, bookings and orders"
+title: "Restaurant website design UK: menus, bookings and orders"
 slug: "restaurant-website-design-uk"
 excerpt: "Good restaurant website design puts the menu, opening hours, bookings and direct ordering one tap away on a phone. In the UK it must also show allergen information before an online order is placed."
 category: "Restaurants"
@@ -23,9 +23,7 @@ faq:
     a: "It can help. Google says local results depend mainly on relevance, distance and prominence, and that prominence draws on information such as how many websites link to a business and how many reviews it has. A clear website, linked from your Business Profile, makes your details consistent and gives other sites something to link to."
 sources:
   - url: "https://www.gov.uk/government/publications/allergen-guidance-for-food-businesses/allergen-guidance-for-food-businesses"
-    supports: "The 14 allergens; restaurants and takeaways must give allergen information for every non-prepacked item that contains them; for food sold online or by phone, allergen information must be given before the purchase is completed and when the food is delivered; local authorities enforce, with improvement notices and possible prosecution."
-  - url: "https://www.gov.uk/government/publications/introduction-to-allergen-labelling-for-ppds-food/introduction-to-allergen-labelling-for-ppds-food"
-    supports: "Natasha's Law: prepacked for direct sale (PPDS) food, such as sandwiches made and sold on the premises, needs a label with the name of the food and a full ingredients list with allergens emphasised, from 1 October 2021; PPDS food sold online follows the distance-selling rule instead."
+    supports: "The 14 allergens; restaurants and takeaways must give allergen information for every non-prepacked item that contains them; for food sold online or by phone, allergen information must be given before the purchase is completed and when the food is delivered; local authorities enforce, with improvement notices and possible prosecution; PPDS food needs a label with a full ingredients list and allergens emphasised."
   - url: "https://www.gov.uk/government/publications/food-hygiene-rating-scheme-fhrs-guidance-for-businesses/food-hygiene-rating-scheme-fhrs-guidance-for-businesses"
     supports: "Rating scale 5 to 0; display is voluntary in England and a legal duty in Wales and Northern Ireland; Welsh takeaway menus and leaflets must carry a bilingual statement; the FSA encourages businesses to display ratings on their website."
   - url: "https://www.foodstandards.gov.scot/business-guidance/running-a-food-business/hygiene-ratings-and-awards/food-hygiene-information-scheme-business-guidance"
@@ -77,7 +75,7 @@ A restaurant website should have a text menu with dietary and allergen markers, 
 
 ### A menu people can read on a phone
 
-Publish the menu as a web page, not a PDF or a photo. Text loads faster, works with screen readers, and gives Google words to match against searches like "gluten-free pizza Bristol". Each dish needs a name, a one- or two-line description, a price and clear dietary tags (vegetarian, vegan, gluten-free, contains nuts). Update it the day a dish changes. Google's documentation on local business structured data even uses a restaurant as its example, with a property that points to your menu page.
+Publish the menu as a web page, not a PDF or a photo. Text loads faster, works with screen readers, and gives Google words to match against searches like "gluten-free pizza Bristol". Each dish needs a name, a one- or two-line description, a price and clear dietary tags (vegetarian, vegan, gluten-free, contains nuts). Update it the day a dish changes. [Google's documentation on local business structured data](https://developers.google.com/search/docs/appearance/structured-data/local-business) uses a restaurant as its example, with a property that points to your menu page.
 
 ### Booking, ordering and calling in one tap
 
@@ -91,31 +89,27 @@ Show today's opening hours and whether you are open now. Update bank holidays, C
 
 Use real photographs of your dishes and your dining room, taken in good light. Add a short story: who cooks, where the recipes come from, what you are proud of. This is what separates you from the ten other places on the map.
 
-We built exactly this for [Guru's Indian Cuisine](/work/websites/gurus-indian-cuisine/), a family-run Indian restaurant in Coffs Harbour, Australia. View menu, Order now and Book a table sit side by side on the first screen, a note says whether the kitchen is open and when it next opens, dishes carry gluten-free, dairy-free and nut-free tags, and on a phone a bar with Call, Order, Book and Directions stays at the bottom of the screen. This is the work we do at Nirman: [restaurant websites](/services/websites/) designed around the three things a diner wants to do. If you would like one, [Get a quote](/get-a-quote/).
+We built this for [Guru's Indian Cuisine](/work/websites/gurus-indian-cuisine/), a family-run Indian restaurant in Coffs Harbour, Australia. View menu, Order now and Book a table sit side by side on the first screen, a note says whether the kitchen is open and when it next opens, dishes carry gluten-free, dairy-free and nut-free tags, and on a phone a bar with Call, Order, Book and Directions stays at the bottom of the screen. This is the work we do at Nirman: [restaurant websites](/services/websites/) designed around the three things a diner wants to do. If you would like one, [Get a quote](/get-a-quote/).
 
 ![A mobile phone showing a restaurant website with a menu and a fixed bar of four buttons at the bottom of the screen.](B07-3 "Call, Book, Order and Directions, always one tap away.")
 
 ## What UK rules apply to a restaurant website?
 
-The main rules are about allergens. If you sell food online or by phone, you must give allergen information before the order is completed and again when the food is delivered. Food hygiene ratings, calorie labelling for large businesses, and UK GDPR for booking and order data also affect what your site shows.
+The main rules are about allergens. If you sell food online or by phone, you must give allergen information before the order is completed and again when the food is delivered. Food hygiene ratings and, for large businesses, calorie labelling also affect what your site shows.
 
 ### Allergens: the 14 and the two moments
 
-The Food Standards Agency's [allergen guidance for food businesses](https://www.gov.uk/government/publications/allergen-guidance-for-food-businesses/allergen-guidance-for-food-businesses) says restaurants and takeaways must give allergen information for every non-prepacked dish that contains any of the 14 allergens, which include celery, cereals containing gluten, crustaceans, eggs, fish, milk, mustard, tree nuts, peanuts, sesame and soya. For distance selling, that information must be available at two moments: before the purchase is completed (on the website or menu, or by phone) and when the food arrives (a sticker or enclosed menu, for example). The FSA advises giving it in writing at both stages. Local authorities enforce the rules: ignoring their advice can lead to an improvement notice, and in some cases prosecution.
+The Food Standards Agency's [allergen guidance for food businesses](https://www.gov.uk/government/publications/allergen-guidance-for-food-businesses/allergen-guidance-for-food-businesses) says restaurants and takeaways must give allergen information for every non-prepacked dish that contains any of the 14 allergens, such as celery, cereals containing gluten, crustaceans, eggs, fish, milk, mustard, tree nuts, peanuts, sesame and soya. For distance selling, that information must be available at two moments: before the purchase is completed (on the website or menu, or by phone) and when the food arrives (a sticker or enclosed menu, for example). The FSA advises giving it in writing at both stages. Local authorities enforce the rules: ignoring their advice can lead to an improvement notice, and in some cases prosecution.
 
-For a website, that means an allergen marker or statement on each dish, a link to your full allergen information, and a line asking guests to tell you about allergies. If your café packs sandwiches or salads on the premises to sell from the counter, Natasha's Law applies: since 1 October 2021 that prepacked-for-direct-sale food needs a label with a full ingredients list and the allergens emphasised.
+For a website, that means an allergen marker or statement on each dish, a link to your full allergen information, and a line asking guests to tell you about allergies. If your café packs sandwiches or salads on the premises to sell from the counter, Natasha's Law applies: the same FSA guidance says this prepacked-for-direct-sale food needs a label with a full ingredients list and the allergens emphasised.
 
 ### Food hygiene ratings
 
-Under the [Food Hygiene Rating Scheme](https://www.gov.uk/government/publications/food-hygiene-rating-scheme-fhrs-guidance-for-businesses/food-hygiene-rating-scheme-fhrs-guidance-for-businesses), you are rated from 5 (very good) to 0 (urgent improvement necessary). Display at the premises is voluntary in England and a legal duty in Wales and Northern Ireland. In Wales, takeaway menus and leaflets that let people order without visiting must carry a bilingual statement pointing to the ratings website; if you trade in Wales and take orders online, ask your local authority whether your online menu needs it too. The FSA encourages every business to show its rating online too. Scotland runs a separate scheme with a Pass or Improvement Required result. If you hold a 5, put it on your site.
+Under the [Food Hygiene Rating Scheme](https://www.gov.uk/government/publications/food-hygiene-rating-scheme-fhrs-guidance-for-businesses/food-hygiene-rating-scheme-fhrs-guidance-for-businesses), you are rated from 5 (very good) to 0 (urgent improvement necessary). Display at the premises is voluntary in England and a legal duty in Wales and Northern Ireland. In Wales, takeaway menus and leaflets that let people order without visiting must carry a bilingual statement pointing to the ratings website; if you trade in Wales and take orders online, ask your local authority whether your online menu needs it too. The FSA encourages every business to show its rating online too. Scotland runs a separate scheme, the [Food Hygiene Information Scheme](https://www.foodstandards.gov.scot/business-guidance/running-a-food-business/hygiene-ratings-and-awards/food-hygiene-information-scheme-business-guidance), with a Pass or Improvement Required result. If you hold a 5, put it on your site.
 
 ### Calorie labelling for larger businesses
 
 In England, food businesses with 250 or more employees have had to show calories since 6 April 2022, and [the calorie labelling guidance](https://www.gov.uk/government/publications/calorie-labelling-in-the-out-of-home-sector/calorie-labelling-in-the-out-of-home-sector-implementation-guidance) says this includes menus on websites and apps. Each item needs its kcal and portion size, with the statement that adults need around 2000 kcal a day. Smaller restaurants are not required to, but the government encourages them to do so voluntarily.
-
-### Data and cookies
-
-Booking and ordering forms collect names, phone numbers and sometimes dietary or health details. Under UK GDPR you need a clear privacy notice that says what you collect, why and how long you keep it. Ask only for what you need, and keep any marketing opt-in separate from the booking itself.
 
 ## How does restaurant SEO work?
 
@@ -133,7 +127,7 @@ If you want to see how your own site does on these points, run it through our fr
 
 ## Café website design and takeaways: what changes?
 
-The same principles apply, but the main job of the site changes with the business.
+The same principles apply, but the main job of the site changes. A café site wins the morning decision with hours, the breakfast menu and directions. A takeaway site is a shop that must make ordering fast and show allergens before checkout. A restaurant with private dining needs a page that turns party enquiries into bookings.
 
 ### Cafés
 
@@ -181,7 +175,7 @@ The main cost factors are:
 - Book and Order buttons on every screen.
 - Real photographs of the food and the room.
 - Food hygiene rating, if it is one you are proud of.
-- A privacy notice for booking and order data.
+- A privacy page explaining what you do with booking and order data.
 - Restaurant structured data with a link to the menu.
 - Pages that load quickly on a phone.
 - A link to the site from your Google Business Profile.
@@ -190,4 +184,4 @@ The main cost factors are:
 
 At Nirman we design and build restaurant websites that do three things well: show the menu, take the booking and take the order. We build in allergen information, opening hours you can update yourself, and the local SEO that puts you on the map. You can see the restaurant website we built for [Guru's Indian Cuisine](/work/websites/gurus-indian-cuisine/) in our work. To see where your current site stands, try the free [SEO, AEO and GEO audit](/tools/seo-audit/). When you are ready, [Get a quote](/get-a-quote/).
 
-If private dining, catering or event enquiries slip through the cracks, Nirman CRM brings website forms, WhatsApp, email and calls into one inbox, sends an instant first reply and reminds you to follow up. [Book a demo](/nirman-crm/).
+If private dining, catering or event enquiries go unanswered, Nirman CRM brings website forms, WhatsApp, email and calls into one inbox, sends an instant first reply and reminds you to follow up. [Book a demo](/nirman-crm/).

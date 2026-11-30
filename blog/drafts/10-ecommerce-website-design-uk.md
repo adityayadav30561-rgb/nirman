@@ -6,7 +6,7 @@ category: "Ecommerce"
 primaryKeyword: "ecommerce website design UK"
 secondaryKeywords: ["ecommerce SEO", "Shopify store SEO", "online shop website design", "best website builder for a small online business UK"]
 seoTitle: "Ecommerce Website Design UK: Guide for Online Shops"
-seoDescription: "Ecommerce website design in the UK: what a shop site needs, the legal rules, Shopify or custom, and how to get products found on Google. A practical guide."
+seoDescription: "Ecommerce website design in the UK: what your shop site must show by law, Shopify or custom, and how to get products found on Google. With a checklist."
 mainImage: { id: "B10-1", alt: "A shop owner in a small UK studio packs an order beside a laptop showing an online store." }
 faq:
   - q: "How long does it take to build an ecommerce website?"
@@ -16,18 +16,20 @@ faq:
   - q: "Can I move my shop from Etsy or Amazon to my own website?"
     a: "Yes, and many sellers run both. Marketplaces bring buyers but own the customer relationship and take a fee on each sale. Your own website lets you keep the customer's email, build repeat sales and rank in Google under your own brand. Start by sending existing buyers to the new site with every order."
   - q: "What happens to my Google rankings if I change ecommerce platform?"
-    a: "Rankings can fall if product and category addresses change without redirects. Before you switch, list every old address that gets traffic, map each one to its new page and set up permanent (301) redirects on launch day. Then watch Search Console for errors in the weeks after. Done properly, most stores keep their positions."
+    a: "Rankings can fall if product and category addresses change without redirects. Before you switch, list every old address that gets traffic, map each one to its new page and set up permanent (301) redirects on launch day. Then watch Search Console for errors in the weeks after. Done properly, this keeps the value your old pages have built up."
   - q: "Do I need a cookie banner on my online shop?"
-    a: "Usually yes. The ICO says you must get consent before setting cookies that are not essential, such as most analytics and advertising cookies. Cookies that keep items in a basket or make payment secure are exempt. The banner must let people refuse as easily as accept, and nothing optional should load before they choose."
+    a: "Usually yes. The ICO says you need consent before setting cookies that are not essential, such as advertising cookies. Cookies that keep a basket or make payment secure are exempt, and so, since the Data (Use and Access) Act 2025, are some analytics cookies used only to improve your site, but you must explain those and let people object easily. Optional cookies must not load before visitors choose."
   - q: "Should my online shop have a blog?"
     a: "Only if you will write useful pages that buyers search for, such as size guides, care instructions or comparisons between products. These pages answer questions before people are ready to buy, and they link to the products. A blog with three posts from two years ago does more harm than none, because it signals a neglected site."
 sources:
   - url: "https://www.ons.gov.uk/businessindustryandtrade/retailindustry/timeseries/j4mc/drsi"
     supports: "Internet sales were 29.3% of all retail sales in October 2026 (released 20 November 2026); annual figures 4.9% in 2008, 28.1% in 2020, 27.5% in 2025."
   - url: "https://www.gov.uk/online-and-distance-selling-for-businesses"
-    supports: "Distance selling rules: information before an order, 14-day right to cancel, 12-month extension if not told, delivery within 30 days, exemption for goods worth £42 or less. The 'Online selling' page adds: pay-now button, steps to order, correct errors, email address, VAT number, total price and delivery cost, confirmation by email."
-  - url: "https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guide-to-pecr/cookies-and-similar-technologies/"
-    supports: "Consent needed for non-essential cookies; exemption for cookies essential to a service such as an online basket; non-essential cookies cannot be set before consent; the ICO is consulting on revised guidance."
+    supports: "Distance selling rules: business name, address and contact details, description, price including taxes, delivery costs, cancellation rights and form; 14-day right to cancel, 12-month extension if not told; delivery within 30 days; compensation, unlimited fine or prison for breaches."
+  - url: "https://www.gov.uk/online-and-distance-selling-for-businesses/online-selling"
+    supports: "Online selling rules: pay-now button, list the order steps, let customers correct errors, give email address and VAT number, total price and delivery cost, consent (tick box) for optional extras, storable terms, confirm the contract by email."
+  - url: "https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guidance-on-the-use-of-storage-and-access-technologies/"
+    supports: "ICO guidance (finalised 29 April 2026): consent needed for non-essential storage and access, not set before consent; strictly necessary exception covers remembering a shopping basket; statistical purposes and appearance exceptions (Data (Use and Access) Act 2025) require clear information and a simple, free means to object; advertising purposes always need consent."
   - url: "https://www.gov.uk/government/publications/fake-reviews/short-guide-for-businesses-publishing-consumer-reviews-and-complying-with-consumer-protection-law"
     supports: "CMA: businesses that publish reviews must take reasonable and proportionate steps to prevent and remove fake and concealed incentivised reviews, and should have a published policy prohibiting fake reviews (law changed April 2025)."
   - url: "https://developers.google.com/search/docs/specialty/ecommerce/share-your-product-data-with-google"
@@ -40,7 +42,7 @@ Good **ecommerce website design in the UK** comes down to four things: product p
 
 This guide covers what a shop site needs, the UK rules, how to choose between Shopify and a custom website, how to get an online shop found on Google, and a checklist to test your own.
 
-The stakes are clear in the official figures. According to the [Office for National Statistics](https://www.ons.gov.uk/businessindustryandtrade/retailindustry/timeseries/j4mc/drsi), internet sales were 29.3% of all retail sales in Great Britain in October 2026. In 2008 the figure was 4.9%. Nearly a third of retail spending now happens online, and for an independent shop the website is the till.
+The stakes are clear in the official figures. According to the [Office for National Statistics](https://www.ons.gov.uk/businessindustryandtrade/retailindustry/timeseries/j4mc/drsi), internet sales were 29.3% of all retail sales in Great Britain in October 2026. In 2008 the figure was 4.9%. More than a quarter of retail spending now happens online, and for an independent shop the website is the till.
 
 ## What does good ecommerce website design look like in the UK?
 
@@ -66,7 +68,7 @@ Large, unoptimised photos lose buyers before the page appears. Google's [Core We
 
 A UK online shop must show your business name, address, email and VAT number, a full description of each product, the total price including taxes, delivery costs and times, how to pay, and the customer's right to cancel within 14 days. You must confirm each order, usually by email, and deliver within 30 days unless agreed otherwise.
 
-These rules come from the Consumer Contracts Regulations, summarised in GOV.UK's guide to [online and distance selling](https://www.gov.uk/online-and-distance-selling-for-businesses). The penalties are real: GOV.UK says traders who break them can be ordered to pay compensation or face an unlimited fine. The design must carry the following:
+These rules come from the Consumer Contracts Regulations, summarised in GOV.UK's guides to [distance selling](https://www.gov.uk/online-and-distance-selling-for-businesses) and [online selling](https://www.gov.uk/online-and-distance-selling-for-businesses/online-selling). The penalties are real: GOV.UK says traders who break them can be ordered to pay compensation or face an unlimited fine. The design must carry the following:
 
 - **Who you are:** business name, address, email address, and VAT number if registered.
 - **The total price:** including all taxes, plus delivery costs or how they are worked out, before the customer orders.
@@ -75,9 +77,9 @@ These rules come from the Consumer Contracts Regulations, summarised in GOV.UK's
 - **Cancellation rights:** the 14-day right to cancel after delivery, and a standard cancellation form. If you fail to tell customers, GOV.UK says they can cancel at any time in the next 12 months.
 - **Terms they can keep:** terms and conditions the customer can save or print, and an order confirmation sent no later than delivery.
 
-Two more rules affect design. The first is cookies. The [ICO](https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guide-to-pecr/cookies-and-similar-technologies/) says you need consent before setting cookies that are not essential, and you cannot set them before the visitor agrees. Cookies that keep items in a basket are exempt. The ICO is revising this guidance, so check the current version before launch.
+Two more rules affect design. The first is cookies. The [ICO's guidance on storage and access technologies](https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guidance-on-the-use-of-storage-and-access-technologies/) says you need consent before setting cookies that are not essential, and you cannot set them before the visitor agrees. Cookies that keep items in a basket are exempt. Since the Data (Use and Access) Act 2025, some analytics cookies used only to see how your site is used, and cookies that remember display preferences, are also exempt, but you must explain them and give visitors a simple, free way to object. Advertising and tracking cookies still need consent.
 
-The second is reviews. Since April 2025, the CMA says any business that publishes customer reviews must take [reasonable and proportionate steps](https://www.gov.uk/government/publications/fake-reviews/short-guide-for-businesses-publishing-consumer-reviews-and-complying-with-consumer-protection-law) to stop and remove fake reviews and reviews that hide an incentive, and should publish a policy that bans fake reviews. A review widget on your product pages makes this your responsibility, not only the review company's.
+The second is reviews. Since the law changed in April 2025, any business that publishes customer reviews must, the CMA says, take [reasonable and proportionate steps](https://www.gov.uk/government/publications/fake-reviews/short-guide-for-businesses-publishing-consumer-reviews-and-complying-with-consumer-protection-law) to stop and remove fake reviews and reviews that hide an incentive, and should publish a policy that bans fake reviews. A review widget on your product pages makes this your responsibility, not only the review company's.
 
 :::note Accessibility
 Make the shop usable with a keyboard and a screen reader: labelled form fields, enough colour contrast and alt text on product photos. Every customer who cannot use your checkout is a sale lost to a shop they can use.
@@ -109,7 +111,7 @@ A custom shop needs someone to keep it secure and updated. Budget for that from 
 
 ### The middle path
 
-Many shops sit between the two: a hosted platform for the checkout and stock, with a custom-designed theme, or a custom front end that reads products from the platform. You keep a tested checkout and gain a site that looks like no one else's.
+Many shops sit between the two: a hosted platform for checkout and stock, with a custom-designed theme on top. You keep a tested checkout and gain a site that looks like no one else's.
 
 ![A diagram comparing a hosted shop platform with a custom-built online shop, showing what each one handles.](B10-2 "Hosted platform or custom build: who looks after what.")
 
@@ -117,12 +119,12 @@ Many shops sit between the two: a hosted platform for the checkout and stock, wi
 
 To get an online shop found on Google, build a category page for each group of products people search for, give every product a unique description and a clean address, add product structured data, submit your products through Google Merchant Center, link related pages together, and fix speed problems. Then use Search Console to see which searches bring buyers.
 
-This is ecommerce SEO, and it works best when planned into the design, not added later. The steps, in order:
+This is [ecommerce SEO](/services/seo/), and it works best when planned into the design, not added later. The steps, in order:
 
 1. **Research how buyers search.** List the phrases people use for each product group ("linen bedding", "king size linen duvet cover") and note which ones show shops, not guides.
 2. **Build category pages around those phrases.** Category pages often rank for broad searches better than single products. Give each one a short, useful introduction and a clear heading.
 3. **Write a unique description for every product.** Include the details buyers compare: size, material, fit, origin.
-4. **Give each page one clean address.** Use readable words in URLs and make sure each colour or size option has its own address that points back to the main product.
+4. **Give each page one clean address.** Use readable words in URLs. If each colour or size has its own address, make sure Google can see they belong to one product.
 5. **Add product structured data.** Google's documentation on [sharing product data](https://developers.google.com/search/docs/specialty/ecommerce/share-your-product-data-with-google) says it helps Google read price, discount and shipping costs accurately, and makes pages eligible for richer results.
 6. **Submit a product feed to Google Merchant Center.** Google says a feed is mandatory for some surfaces, such as the Shopping tab, and that crawling alone is not guaranteed to find all your products.
 7. **Link related pages.** Link categories to products, products to related products, and guides to the products they mention.
@@ -131,7 +133,7 @@ This is ecommerce SEO, and it works best when planned into the design, not added
 
 ### What this looks like in practice
 
-We do this work at Nirman, and our clearest results are in ecommerce, though they are Indian stores, not UK ones. For [Badowl](/work/seo/badowl/), an online store, Google Analytics recorded 311K active users from 1 February to 25 September 2026, up 7,245% on the period before, and 6.2K purchases. [Kama Health India](/work/seo/kama-health-india/), an online health store, recorded 104K active users from 1 March to 25 September 2026, up 1,484%. [Khadi Organique](/work/seo/khadi-organique/) was shown 1.19M times in Google search in the six months to September 2026, earned 10.3K clicks, and appeared 59.4K times in Google's AI answers. The market differs; the method above is the same. If you want the same for your shop, [get a quote](/get-a-quote/).
+We do this work at Nirman, and our clearest results are in ecommerce, though they are Indian stores, not UK ones. For [Badowl](/work/seo/badowl/), an online store, Google Analytics recorded 311K active users from 1 February to 25 September 2026, up 7,245% on the period before, and 6.2K purchases. Kama Health India, an online health store, recorded 104K active users from 1 March to 25 September 2026, up 1,484%. [Khadi Organique](/work/seo/khadi-organique/) was shown 1.19M times in Google search in the six months to September 2026, earned 10.3K clicks, and appeared 59.4K times in Google's AI answers. The market differs; the method above is the same. If you want the same for your shop, [get a quote](/get-a-quote/).
 
 To see where your own shop stands, run it through our [free SEO, AEO and GEO audit](/tools/seo-audit/).
 
