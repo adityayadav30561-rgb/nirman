@@ -40,9 +40,7 @@ Good **ecommerce website design in the UK** comes down to four things: product p
 
 This guide covers what a shop site needs, the UK rules, how to choose between Shopify and a custom website, how to get an online shop found on Google, and a checklist to test your own.
 
-The stakes are clear in the official figures. According to the [Office for National Statistics](https://www.ons.gov.uk/businessindustryandtrade/retailindustry/timeseries/j4mc/drsi), internet sales were 29.3% of all retail sales in Great Britain in October 2026. In 2008 the figure was 4.9%. Your website is now the counter where nearly a third of retail spending happens.
-
-![A shop owner in a small UK studio packs an order beside a laptop showing an online store.](B10-1)
+The stakes are clear in the official figures. According to the [Office for National Statistics](https://www.ons.gov.uk/businessindustryandtrade/retailindustry/timeseries/j4mc/drsi), internet sales were 29.3% of all retail sales in Great Britain in October 2026. In 2008 the figure was 4.9%. Nearly a third of retail spending now happens online, and for an independent shop the website is the till.
 
 ## What does good ecommerce website design look like in the UK?
 

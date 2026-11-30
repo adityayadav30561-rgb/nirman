@@ -29,9 +29,7 @@ sources:
   - url: "https://www.sra.org.uk/solicitors/resources/transparency/digital-badge/"
     supports: "Allow at least 24 hours after updating website details in mySRA before using the badge; three colour variations and a Welsh version."
   - url: "https://www.sra.org.uk/sra/research-publications/year-three-evaluation-sra-transparency-rules/"
-    supports: "Economic Insight research for the SRA (published 24 October 2023): 55% of individuals and 60% of SMEs compared prices and services before choosing; 51% of individuals aware of review websites, 21% used them; share of individual clients who saw the badge rose from 15% to 55%; 48% believed all legal services providers are regulated."
-  - url: "https://www.sra.org.uk/sra/news/press/3-year-transparency-review/"
-    supports: "Only 42% of firms surveyed said they were publishing all the required information; SRA spot checks suggest many firms that declare compliance do not meet all requirements."
+    supports: "Economic Insight research for the SRA (published 24 October 2023): 55% of individuals and 60% of SMEs compared prices and services before choosing; 51% of individuals aware of review websites, 21% used them; share of individual clients who saw the badge rose from 15% to 55%; 48% believed all legal services providers are regulated; firms surveyed: 88% said they displayed the clickable logo, but only 42% said they published all the required price and service information."
   - url: "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/"
     supports: "Paragraph 8.8: publicity accurate and not misleading, including charges; 8.9: no unsolicited approaches to members of the public; 8.10: clients understand whether and how services are regulated."
   - url: "https://www.sra.org.uk/consumers/who-we-are/what-sra-about/"
@@ -66,7 +64,7 @@ The fix is structure. Think of the site as a set of answers, one per problem a c
 
 Under the [SRA Transparency Rules](https://www.sra.org.uk/solicitors/standards-regulations/transparency-rules/), an SRA-authorised firm's website must show its SRA number and the SRA digital badge in a prominent place, publish its complaints procedure including how to complain to the Legal Ombudsman and the SRA, and publish price and service information for certain services.
 
-These are not optional extras. The current version of the rules has been in effect since 11 April 2025, and the SRA checks compliance. Its own three-year review found that while most firms said they complied, only 42% said they were publishing all the required information, and its spot checks suggested many firms that declared compliance were still falling short ([SRA press release, October 2023](https://www.sra.org.uk/sra/news/press/3-year-transparency-review/)).
+These are not optional extras. The current version of the rules has been in effect since 11 April 2025, and the SRA monitors compliance. Its [year three evaluation](https://www.sra.org.uk/sra/research-publications/year-three-evaluation-sra-transparency-rules/) found that 88% of firms surveyed said they displayed the badge, but only 42% said they were publishing all the required price and service information. That is the gap most firms still need to close.
 
 ### SRA number and the digital badge
 
@@ -95,7 +93,7 @@ For each one, the page must give the total cost or, where that is not practicabl
 The [SRA Code of Conduct for Solicitors](https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/) adds broader duties. Paragraph 8.8 requires publicity to be accurate and not misleading, including about charges. Paragraph 8.10 requires you to make clear which services are regulated and by whom. Every headline, review and "success" claim on your site falls under these.
 
 :::note Scotland differs
-The SRA regulates solicitors and most law firms in England and Wales only. Scottish firms follow the Law Society of Scotland's practice rules, and complaints go first to the [Scottish Legal Complaints Commission](https://www.scottishlegalcomplaints.org.uk/about-us/), not the Legal Ombudsman.
+The SRA regulates solicitors and most law firms in England and Wales only. Scottish firms follow the Law Society of Scotland's practice rules, and complaints go first to the Scottish Legal Complaints Commission, not the Legal Ombudsman.
 :::
 
 ![A diagram of a law firm website footer showing where the SRA badge, SRA number, complaints link and price information link sit.](B04-2 "Most firms meet the SRA's 'prominent place' test with a site-wide footer.")
@@ -114,13 +112,13 @@ Clients instruct a person, not a logo. Each profile should give the solicitor's 
 
 ### An enquiry route that works at 9 pm
 
-Many legal problems surface in the evening: the letter from the landlord, the call from the police station, the estate agent chasing a conveyancing quote. Your site should make it easy to leave details at any hour, ask only what you need (name, contact, matter type, a short description), and tell the person exactly when they will hear back. Keep in mind that clients may share sensitive facts in a form, so explain how you use the data in your privacy notice.
+Legal problems do not keep office hours: the letter from the landlord, the call from the police station, the estate agent chasing a conveyancing quote. Your site should make it easy to leave details at any hour, ask only what you need (name, contact, matter type, a short description), and tell the person exactly when they will hear back. Keep in mind that clients may share sensitive facts in a form, so explain how you use the data in your privacy notice.
 
-This is the work we do at Nirman: [website design](/services/websites/) built around a firm's real practice areas, with the compliance pages, enquiry forms and search foundations in place from day one.
+This is the work we do at Nirman: [website design](/services/websites/) built around a firm's real practice areas, with the compliance pages, enquiry forms and search foundations in place from day one. [Get a quote](/get-a-quote/).
 
 ### Reviews and evidence of trust
 
-The SRA's research suggests clients increasingly compare firms before choosing. In its [year three evaluation](https://www.sra.org.uk/sra/research-publications/year-three-evaluation-sra-transparency-rules/), 55% of individuals and 60% of small businesses said they compared prices and services first, and 51% of individuals were aware of customer review websites. Show genuine reviews, link to the platform they came from, and never edit them.
+Clients compare firms before choosing. In the same SRA evaluation, 55% of individuals and 60% of small businesses said they compared prices and services first, and 51% of individuals were aware of customer review websites. Show genuine reviews, link to the platform they came from, and never edit them.
 
 ## How do law firms get more clients from their website?
 
@@ -136,7 +134,7 @@ Google says its systems give more weight to experience, expertise, authoritative
 
 ### Speed, accessibility and cookies
 
-A site that loads slowly on a mobile phone loses the client before they read a word. Google's Core Web Vitals set clear targets: the main content should load within 2.5 seconds, the page should respond to a tap within 200 milliseconds, and the layout should not jump around. Build to the WCAG 2.2 AA accessibility standard, since clients include older people and people with disabilities. Follow ICO guidance on cookies: ask for consent before setting non-essential cookies such as most analytics and advertising tags.
+A site that loads slowly on a mobile phone loses the client before they read a word. Google's Core Web Vitals set clear targets: the main content should load within 2.5 seconds, the page should respond to a tap within 200 milliseconds, and the layout should not jump around. Build to the WCAG 2.2 AA accessibility standard, since clients include older people and people with disabilities. Follow ICO guidance on cookies: get active consent before setting any cookie that is not essential to the service the visitor asked for.
 
 Want to see how your current site measures up? Run it through our [free SEO, AEO and GEO audit](/tools/seo-audit/), which checks speed, structure and how well your pages can be read by Google and AI answers.
 

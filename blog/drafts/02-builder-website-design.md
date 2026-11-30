@@ -72,7 +72,7 @@ A form that asks only for name, email and message brings vague enquiries and was
 
 ### Fast on a phone, in a van, on site
 
-Many homeowners will first see your site on a mobile phone, often on a slow connection. Large, uncompressed project photos are the usual reason builder sites crawl. Resize and compress images, and check your Core Web Vitals in Google Search Console, which measure how quickly the page loads, responds and settles.
+Many homeowners will first see your site on a mobile phone, often on a slow connection. Large, uncompressed project photos are a common reason builder sites crawl. Resize and compress images, and check your Core Web Vitals in Google Search Console, which measure how quickly the page loads, responds and settles.
 
 ![A diagram of a builder's project page, with a heading naming the job and town, before and after photos, a short story of the job and a quote button.](B02-2 "One finished job, one page: what a project page should hold")
 

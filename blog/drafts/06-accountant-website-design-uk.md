@@ -48,7 +48,7 @@ sources:
 
 Good accountant website design turns a stranger who typed "accountant for landlords near me" into a booked call. In plain terms, the site must say who you serve, prove you are qualified and regulated, show up in local searches and make getting in touch effortless. This guide covers what an accountant's website should include, what UK rules say it must show, how Making Tax Digital is changing what people search for, how accountants and bookkeepers win clients online, and a checklist you can work through this week.
 
-Accountancy is a trust purchase with a long tail. A client who signs up for year-end accounts may stay for a decade and add payroll, VAT and advice along the way. That makes each enquiry valuable, and it makes the website the place where a prospect decides whether you are worth a phone call.
+Accountancy is a trust purchase. A client who signs up for year-end accounts may stay for years and add payroll and VAT, so each enquiry is valuable and the website is where a prospect decides whether to call.
 
 ## What should an accountant's website include?
 
@@ -58,23 +58,23 @@ An accountant's website should include a home page that names the clients you se
 
 ### A home page that names who you serve
 
-"Trusted advisers for all your accounting needs" could sit on any of a thousand sites. "Accountants for contractors, landlords and small limited companies in Leeds" tells a visitor in five seconds whether they are in the right place. Put that line at the top, with one clear action next to it: book a call, or ask a question.
+"Trusted advisers for all your accounting needs" could sit on any site. "Accountants for contractors, landlords and small limited companies in Leeds" tells a visitor in five seconds whether they are in the right place. Put that line at the top, with one clear action next to it: book a call, or ask a question.
 
 ### Service pages written around the problem
 
-People do not search for "compliance services". They search for "self assessment tax return help", "VAT return accountant" or "payroll for a small business". Give each service its own page, named the way clients describe it. Say what is included, what the client must provide, and what happens after they get in touch. A single page listing twelve services ranks for none of them.
+People do not search for "compliance services". They search for "self assessment tax return help", "VAT return accountant" or "payroll for a small business". Give each service its own page, named the way clients describe it. Say what is included and what happens next. A single page listing twelve services ranks for none of them.
 
 ### Specialism pages
 
-This is where most practice websites fall short. If you know the construction industry scheme, furnished holiday lets, dental associates or IR35, each deserves a page. A landlord with four flats wants an accountant who understands landlords, not a generalist who mentions property in a bullet point. Specialism pages are also what you need to win the long, specific searches that convert best.
+This is where most practice websites fall short. If you know the construction industry scheme, furnished holiday lets, dental associates or IR35, each deserves a page. A landlord with four flats wants an accountant who understands landlords. These pages also win the specific searches that convert best.
 
 ### The people
 
-Accountancy is personal. Show the partners and the team with real photographs, their qualifications, the sectors they know and a line about how they work. A stock photo of a handshake tells a visitor nothing; a named manager who looks after hospitality clients tells them a great deal.
+Show the partners and the team with real photographs, their qualifications, the sectors they know and a line about how they work.
 
 ### How you charge
 
-You do not have to publish a fee table, but you should explain how fees work: fixed monthly packages, fees by turnover or transaction volume, or a quote after a short call. Visitors who cannot tell whether you suit a business of their size tend to leave rather than ask.
+You need not publish a fee table, but explain how fees work: fixed monthly packages, fees by turnover, or a quote after a short call. Visitors who cannot tell whether you suit a business their size tend to leave.
 
 ### A contact route on every page
 
@@ -84,8 +84,6 @@ A phone number in the header, a short enquiry form on each service page and a cl
 
 A UK accounting firm's website must carry the legal details for its business type, such as a limited company's registered number and registered office, and the information required by the Provision of Services Regulations 2009, including professional body, VAT number and professional indemnity insurer. It must also respect the rules on who may use "chartered accountants" and professional logos.
 
-Most competing guides skip this section, yet it is the part a sceptical prospect, or a regulator, will check first.
-
 ### Company and partnership details
 
 If your practice is a limited company, GOV.UK says your website [must show](https://www.gov.uk/running-a-limited-company/signs-stationery-and-promotional-material) the company's registered number, its registered office address, where it is registered (England and Wales, Scotland or Northern Ireland) and the fact that it is a limited company. The usual place is the footer, on every page.
@@ -94,7 +92,7 @@ If your practice is a limited company, GOV.UK says your website [must show](http
 
 ICAEW's helpsheet on the [Provision of Services Regulations 2009](https://www.icaew.com/technical/tas-helpsheets/practice/services-directive) lists what firms must make available to clients and prospective clients: the firm's name, legal form, postal address, phone, email, registered office, VAT number, the professional body it belongs to and, where insurance is compulsory, the contact details of its professional indemnity insurer and the territorial coverage of the policy. The helpsheet names a website as one accepted place for this. A short "Legal and regulatory information" page, linked from the footer, keeps the home page clean and covers the requirement.
 
-If you are a registered auditor, the same helpsheet suggests quoting your audit register reference. Probate and insolvency work have their own suggested wording.
+Registered auditors should also quote their audit register reference, as the same helpsheet suggests.
 
 ### "Chartered accountants" and professional logos
 
@@ -114,7 +112,7 @@ Your website should treat Making Tax Digital for Income Tax as a service, not a 
 
 The numbers explain why. HMRC said in February 2026 that [more than 860,000 sole traders and landlords](https://www.gov.uk/government/news/act-now-864000-sole-traders-and-landlords-face-new-tax-rules-in-two-months) with qualifying income over £50,000 had to start using MTD for Income Tax from 6 April 2026, sending quarterly updates through compatible software. HMRC's own advice to them was to speak to their tax agent. The [threshold then falls](https://www.gov.uk/guidance/check-if-youre-eligible-for-making-tax-digital-for-income-tax) to £30,000 from 6 April 2027 and £20,000 from 6 April 2028.
 
-Each step down brings a new group of self-employed people and landlords who have never had to think about quarterly reporting. Many will search before they ask anyone. A plain-English MTD page, written for a landlord in Bristol or a self-employed electrician in Derby, can win those searches.
+Each step down brings in people who have never reported quarterly, and many will search before they ask anyone. A plain-English MTD page, written for a landlord in Bristol or an electrician in Derby, can win those searches.
 
 A good MTD page covers:
 - whether the reader is in scope, with the thresholds and dates;
@@ -136,21 +134,21 @@ Accountants get more clients online by being specific about who they serve, appe
 
 ![A flow from a Google search to a practice's specialism page, then an enquiry form, then a reply and a booked call.](B06-3 "The website is one step in the path from search to signed client.")
 
-The last step is where many practices lose work they have already paid to attract. Enquiries arrive by web form, email, phone and messages, and in January nobody has time to chase them. This is the work we do at Nirman: we design [accountant websites](/services/websites/) around specialism pages and short forms, and connect them to [Nirman CRM](/nirman-crm/), which puts every enquiry in one inbox, sends an instant first reply and reminds you to follow up. [Get a quote](/get-a-quote/).
+The last step is where practices lose work they have already won. Enquiries arrive by form, email, phone and messages, and in January nobody has time to chase them. This is the work we do at Nirman: we design [accountant websites](/services/websites/) around specialism pages and short forms, and connect them to [Nirman CRM](/nirman-crm/), which puts every enquiry in one inbox, sends an instant first reply and reminds you to follow up. [Get a quote](/get-a-quote/).
 
 ## Accountant SEO: how does an accounting firm get found on Google?
 
 An accounting firm gets found on Google by combining local SEO and page-level SEO. Locally, that means a complete Google Business Profile, steady reviews and consistent contact details everywhere. On the website, it means one page per service and specialism, location pages for towns you genuinely serve, fast pages and clear headings that answer questions.
 
-Google says local results are based mainly on [relevance, distance and prominence](https://support.google.com/business/answer/7091), and that prominence draws on things such as how many sites link to you and how many reviews you have. You cannot change distance. You can improve relevance with complete, accurate information and prominence with reviews and links from local organisations, such as your chamber of commerce or the business groups you advise.
+Google says local results are based mainly on [relevance, distance and prominence](https://support.google.com/business/answer/7091), and that prominence draws on things such as how many sites link to you and how many reviews you have. You cannot change distance, but you can improve relevance with complete information and prominence with reviews and links from local organisations such as your chamber of commerce.
 
 ### Location pages that are not thin
 
-If you have clients across several towns, a page for each can help, but only if it says something true and specific: the office or the meeting arrangements, the local sectors you work with, and how clients there usually work with you. Ten copies of the same page with the town name swapped will not rank.
+A page for each town you serve can help, but only if it says something true and specific: where you meet clients and the local sectors you know. Ten copies with the town name swapped will not rank.
 
 ### Technical basics
 
-Your pages should load quickly on a mobile phone, pass Google's Core Web Vitals, use HTTPS and carry structured data (schema.org has an AccountingService type) so search engines read your name, address, phone and opening hours correctly. Use a clear H1 on each page, a unique title tag and a meta description that names the service and the town.
+Your pages should load quickly on a mobile phone, pass Google's Core Web Vitals, use HTTPS and carry structured data (schema.org has an AccountingService type) so search engines read your name, address, phone and opening hours correctly.
 
 ### Being quoted by AI answers
 
@@ -162,13 +160,13 @@ If you want to see where your current site stands, our [free SEO audit](/tools/s
 
 Bookkeeping website design follows the same principles, with a sharper focus on software, process and reliability. Bookkeepers should name the software they work in, explain how records are collected each month, show any professional body membership, and make the step from first call to onboarding feel simple and low risk.
 
-A bookkeeper is often hired by a small business owner who is behind on receipts and dreading it. Your site should calm that worry. Show the monthly routine in three or four steps, name the cloud software you support, and say plainly how you handle the client's data.
+A bookkeeper is often hired by an owner who is behind on receipts and dreading it. Calm that worry: show the monthly routine in three or four steps and say plainly how you handle client data.
 
-Credentials matter just as much as for accountants. If you are an AAT licensed member, say so: AAT runs a public directory of licensed members who offer accounting and bookkeeping services, and prospects can check it. Many bookkeepers now support MTD quarterly updates too, so a short MTD page earns its place here as well.
+If you are an AAT licensed member, say so: AAT runs a public directory of licensed members who offer accounting and bookkeeping services, and prospects can check it. Many bookkeepers now support MTD quarterly updates too, so a short MTD page earns its place here as well.
 
-## What affects the cost of an accountant website?
+## What affects the cost of accountant website design?
 
-The cost of an accountant website depends on the number of pages, whether it is built from a template or designed for your practice, who writes the content, the integrations you need (booking, client portal links, CRM, forms) and the ongoing SEO, hosting and support. A useful quote breaks these down rather than giving one number.
+The cost of accountant website design depends on the number of pages, whether it is built from a template or designed for your practice, who writes the content, the integrations you need (booking, client portal links, CRM, forms) and the ongoing SEO, hosting and support. A useful quote breaks these down rather than giving one number.
 
 The main factors:
 - **Scope:** how many service, specialism and location pages you need at launch.

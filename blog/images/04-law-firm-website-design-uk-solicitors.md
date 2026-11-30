@@ -1,0 +1,33 @@
+# Image brief: 04 law-firm-website-design-uk-solicitors
+
+### B04-1 Banner: Solicitor and client at a laptop
+- Use: banner at the top of the article and the share picture (cropped to 1200 x 630).
+- Tool: Gemini, because this is a photo-real scene with people.
+- Aspect and size: 16:9 landscape, highest quality. Claude crops the banner to 1600 x 900 and the share picture to 1200 x 630.
+- Type and format: photo; JPG.
+- Alt text: A solicitor and a client look at a law firm's website on a laptop in a bright office meeting room.
+- Prompt (paste into ChatGPT or Gemini as is): A photo-realistic image of a solicitor and a client sitting side by side at a pale oak meeting table in a bright, modern office meeting room in an English market town, looking together at an open laptop. The solicitor is a British South Asian woman in her forties wearing a navy suit jacket and a white blouse, pointing gently at the screen; the client is a white British man in his sixties in a grey jumper, leaning in with a relieved, attentive expression. The laptop screen shows a plain, generic website layout in soft blue #025dde and light grey #f5f7f9 blocks with a small orange #f26b2b button shape, with no readable text. On the table: a closed manila file, a ceramic mug of tea and a fountain pen. Behind them, out of focus, a sash window with a view of red-brick Georgian buildings and a low bookshelf with plain-spined legal books. Keep both people and the laptop within the middle 60% of the frame, with calm space on the left and right. Eye-level camera, 35mm lens, shallow depth of field, soft natural daylight from the window, warm and reassuring mood, realistic skin texture and fabric detail, editorial photography style, 16:9 landscape. Do not include any text or words, readable writing on the screen or book spines, logos or brand names, WhatsApp, Instagram or Facebook logos, prices, watermarks, barristers' wigs or gowns, courtroom imagery, gavels or scales of justice, distorted hands or faces, or extra fingers.
+
+### B04-2 Body: Where the SRA information sits
+- Use: Body: after the section "What must a solicitor's website show under SRA rules?", showing where the SRA badge, SRA number, complaints link and price information link sit in a site-wide footer.
+- Tool: ChatGPT, because this is a clean layout diagram; Claude will add the real labels in code.
+- Aspect and size: 3:2 landscape, highest quality.
+- Type and format: diagram; PNG.
+- Alt text: A diagram of a law firm website footer showing where the SRA badge, SRA number, complaints link and price information link sit.
+- Prompt (paste into ChatGPT or Gemini as is): A clean, flat vector diagram of a generic law firm website shown as a desktop browser window, viewed straight on. The top part of the page is a simple header bar and a few grey placeholder content blocks in light grey #f5f7f9. The bottom quarter is a wide footer band in deep blue #025dde, divided into four clearly separated zones from left to right: a small rounded rectangular badge shape with a tiny shield icon and an empty date strip under it; a short empty label bar; a simple document-with-speech-bubble icon; and a simple price-tag-and-list icon. Each of the four zones has a thin orange #f26b2b outline and a numbered circle (1 to 4) above it, with plenty of empty space around each so labels can be added later. Minimal style, rounded corners, even line weights, white background, no shadows except a very soft drop shadow under the browser window, 3:2 landscape. Do not include any text or words, letters, readable numbers other than the digits 1 to 4 in the circles, logos or brand names, the real SRA logo, WhatsApp, Instagram or Facebook logos, prices, currency symbols, or watermarks.
+
+### B04-3 Body: From search to instruction
+- Use: Body: after the section "How do law firms get more clients from their website?", showing the path from a Google search to a practice area page, an enquiry form and a reply from the firm.
+- Tool: ChatGPT, because this is a step diagram; Claude will add the real labels in code.
+- Aspect and size: 16:9 landscape, highest quality.
+- Type and format: illustration (flow diagram); PNG.
+- Alt text: An illustration of the path from a Google search to a practice area page, an enquiry form and a reply from the firm.
+- Prompt (paste into ChatGPT or Gemini as is): A flat vector illustration of a four-step journey arranged left to right across a white background, joined by a smooth dotted path in orange #f26b2b with small arrowheads. Step one: a mobile phone showing a generic search box and a short list of grey result bars, with one bar highlighted in blue #025dde. Step two: a mobile phone showing a generic service page with a heading bar, a photo placeholder of a professional person and a few grey text lines. Step three: a mobile phone showing a simple form with three empty input fields and a blue button shape. Step four: a mobile phone showing a single chat-style reply bubble in light grey #f5f7f9 next to a small tick icon. Under each phone, leave an empty rounded label area so labels can be added later. Consistent line weights, rounded corners, soft pastel shading, generous spacing, modern and calm, 16:9 landscape. Do not include any text or words, readable writing on the screens, logos or brand names, the Google logo, WhatsApp, Instagram or Facebook logos, prices, watermarks, or distorted hands.
+
+### B04-4 Body: Law firm website checklist card
+- Use: Body: after the section "Checklist: what a law firm website needs", showing the checklist as a visual card that readers can save.
+- Tool: ChatGPT, because this is a simple graphic layout; Claude will add the twelve real checklist lines in code.
+- Aspect and size: 3:2 landscape, highest quality.
+- Type and format: illustration (card layout); PNG.
+- Alt text: A checklist card listing the twelve items a UK law firm website needs.
+- Prompt (paste into ChatGPT or Gemini as is): A flat vector graphic of a single clipboard-style checklist card, centred on a light grey #f5f7f9 background. The card is white with rounded corners and a thin blue #025dde top band. On the card are twelve evenly spaced rows in two columns of six; each row has a round checkbox containing an orange #f26b2b tick on the left and an empty, light grey placeholder bar on the right where a line of text will be added later. A small, simple shield icon in blue sits in the top right corner of the card. Clean geometry, generous margins, crisp edges, no clutter, 3:2 landscape. Do not include any text or words, letters, numbers, logos or brand names, WhatsApp, Instagram or Facebook logos, prices, currency symbols, or watermarks.

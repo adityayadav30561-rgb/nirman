@@ -18,7 +18,7 @@ faq:
   - q: "Should I offer a discount for booking direct?"
     a: "You can offer a better rate or a perk, such as late checkout, on your own website. You cannot promote it on Airbnb: its pricing and payment policy bans offering discounts to book off the platform. Tell past direct guests by email instead, and put a short 'Why book direct?' note next to the booking button on your site."
   - q: "Do I need a cookie banner on my holiday let website?"
-    a: "If your site sets cookies that are not strictly necessary, such as analytics or advertising tags, UK rules (PECR, explained by the ICO) require you to ask first and make refusing as easy as accepting. A site that uses only essential cookies, such as those that keep a booking in progress, does not need consent for them."
+    a: "Probably, if you use advertising tags or other cookies that are not essential. UK rules (PECR, enforced by the ICO) require consent for them, with a few narrow exceptions, such as cookies strictly necessary to keep a booking in progress and some statistics cookies, which must still offer a simple way to object. Check the ICO's guidance before you set anything."
   - q: "How long does it take for a new holiday let website to show up on Google?"
     a: "Google can take several days to find and crawl a new page, and ranking for competitive holiday searches takes longer: often months. Submit a sitemap in Google Search Console, link to the site from your existing listings where the platform allows it, and publish useful local pages. Searches for your property's own name usually come first."
 sources:
@@ -42,6 +42,8 @@ sources:
     supports: "VisitEngland free questionnaires to identify and promote key accessibility features on a business website, including one for self-catering and one for serviced accommodation."
   - url: "https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guide-to-pecr/electronic-and-telephone-marketing/electronic-mail-marketing/"
     supports: "ICO: marketing emails need consent, except the soft opt-in for your own previous customers, who must be given a chance to opt out at collection and in every message."
+  - url: "https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guidance-on-the-use-of-storage-and-access-technologies/what-are-the-exceptions/"
+    supports: "ICO: cookies and similar technologies need consent except in five circumstances, including strictly necessary and statistical purposes; statistical and appearance exceptions require a simple means of objecting."
 ---
 
 A **holiday let website** is your own booking page on the internet: the place where guests who found you on Airbnb, Booking.com or a cottage agency come back to book again, without a platform taking a cut. It works when it shows the full price, a live calendar and honest photos, and makes booking easier than the platform does.
@@ -56,15 +58,17 @@ The fee is the obvious reason. Under Airbnb's single fee structure, which it is 
 
 The less obvious reason is control. Airbnb's [pricing and payment transparency policy](https://www.airbnb.co.uk/help/article/2799) bans links in listings or messages that take guests off the platform, and bans offering discounts to book elsewhere. So you cannot use Airbnb to move guests to your site. What you can do is make your property memorable, by name and by experience, so that guests search for it next time. When they do, your website must be the first thing they find.
 
-Keep the platforms. For most owners they remain the main source of new guests, especially in the first seasons while reviews build up. The website is the second leg, and over time it carries more of the weight.
+Keep the platforms. For many owners they remain the main source of new guests, especially in the first seasons while reviews build up. The website is the second leg, and over time it carries more of the weight.
 
 ## What should a holiday let website include?
 
-A good holiday let website answers every question a guest would otherwise message you about, in the order they think of it: what the place looks like, whether it is free on their dates, what it costs in total, where it is, and whether they can trust you. Then it makes booking or enquiring one tap away on a mobile phone.
+A good holiday let website answers every question a guest would otherwise message you about, in the order they think of it: what the place looks like, whether it is free on their dates, what it costs in total, where it is, and whether they can trust you. Then it puts booking one tap away on a mobile phone.
+
+![A mobile phone showing a holiday cottage page with a large photo, a date picker and a booking button.](B08-2 "Name, place, dates and one clear button: the first screen does most of the selling.")
 
 ### A first screen that sells the stay
 
-One strong photo, the property's name, the place ("Three-bedroom barn near Keswick, sleeps six"), and a date picker or a clear "Check availability" button. Most guests arrive on a phone, often from a link a friend sent, so the button must be reachable with a thumb.
+One strong photo, the property's name, the place ("Three-bedroom barn near Keswick, sleeps six"), and a date picker or a clear "Check availability" button. Many guests browse on a mobile phone, often from a link a friend sent, so the button must be reachable with a thumb.
 
 ### A page for each property
 
@@ -86,11 +90,11 @@ A map is not enough. List travel times: "Eight minutes' drive to Bamburgh beach,
 
 Show guest reviews close to the booking button, and spell out the cancellation policy, check-in times and house rules. For accessibility, VisitEngland publishes free questionnaires for self-catering and serviced accommodation that help you list the features disabled guests look for, such as step-free access and shower types, in an accessibility section on your website.
 
-This is the work we do at Nirman: we [design and build websites](/services/websites/) around how guests decide and book.
+This is the work we do at Nirman: we [design and build websites](/services/websites/) around how guests decide and book. [Get a quote](/get-a-quote/).
 
 ## How do I get direct bookings for my holiday let?
 
-Get direct bookings by making your website easy to find, easy to trust and easier to book than the platform. Give the property a memorable name, show the full price and a live calendar, give past guests a reason to return, and answer enquiries within minutes. Most direct bookings come from people who already know you.
+Get direct bookings by making your website easy to find, easy to trust and easier to book than the platform. Give the property a memorable name, show the full price and a live calendar, give past guests a reason to return, and answer enquiries within minutes. Your warmest prospects are people who already know you.
 
 1. **Name the property and use the name everywhere.** On every listing, the welcome book, the key fob and the thank-you card. Guests who remember "Curlew Cottage" can search for it; guests who remember "an Airbnb near Whitby" cannot.
 2. **Connect your calendar.** Use a booking system or channel manager that updates Airbnb, Booking.com and your website at once, so a direct booking never clashes with a platform one.
@@ -111,6 +115,8 @@ A B&B guest compares rooms: double or twin, en suite or shared, sea view or gard
 ### Breakfast, parking and arrival
 
 Short-stay guests want practical facts: breakfast times, dietary options, where to park, the latest check-in and how to get a key after 10 pm. Put these on the page, not in an email after booking.
+
+![A B&B owner hands a room key to two arriving guests in a bright hallway with a small reception desk.](B08-4 "For B&Bs and guest houses, arrival details belong on the website.")
 
 ### Free booking links on Google
 
@@ -134,7 +140,7 @@ Hotels, inns and B&Bs with staff on site are a different case: a Google Business
 - **Structured data** that describes the property, address and reviews in a form search engines read.
 - **Links from local sites**: the tourist board listing, the village website, wedding venues and event organisers nearby.
 
-If you want to see how your current site does, our [free SEO audit](/tools/seo-audit/) checks it for Google and for AI answers in a couple of minutes. And when you want the work done for you, see our [SEO service](/services/seo/).
+If you want to see how your current site does, our [free SEO audit](/tools/seo-audit/) checks it for Google and for AI answers.
 
 ## What UK rules does a holiday let website have to follow?
 
@@ -142,15 +148,17 @@ A UK holiday let website must show the full price including mandatory fees, foll
 
 ### Show the total price, cleaning fee included
 
-The Competition and Markets Authority's [price transparency guidance](https://www.gov.uk/government/publications/price-transparency-cma209), published under the Digital Markets, Competition and Consumers Act 2024, bans "drip pricing": showing a headline price and adding mandatory charges as the guest moves through the booking. The guidance names routine cleaning fees and local taxes among the mandatory charges. Its own example is a cottage: a £950 week plus £28 of local tax must be shown as £978. If your site shows "from £950" and adds a £90 cleaning fee at checkout, change it.
+The Competition and Markets Authority's [price transparency guidance](https://www.gov.uk/government/publications/price-transparency-cma209), which explains the Digital Markets, Competition and Consumers Act 2024, bans "drip pricing": showing a headline price and adding mandatory charges as the guest moves through the booking. The guidance names routine cleaning fees and local taxes among the mandatory charges. Its own example is a cottage: a £950 week plus £28 of local tax must be shown as £978. If your site shows "from £950" and adds a £90 cleaning fee at checkout, change it.
+
+![Two price panels for the same cottage week: one adds a cleaning fee at checkout, the other shows one total from the start.](B08-3 "Drip pricing on the left, one total price on the right.")
 
 ### Registration in England and licensing in Scotland
 
-GOV.UK's guide to [letting out a self-catering holiday home in England](https://www.gov.uk/guidance/letting-out-a-self-catering-holiday-home-in-england-rules-and-regulations) says a mandatory national registration scheme is expected to begin in March 2027; plan a place on your site for the number. The same guide notes that the furnished holiday let tax regime was abolished on 6 April 2025. In Scotland, licensing already applies: the Scottish Government's guidance says [any listing or advert, including your own website](https://www.gov.scot/publications/short-term-lets-licensing-scheme-part-1-guidance-hosts-operators/pages/5/), must show the licence number, the maximum number of guests and the EPC rating where one is required. Wales is introducing its own scheme, so check with your council.
+GOV.UK's guide to [letting out a self-catering holiday home in England](https://www.gov.uk/guidance/letting-out-a-self-catering-holiday-home-in-england-rules-and-regulations) says a mandatory national registration scheme is expected to begin in March 2027; plan a place on your site for the number. The same guide notes that the furnished holiday let tax regime was abolished on 6 April 2025. In Scotland, licensing already applies: the Scottish Government's guidance says [any listing or advert, including your own website](https://www.gov.scot/publications/short-term-lets-licensing-scheme-part-1-guidance-hosts-operators/pages/5/), must show the licence number, the maximum number of guests and the EPC rating where one is required. Wales and Northern Ireland have their own rules, so check with your council or tourist board.
 
 ### Data, cookies and payments
 
-A booking form collects names, addresses and sometimes details of children or disabilities. You need a privacy notice that says what you keep and why, a cookie banner if you use analytics or advertising tags, and a payment provider that handles card details so your site never stores them.
+A booking form collects names, addresses and sometimes details of children or disabilities. You need a privacy notice that says what you keep and why, consent before setting cookies that are not essential (the ICO's guidance lists the narrow exceptions), and a payment provider that handles card details so your site never stores them.
 
 ## Checklist: what a holiday let website needs
 
@@ -165,7 +173,7 @@ A booking form collects names, addresses and sometimes details of children or di
 - Cancellation policy, house rules and check-in times
 - An accessibility section, using VisitEngland's questionnaire
 - Your licence number (Scotland) and room for an England registration number
-- A privacy notice and an honest cookie banner
+- A privacy notice and cookie consent for anything non-essential
 
 ## How Nirman can help holiday lets, hotels and B&Bs
 
