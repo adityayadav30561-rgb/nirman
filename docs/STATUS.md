@@ -115,7 +115,15 @@ reviewer agent (SEO) writes `blog/reviews/NN-*.md`, must say
 user generates the images (prompts in `blog/images/`), Claude saves them as
 `blog/assets/BNN-k.jpg` and publishes with `tools/blog/sanity_import.py`
 (needs a Sanity Editor token in `SANITY_WRITE_TOKEN`, never committed).
-**Now (2026-11-30):** all 10 round-1 articles PASSED review (scores 91 to
+**Images in (2026-11-30, later):** 30 of 33 images received, checked against
+their prompts and saved in `blog/assets/` by `tools/blog/prepare_images.py`
+(banners 1600x900 JPG; diagrams labelled in code with Poppins, 256-colour PNG;
+a garbled background shop sign blurred in B09-1). B02-2, B02-3, B05-2 and
+B08-2 left without labels (they read as pictures; captions explain).
+`check` passes for 01-05 and 08-10. **Still missing: B06-3, B07-1, B07-2**
+(articles 06 and 07 wait for them). **Not yet published to Sanity: needs
+`SANITY_WRITE_TOKEN`** (Editor token), then `publish` per article.
+Earlier: all 10 round-1 articles PASSED review (scores 91 to
 95, `blog/reviews/`). Waiting for the user: the 33 images
 (`blog/IMAGE-PROMPTS.md`) and a Sanity Editor token. Then per article:
 save images as `blog/assets/BNN-k.*` (crop banner 1600x900; add labels to
