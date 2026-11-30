@@ -224,9 +224,10 @@ Gotchas 3-29 come from the old v2 site; some mention code that is now in
 48. **Real 404s for dynamic addresses come from `src/proxy.ts`**, not from
     `notFound()` (gotcha 44). The proxy checks the address and, if it does
     not exist, rewrites to a placeholder address that was built as a 404
-    page (`/blog/none-yet/`). `generateStaticParams` must return at least
-    one address, so that placeholder is also what it returns when there
-    are no articles.
+    page (`/blog/none-yet/`). `generateStaticParams` must **always** include
+    that placeholder, not only when there are no articles: if it is not
+    built, the first visit to each unknown address renders it on the spot
+    and answers 200 (seen 2026-11-30, once real articles existed).
 49. **An error thrown inside a `"use cache"` function fails the page and
     the build**, even if the caller catches it. Catch inside, return
     `{ ok: false }`, and give the failure a short `cacheLife("minutes")`
@@ -259,3 +260,8 @@ Gotchas 3-29 come from the old v2 site; some mention code that is now in
     tween only the rotation. Still screenshots miss this kind of bug:
     sample the element's box through the whole cycle
     (`tools/shots/audit-tilt.cjs`).
+56. **`next build` refuses Next.js versions with published security
+    advisories** ("SecurityFatalError", checked against the npm advisory
+    database at build time, so a build that passed yesterday can fail
+    today, on Vercel too). Fix: update `next` and `eslint-config-next`
+    together to the patched version (`npm audit` names it).

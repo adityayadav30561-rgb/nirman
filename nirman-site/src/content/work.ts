@@ -207,46 +207,6 @@ export const seoCases: SeoCase[] = [
     chart: "Google Search Console, last 6 months: clicks and impressions",
     chartSize: [1439, 474],
   },
-  {
-    slug: "7-seas-matrix",
-    summary: "From 1 January to 25 September 2026, 7 Seas Matrix's Google Analytics recorded 5.6K active users, 417.9% more than in the period before. Search Console shows 161K impressions and 2.38K clicks from Google search in the last twelve months.",
-    key: "7seas",
-    shots: [
-      { file: "ga", size: [1600, 684], period: "1 Jan to 25 Sep 2026", stats: [{ value: "7K", label: "sessions (+292.4%)" }, { value: "5.8K", label: "new users (+413.6%)" }, { value: "5.6K", label: "active users (+417.9%)" }] },
-      { file: "gsc", size: [1600, 729], period: "Last 12 months", stats: [{ value: "2.38K", label: "clicks" }, { value: "161K", label: "impressions" }, { value: "1.5%", label: "average click rate" }, { value: "19.2", label: "average position" }] },
-      { file: "ai", size: [1600, 616], period: "Last 12 months", stats: [{ value: "7.37K", label: "impressions in AI answers" }] },
-    ],
-    name: "7 Seas Matrix",
-    headline: { value: "+418%", label: "active users" },
-    source: "Google Analytics, 1 Jan to 25 Sep 2026, against the period before",
-    stats: [
-      { value: "7K", label: "sessions" },
-      { value: "161K", label: "impressions on Google search, 12 months" },
-      { value: "2.38K", label: "clicks from Google search, 12 months" },
-      { value: "7.37K", label: "impressions in Google's AI answers" },
-    ],
-    chart: "Google Search Console, last 12 months: clicks and impressions",
-    chartSize: [1454, 507],
-  },
-  {
-    slug: "fresh-light-photography",
-    summary: "In the last twelve months, Fresh Light Photography was shown 503K times on Google search and clicked 1.76K times. It also appeared 19.3K times in Google's AI answers.",
-    key: "freshlight",
-    shots: [
-      { file: "gsc", size: [1600, 677], period: "Last 12 months", stats: [{ value: "1.76K", label: "clicks" }, { value: "503K", label: "impressions" }, { value: "0.3%", label: "average click rate" }, { value: "14.3", label: "average position" }] },
-      { file: "ai", size: [1600, 565], period: "Last 12 months", stats: [{ value: "19.3K", label: "impressions in AI answers" }] },
-    ],
-    name: "Fresh Light Photography",
-    headline: { value: "503K", label: "impressions on Google search" },
-    source: "Google Search Console, last 12 months (to September 2026)",
-    stats: [
-      { value: "1.76K", label: "clicks from Google search" },
-      { value: "14.3", label: "average position" },
-      { value: "19.3K", label: "impressions in Google's AI answers" },
-    ],
-    chart: "Google Search Console, last 12 months: clicks and impressions",
-    chartSize: [1512, 479],
-  },
 ];
 
 export type AppCase = { slug: string; key: string; name: string; kind: string; line: string; points: string[]; built: string[]; dark?: boolean; /** [file, label] in the order a user meets them */ screens: [string, string][]; /** the walk through the app: screens grouped by what the user is doing */ flow: { title: string; text: string; screens: string[] }[] };

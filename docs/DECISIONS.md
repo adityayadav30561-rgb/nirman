@@ -5,6 +5,7 @@ from the client are in `docs/handoff.md` §1 and are not repeated here.
 
 | Date | Decision | Why |
 |---|---|---|
+| 2026-11-30 | 7 Seas Matrix and Fresh Light Photography removed from the work pages; their old addresses redirect to the SEO projects list | User request; redirects by Claude so old links and search results do not 404 |
 | 2026-11-12 | The user's logo (wordmark over a gold mandala) replaces the code-built one; browser icon is a monogram from it. Two calling numbers (+91 88583 49017, +91 79052 04380); WhatsApp stays on the first. Floating WhatsApp chat at the bottom right that opens WhatsApp with the typed message | User request; monogram icon and chat design by Claude |
 | 2026-11-12 | The WhatsApp chat button uses a generic chat bubble, not the WhatsApp logo | Client rule (no WhatsApp logos in our artwork) and the user's own reference; the user can choose the official logo |
 | 2026-11-12 | SEO audit scores AEO and GEO as two areas, 15% each (30% together), with SEO / AEO / GEO shown separately | User: AEO and GEO must be audited, in the PDF, and the score based on them; weights by Claude |

@@ -1,5 +1,12 @@
 # P5 Our work
 
+**2026-11-30 (user): 7 Seas Matrix and Fresh Light Photography removed.**
+Their entries in `content/work.ts`, their two project pages and their
+images are deleted; `/work/seo/7-seas-matrix/` and
+`/work/seo/fresh-light-photography/` redirect permanently to `/work/seo/`
+(`next.config.ts`). Three SEO projects remain: Badowl, Kama Health India,
+Khadi Organique. The figures table below is history for those two rows.
+
 ## Round 3, 2026-11-10 (user): project pages are case studies, not galleries
 Status: built and verified. This section is the truth for the project pages
 (`/work/<kind>/<project>/`); round 2 below still holds for the structure.

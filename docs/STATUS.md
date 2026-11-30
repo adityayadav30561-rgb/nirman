@@ -49,6 +49,12 @@ the end of every session. Keep it under about 60 lines. Older history:
 
 ## Next task
 
+**2026-11-30:** removed the 7 Seas Matrix and Fresh Light Photography SEO
+projects (redirects to `/work/seo/`). Next.js updated 16.4.2 to 16.4.6: the
+build now refuses versions with published security advisories (seven
+moderate ones, all fixed in 16.4.6). Fixed: unknown blog addresses answered
+200 on their first visit once real articles existed (ARCHITECTURE 48).
+
 **Logo, numbers, WhatsApp chat (2026-11-12):** the user's logo is in the
 header, footer, PDF and as the browser icon (a monogram); a second calling
 number (+91 79052 04380); a floating WhatsApp chat that opens WhatsApp with

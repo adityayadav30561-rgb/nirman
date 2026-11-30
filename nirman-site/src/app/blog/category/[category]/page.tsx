@@ -10,7 +10,8 @@ import { getCategories, getPosts } from "@/sanity/blog";
  */
 export async function generateStaticParams() {
   const categories = await getCategories();
-  return categories.length ? categories.map((c) => ({ category: c.slug })) : [{ category: "none-yet" }];
+  // Always build the placeholder too: unknown addresses are pointed at it (see the article page).
+  return [...categories.map((c) => ({ category: c.slug })), { category: "none-yet" }];
 }
 
 async function load(slug: string) {

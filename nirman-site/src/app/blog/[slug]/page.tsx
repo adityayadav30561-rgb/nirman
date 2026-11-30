@@ -21,7 +21,9 @@ import { formatDate, getPost, getPosts, getRelated } from "@/sanity/blog";
  */
 export async function generateStaticParams() {
   const posts = await getPosts();
-  return posts.length ? posts.map((p) => ({ slug: p.slug })) : [{ slug: "none-yet" }];
+  // The placeholder is always built: unknown addresses are pointed at it (src/proxy.ts), and it must
+  // already be a 404 page or the first visit to an unknown address answers 200 (ARCHITECTURE 48).
+  return [...posts.map((p) => ({ slug: p.slug })), { slug: "none-yet" }];
 }
 
 export async function generateMetadata({ params }: PageProps<"/blog/[slug]">): Promise<Metadata> {
