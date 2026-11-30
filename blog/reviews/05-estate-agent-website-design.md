@@ -195,3 +195,125 @@ matter. Pass requires no unverified facts.
    for vendors and landlords." says it plainly.
 7. Title (64 chars) could drop to <= 60: "Estate Agent Website Design: Win
    More Instructions in the UK" is 60.
+
+## Round 2
+
+Re-reviewed 2026-11-30 against the revised draft.
+
+### Checks re-run
+
+- Sanity check: 2,363 words, 6 FAQs, images B05-1 to B05-3. Only "missing
+  image files" (expected). No PROBLEM lines.
+- Title 60 chars, seoTitle 51, seoDescription 152, excerpt 206, slug
+  unchanged.
+- Question-H2 answers: 54, 57, 54, 53, 56, 55 words (all 40 to 60). The
+  local SEO answer was re-counted after its edit and is 56.
+- FAQ unchanged (60 to 66 words each).
+- External links in body: 8 distinct (cap 8). Internal links: 7 distinct, all
+  existing routes.
+- No em or en dashes, no banned words, British spelling. Secondary keywords
+  "estate agent websites" and "valuation leads" now appear once each.
+
+### Required changes from round 1
+
+1. NTSELAT date: done. Line 111 now reads "has been withdrawn now that the
+   Act's consumer rules apply from 6 April 2025". Propertymark supports this
+   wording and names Parts A, B and C. Today's Conveyancer (8 May 2025
+   effective date) is in sources as background only. Correct.
+2. £5,000 fee-list penalty: done. The body links
+   `legislation.gov.uk/ukpga/2015/15/part/3/chapter/3`. I re-opened it: it
+   holds s83(3) "must publish a list of the fees on the agent's website" and
+   s87(7)(b) "must not exceed £5,000". Correct.
+3. Fake reviews: done. The CMA short guide is linked. I re-opened it
+   (published 4 April 2025): "reasonable and proportionate steps to prevent
+   and remove fake reviews, concealed incentivised reviews ...". Correct.
+4. Scottish rules: done, linked at line 123. mygov.scot now returns a 202
+   bot-check page to curl. In round 1 today it returned 200 with "required by
+   law to: follow a Letting Agent Code of Practice; be registered on the
+   Scottish Letting Agent Register". Verified.
+5. Google wording: done ("how well known a business is"; "Prominence (Google
+   also calls it popularity)"). Matches the en-GB help page.
+6. Secondary keywords: done (line 53 and step 7).
+
+### New source: Renters' Rights Act overview
+
+GOV.UK "Renters' Rights Act: an overview for landlords" (MHCLG, published 1
+May 2026, applies to England): "These changes came into effect on 1 May
+2026". It also says adverts must publish an asking rent, and landlords cannot
+encourage bidding or accept offers above the advertised rent. This supports
+line 109 "Since 1 May 2026, under the Renters' Rights Act 2025".
+
+This source sits in front matter only. The body link on that sentence goes
+to the GOV.UK rental-bidding guide. That guide supports the rule itself
+(specific amount, no range, no offers above it, £7,000 first-offence fine)
+and is the post-reform version: it has a section "If the tenancy started
+before 1 May 2026". It does not name the Act. All 8 body links are needed for
+other legal claims, and the Act's name and start date are verified. So I am
+treating this as verified and adequately evidenced, and not requiring a
+change. If a link slot ever frees up, link "Renters' Rights Act 2025" to the
+overview.
+
+### Suggestions taken from round 1
+
+The writer took suggestions 1 to 7:
+- AshVille is now called a holiday-let business.
+- The Act and its start date are named.
+- WCAG checklist item and virtual tour line added.
+- "no per-lead or listing fee" and "lose fewer enquiries" replace the
+  overstated lines.
+- The contrast pattern is gone.
+- The title is now 60 characters.
+
+AshVille is now unambiguous and a fair fit.
+
+### Cookie line
+
+The compliance list lost the cookie item and now has only "A privacy notice
+that matches what the site really collects". Restore one plain, unlinked
+line. Cookie consent is standard UK GDPR/PECR practice that BRIEF section 5
+asks for. Phrased as advice, it makes no statistic or contested legal claim,
+so it needs no source. Add as the last item of the compliance list:
+"A cookie banner that lets visitors refuse non-essential cookies as easily as
+they accept them". It adds about 14 words, so the body stays under 2,400.
+
+### Hard rules
+
+All pass:
+- No Nirman prices; only statutory fines.
+- "Get a quote" goes to `/get-a-quote/` and "Book a demo" to `/nirman-crm/`.
+- No ads or social media services.
+- No invented clients or UK clients.
+- The image brief is unchanged and compliant.
+
+### Scores (round 2)
+
+- Search intent and coverage vs UK top 3: 23/25
+- On-page SEO: 19/20
+- AEO: 14/15
+- GEO: 13/15 (Act name and date sourced in front matter only, see above)
+- Writing quality and voice: 9/10
+- Conversion: 9/10
+- Image brief: 5/5
+
+**Total: 92/100**
+
+Verdict: PASS
+
+### Required changes (round 2)
+
+None blocking. Make these two small edits before import (no re-review
+needed):
+
+1. Line 53 grammar: the subject is now plural. Replace "what the law says it
+   must show" with "what the law says they must show".
+2. Restore the cookie item in the compliance list (line 121 area): add
+   "- A cookie banner that lets visitors refuse non-essential cookies as
+   easily as they accept them".
+
+### Suggestions (round 2, optional)
+
+1. If a future edit removes an external link, use the slot to link "Renters'
+   Rights Act 2025" (line 109) to
+   https://www.gov.uk/guidance/renters-rights-act-an-overview-for-landlords.
+2. In front matter, the separate s83 and s87 entries are now redundant with
+   the chapter URL. Keeping them is harmless.

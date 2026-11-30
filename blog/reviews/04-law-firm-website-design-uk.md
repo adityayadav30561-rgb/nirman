@@ -259,3 +259,116 @@ claims, and several claims sourced only in the front matter.
   working days after adding them in mySRA; worth a clause in the bullet.
 - Consider a round-2 article "SRA rules for solicitor websites" that goes
   deeper on enforcement and the price-page template, linked from here.
+
+## Round 2
+
+Re-reviewed 2026-11-30: draft `blog/drafts/04-law-firm-website-design-uk.md`
+and image brief `blog/images/04-law-firm-website-design-uk.md` (renamed for
+the new slug).
+
+### Checks run
+
+- `sanity_import.py check`: no PROBLEM lines; 2,388 words (within 2,400),
+  6 FAQs, images B04-1 to B04-4 (files missing, as expected). No `:::note`
+  blocks remain (the Scotland note was removed), so the plain-text rule is
+  met.
+- Lengths: title 60, seoTitle 52, seoDescription 148, excerpt 200, slug 26.
+- Answers under question H2s: 55, 47, 56, 57, 58 words. FAQ answers: 60,
+  61, 59, 59, 64, 63 words.
+- Primary keyword in the first 100 words, title, seoTitle, seoDescription,
+  slug and an H2.
+- External links in the body: 8, all distinct (cap is 8). Internal links:
+  7 (6 distinct pages, all routes exist).
+- Voice: no dashes, no banned words or clichés, British spelling
+  ("medium-sized" is the only "-ized" form, correctly).
+- Hard rules: no Nirman prices (the only £ figures are the SRA's £100,000
+  rule threshold and its £750 and £1,500 fines); CTAs "Get a quote" and
+  "Book a demo"; the ads sentence was removed; no PPC or social media
+  services; no invented or UK clients; closing now says "businesses".
+  Image brief unchanged apart from the title line; still compliant.
+
+### Sources re-opened
+
+- SRA first fixed penalties release (final URL
+  `https://www.sra.org.uk/news/news/releases/2023/first-fixed-fines/`,
+  200): 16 November 2023, £750 to three firms for transparency breaches
+  (key stages and timescales, experience and qualifications, disbursements
+  and VAT), further £1,500 possible. Body sentence matches.
+- SRA badge Q&A (final URL `/solicitors/resources/fees/digital-badge-q-a/`,
+  200, no redirect): 25 Nov 2019, Yoshki, mySRA, daily date check, 24
+  hours, up to 5 working days for several websites, still state SRA
+  number, 79% of nearly 2,000. All match.
+- ICO guidance on storage and access technologies (200): updated for the
+  Data (Use and Access) Act 2025; the exceptions chapter confirms the
+  "statistical purposes" exception and the "simple means of objecting",
+  and that no advertising purpose meets the strictly necessary exception.
+  The body sentence ("advertising and most tracking cookies still need
+  consent ... narrow exceptions, such as some analytics, that still need a
+  simple way to object") is accurate. Note the ICO marks parts of this
+  guidance as still in draft; the wording is hedged enough.
+- SRA Transparency Rules, rule 1.2: "Rule 1.1 does not apply to publicly
+  funded work." Body sentence matches.
+- Year three evaluation: new wording (published October 2023; 42% "of
+  firms offering the listed services"; "small and medium-sized
+  businesses") matches the report.
+
+### Required changes from Round 1
+
+1. Slug `law-firm-website-design-uk`: done.
+2. Cookies sentence rewritten, ICO link and source updated, checklist item
+   changed: done, and accurate.
+3. Eight body links exactly as specified; badge Q&A moved to the first
+   badge paragraph with the final URL; CWV thresholds and web.dev removed;
+   Scotland note removed and intro reworded; WCAG unlinked: done. The SRA
+   "who we are" and SLCC sources remain in front matter supporting only
+   FAQ 3, which is acceptable.
+4. Fixed penalties sentence replaces "monitors compliance": done.
+5. Research dated and described accurately: done.
+6. "describe the experience and qualifications ... and their
+   supervisors": done.
+7. "Most firms" removed from FAQ 2 and the B04-2 caption: done.
+8. PDF sentence softened: done.
+9. "businesses" in the closing section: done.
+10. Structured data H3 (69 words, no link, no overclaim: "It does not
+    guarantee a rich result"): done. It covers firm details, practice
+    areas as services, solicitors as people and FAQs, which closes the gap
+    with the strongest competitor.
+11. Cliché replaced: done.
+12. Checks re-run: all within limits (see above).
+
+Optional suggestions also taken: new seoTitle, answer-first excerpt,
+legal-aid exclusion, FAQ 1 wording, "kind of site we build", the 5
+working days.
+
+### Scores
+
+| Criterion | Max | Score |
+|---|---|---|
+| Search intent and coverage against the UK top 3 | 25 | 23 |
+| On-page SEO | 20 | 19 |
+| AEO | 15 | 14 |
+| GEO | 15 | 14 |
+| Writing quality and voice | 10 | 9 |
+| Conversion | 10 | 9 |
+| Image brief | 5 | 5 |
+| **Total** | **100** | **93** |
+
+Verdict: PASS
+
+No rule breaks, every statistic and legal claim in the body is linked to a
+source I opened and checked.
+
+### Required changes
+
+None.
+
+### Suggestions (optional)
+
+- "That is the gap most firms still need to close." The 2023 data supports
+  "more than half" (the SRA's own phrase) but not "still" today. Consider
+  "In 2023 that was the gap for more than half of them."
+- Optionally mention the SRA's January 2024 round of fixed penalties (seven
+  more firms) if a link slot frees up later; it shows enforcement is
+  ongoing.
+- The Digital Markets, Competition and Consumers Act 2024 ban on fake
+  reviews would still add depth to FAQ 4 if sourced.

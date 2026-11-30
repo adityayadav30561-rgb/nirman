@@ -50,7 +50,7 @@ sources:
 
 Good **estate agent website design** has one job that Rightmove and Zoopla will never do for you: it turns local homeowners and landlords into valuation requests. Portals bring buyers and tenants to your listings. Your own website wins the instructions that create those listings in the first place.
 
-This guide covers what UK estate agent websites need, for sales and lettings, what the law says it must show, how to rank in your own patch, and what drives the cost of building one.
+This guide covers what UK estate agent websites need, for sales and lettings, what the law says they must show, how to rank in your own patch, and what drives the cost of building one.
 
 ## Do estate agents need a website if they use Rightmove?
 
@@ -119,6 +119,7 @@ A compliance block for your website:
 - Price or rent, tenure and council tax band on every listing
 - Full fees shown upfront, with no charges added late (drip pricing is banned)
 - A privacy notice that matches what the site really collects
+- A cookie banner that lets visitors refuse non-essential cookies as easily as they accept them
 
 Wales and Scotland have their own rules in places: letting agents in Scotland, for example, [must be on the Scottish Letting Agent Register](https://www.mygov.scot/letting-agent-registration/) and follow its code of practice. Check with your redress scheme or a trade body such as Propertymark if you work across borders.
 
