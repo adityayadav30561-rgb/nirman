@@ -1,5 +1,5 @@
 ---
-title: "Accountant Website Design: What UK Practices Need to Win Clients"
+title: "Accountant Website Design UK: What Your Practice Needs"
 slug: "accountant-website-design-uk"
 excerpt: "Good accountant website design makes a firm easy to find, easy to trust and easy to contact. For UK practices that means clear specialisms, the legal disclosures, local SEO and fast replies to enquiries."
 category: "Accountants"
@@ -14,19 +14,19 @@ faq:
   - q: "Should an accountant show fees on their website?"
     a: "It helps if your work suits it. Fixed monthly packages for sole traders or small limited companies are easy to show and filter out poor-fit enquiries. Where fees depend on the size and state of the books, explain what drives the fee and offer a quick call instead. Either way, say how you charge so visitors are not left guessing."
   - q: "Can I put the ICAEW or ACCA logo on my website?"
-    a: "Only if your firm meets each body's rules. ACCA says its logo may be used only by members with a current practising certificate, by firms controlled overall by holders of recognised accountancy qualifications. ICAEW restricts its member firm logo to practising member firms and has separate rules on the description 'chartered accountants'. Check both before adding badges."
+    a: "Only if your firm meets each body's rules. ACCA says its logo may be used only by members with a current practising certificate, by firms controlled overall by holders of recognised accountancy qualifications. ICAEW has separate rules on its logos and on who may use the description 'chartered accountants', which depend on your practising status and ownership. Check both before adding badges."
   - q: "Do I need a cookie banner on my accounting firm's website?"
-    a: "If your site sets non-essential cookies, such as analytics or advertising tags, yes. Under the UK's Privacy and Electronic Communications Regulations, the ICO says you must tell people about the cookies and get clear, active consent. Cookies that are strictly necessary for the site to work are exempt. A privacy notice is needed whatever you decide."
+    a: "Usually, yes. Advertising cookies and most third-party tracking need visitors' consent before they are set. Since the Data (Use and Access) Act 2025, the ICO allows analytics used only to measure how your own site is used without consent, if you tell visitors and give them a simple, free way to object. Strictly necessary cookies are exempt. You still need a privacy notice."
   - q: "Should I use a website builder or a template for my practice?"
     a: "A builder or template can work for a new sole practitioner who needs a simple site quickly. It tends to fall short once you want specialism pages, location pages, structured data, fast load times and forms that connect to your systems. Many practices start on a template and move to a custom build when growth depends on search."
-  - q: "How many people does Making Tax Digital for Income Tax affect?"
-    a: "HMRC said in February 2026 that more than 860,000 sole traders and landlords with qualifying income over £50,000 needed to start from 6 April 2026. The threshold falls to £30,000 from April 2027 and £20,000 from April 2028, so many more will look for an accountant who can handle quarterly updates."
+  - q: "Should my accountancy website have a client portal?"
+    a: "A link to one helps, but you rarely need to build your own. Many practice and document software packages include a secure client portal, and the website can simply link to it from the header. That keeps sensitive files off the website itself and gives clients one familiar place to upload records and sign documents."
   - q: "How long does it take for a new accountant website to rank on Google?"
     a: "There is no fixed timescale. It depends on how competitive your town and specialism are, the age and links of your domain, the quality of your pages and the state of your Google Business Profile. Specific searches, such as an accountant for landlords in one town, usually move sooner than broad ones such as accountant London."
 sources:
   - url: "https://www.gov.uk/government/news/act-now-864000-sole-traders-and-landlords-face-new-tax-rules-in-two-months"
     supports: "HMRC, 5 February 2026: more than 860,000 sole traders and landlords over £50,000 must use MTD for Income Tax from 6 April 2026; quarterly updates; those with a tax agent should speak to them."
-  - url: "https://www.gov.uk/guidance/check-if-youre-eligible-for-making-tax-digital-for-income-tax"
+  - url: "https://www.gov.uk/guidance/find-out-if-and-when-you-need-to-use-making-tax-digital-for-income-tax"
     supports: "MTD for Income Tax thresholds: £50,000 from 6 April 2026, £30,000 from 6 April 2027, £20,000 from 6 April 2028; partnerships later."
   - url: "https://www.gov.uk/running-a-limited-company/signs-stationery-and-promotional-material"
     supports: "A limited company's website must show its registered number, registered office address, where it is registered and that it is a limited company."
@@ -38,15 +38,15 @@ sources:
     supports: "Google local ranking is based mainly on relevance, distance and prominence; prominence includes links and the number of reviews; more reviews and positive ratings can help."
   - url: "https://www.accaglobal.com/uk/en/member/sectors/smp/marketing/logo.html"
     supports: "ACCA logo: only members with a current practising certificate; firm must be controlled overall by holders of recognised accountancy qualifications (Rulebook section B4, paragraph 20)."
-  - url: "https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guide-to-pecr/cookies-and-similar-technologies/"
-    supports: "ICO: tell people about cookies and get active consent; exemption for strictly necessary cookies."
+  - url: "https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guidance-on-the-use-of-storage-and-access-technologies/what-are-the-exceptions/"
+    supports: "ICO: five exceptions to consent for storage and access, including strictly necessary and statistical purposes (analytics); a simple, free means of objecting is required for the statistical exception."
   - url: "https://www.icaew.com/membership/offers-discounts-and-services/promoting-your-practice/member-logos"
     supports: "ICAEW: only practising member firms can use the member firm logo, including on websites."
-  - url: "https://www.aat.org.uk/licensed-accountants"
-    supports: "AAT licensed members offer accounting and bookkeeping services and are listed in AAT's licensed member directory."
+  - url: "https://www.aat.org.uk/businesses-employers/find-accountant-bookkeeper"
+    supports: "AAT licensed members offer accountancy and bookkeeping services; AAT provides a directory to find them."
 ---
 
-Good accountant website design turns a stranger who typed "accountant for landlords near me" into a booked call. In plain terms, the site must say who you serve, prove you are qualified and regulated, show up in local searches and make getting in touch effortless. This guide covers what an accountant's website should include, what UK rules say it must show, how Making Tax Digital is changing what people search for, how accountants and bookkeepers win clients online, and a checklist you can work through this week.
+Good accountant website design turns a stranger who typed "accountant for landlords near me" into a booked call. In plain terms, the site must say who you serve, prove you are qualified and regulated, show up in local searches and make getting in touch easy. This guide covers what an accountant's website should include, what UK rules say it must show, how Making Tax Digital is changing what people search for, how accountants and bookkeepers win clients online, and a checklist you can work through this week.
 
 Accountancy is a trust purchase. A client who signs up for year-end accounts may stay for years and add payroll and VAT, so each enquiry is valuable and the website is where a prospect decides whether to call.
 
@@ -54,7 +54,7 @@ Accountancy is a trust purchase. A client who signs up for year-end accounts may
 
 An accountant's website should include a home page that names the clients you serve, a page for each service, pages for your specialisms, real profiles of the people, an honest account of how you charge, your regulatory and legal details, and a way to get in touch on every page. Each page should answer one question a prospect has.
 
-![A simple site map for an accountancy practice, with the home page linking to services, specialisms, people, fees and contact.](B06-2 "Every page answers one question a prospect is asking.")
+![A simple site map for an accountancy practice, with the home page linking to services, specialisms, people, fees, contact and a legal information page.](B06-2 "Every page answers one question a prospect is asking.")
 
 ### A home page that names who you serve
 
@@ -62,7 +62,7 @@ An accountant's website should include a home page that names the clients you se
 
 ### Service pages written around the problem
 
-People do not search for "compliance services". They search for "self assessment tax return help", "VAT return accountant" or "payroll for a small business". Give each service its own page, named the way clients describe it. Say what is included and what happens next. A single page listing twelve services ranks for none of them.
+People do not search for "compliance services". They search for "self assessment tax return help", "VAT return accountant" or "payroll for a small business". Give each service its own page, named the way clients describe it. Say what is included and what happens next. A single page listing twelve services rarely ranks for any of them.
 
 ### Specialism pages
 
@@ -82,7 +82,7 @@ A phone number in the header, a short enquiry form on each service page and a cl
 
 ## What must a UK accounting firm's website show by law?
 
-A UK accounting firm's website must carry the legal details for its business type, such as a limited company's registered number and registered office, and the information required by the Provision of Services Regulations 2009, including professional body, VAT number and professional indemnity insurer. It must also respect the rules on who may use "chartered accountants" and professional logos.
+A UK accounting firm's website must carry its legal details, such as a limited company's registered number and registered office, and the information required by the Provision of Services Regulations 2009, including professional body, VAT number and professional indemnity insurer. Good accounting firm website design also respects the rules on who may use "chartered accountants" and professional logos.
 
 ### Company details
 
@@ -96,11 +96,11 @@ Registered auditors should also quote their audit register reference, as the sam
 
 ### "Chartered accountants" and professional logos
 
-Membership badges build trust, but they come with rules. ICAEW warns that [ownership structure decides](https://www.icaew.com/regulation/regulatory-news/regulatory-news-2024-03/are-you-sure-your-firm-is-allowed-to-use-the-description-chartered-accountants) whether a firm may describe itself as "chartered accountants". Its example: a chartered accountant who owns a company 50:50 with a spouse who is not one is not automatically allowed to use the description. ACCA's rulebook allows its logo only where a member holds a current practising certificate and the firm is controlled overall by holders of recognised accountancy qualifications. Check before your designer adds the badges.
+Membership badges build trust, and chartered accountant website design has to follow their rules. ICAEW warns that [ownership structure decides](https://www.icaew.com/regulation/regulatory-news/regulatory-news-2024-03/are-you-sure-your-firm-is-allowed-to-use-the-description-chartered-accountants) whether a firm may describe itself as "chartered accountants". Its example: a chartered accountant who owns a company 50:50 with a spouse who is not one is not automatically allowed to use the description. [ACCA's rulebook](https://www.accaglobal.com/uk/en/member/sectors/smp/marketing/logo.html) allows its logo only where a member holds a current practising certificate and the firm is controlled overall by holders of recognised accountancy qualifications. Check before your designer adds the badges. The same care applies to your copy: avoid claims you cannot prove, such as "the leading accountants in Leeds", and get a client's permission before naming them or quoting their review.
 
 ### Privacy notice and cookies
 
-You handle sensitive financial data, so clients expect a clear privacy notice that explains what you collect through the website and why. If the site uses analytics or other non-essential cookies, you need visitors' consent before they are set, with a real choice to refuse.
+You handle sensitive financial data, so clients expect a clear privacy notice that explains what you collect through the website and why. Advertising cookies and most third-party tracking still need visitors' consent before they are set. Since the Data (Use and Access) Act 2025, the [ICO's guidance](https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guidance-on-the-use-of-storage-and-access-technologies/what-are-the-exceptions/) allows analytics used only to measure how your own site is used without consent, as long as you tell visitors and give them a simple, free way to object.
 
 :::note Put it in one place
 Create a single "Legal and regulatory information" page for your company details, regulator, PII insurer and VAT number, and link to it from every footer. It is easy to keep current when your insurer changes.
@@ -110,7 +110,7 @@ Create a single "Legal and regulatory information" page for your company details
 
 Your website should treat Making Tax Digital for Income Tax as a service, not a news item. Give it a dedicated page that explains who is affected and when, what your practice does each quarter, which software you support, and how to get started. Then link to it from your sole trader and landlord pages.
 
-The numbers explain why. HMRC said in February 2026 that [more than 860,000 sole traders and landlords](https://www.gov.uk/government/news/act-now-864000-sole-traders-and-landlords-face-new-tax-rules-in-two-months) with qualifying income over £50,000 had to start using MTD for Income Tax from 6 April 2026, sending quarterly updates through compatible software. HMRC's own advice to them was to speak to their tax agent. The [threshold then falls](https://www.gov.uk/guidance/check-if-youre-eligible-for-making-tax-digital-for-income-tax) to £30,000 from 6 April 2027 and £20,000 from 6 April 2028.
+The numbers explain why. HMRC said in February 2026 that [more than 860,000 sole traders and landlords](https://www.gov.uk/government/news/act-now-864000-sole-traders-and-landlords-face-new-tax-rules-in-two-months) with qualifying income over £50,000 had to start using MTD for Income Tax from 6 April 2026, sending quarterly updates through compatible software. HMRC told those who use a tax agent to speak to them about preparing. The threshold then falls to £30,000 from 6 April 2027 and £20,000 from 6 April 2028.
 
 Each step down brings in people who have never reported quarterly, and many will search before they ask anyone. A plain-English MTD page, written for a landlord in Bristol or an electrician in Derby, can win those searches.
 
@@ -127,20 +127,20 @@ Accountants get more clients online by being specific about who they serve, appe
 
 1. **Choose two or three specialisms.** Build a page for each, with the language and problems of that client group.
 2. **Complete your Google Business Profile.** Add the right category, your services, opening hours, real photographs and a link to your site.
-3. **Ask every happy client for a Google review.** Make it easy with a direct link in your sign-off email after the accounts are filed.
+3. **Ask every client for a Google review.** Make it easy with a direct link in your sign-off email after the accounts are filed. Google does not allow asking only the happy ones.
 4. **Answer real questions in writing.** "Do I need to register for VAT?" or "Can I claim for my van?" are searches your future clients type today.
 5. **Make contact simple on mobile.** Tap-to-call, a short form and a clear promise of when you will reply.
 6. **Reply fast and follow up.** An enquiry at 9 pm in January, a week before the self assessment deadline, goes to whichever practice answers first.
 
 ![A flow from a Google search to a practice's specialism page, then an enquiry form, then a reply and a booked call.](B06-3 "The website is one step in the path from search to signed client.")
 
-The last step is where practices lose work they have already won. Enquiries arrive by form, email, phone and messages, and in January nobody has time to chase them. This is the work we do at Nirman: we design [accountant websites](/services/websites/) around specialism pages and short forms, and connect them to [Nirman CRM](/nirman-crm/), which puts every enquiry in one inbox, sends an instant first reply and reminds you to follow up. [Get a quote](/get-a-quote/).
+The last step is where practices lose work they have already won. Enquiries arrive by form, email, phone and messages, and in January nobody has time to chase them. This is the work we do at Nirman: we design [websites](/services/websites/) around specialism pages and short forms, and connect them to [Nirman CRM](/nirman-crm/), which puts every enquiry in one inbox, sends an instant first reply and reminds you to follow up. [Get a quote](/get-a-quote/).
 
 ## Accountant SEO: how does an accounting firm get found on Google?
 
 An accounting firm gets found on Google by combining local SEO and page-level SEO. Locally, that means a complete Google Business Profile, steady reviews and consistent contact details everywhere. On the website, it means one page per service and specialism, location pages for towns you genuinely serve, fast pages and clear headings that answer questions.
 
-Google says local results are based mainly on [relevance, distance and prominence](https://support.google.com/business/answer/7091), and that prominence draws on things such as how many sites link to you and how many reviews you have. You cannot change distance, but you can improve relevance with complete information and prominence with reviews and links from local organisations such as your chamber of commerce.
+Google says local results are based mainly on [relevance, distance and how well known a business is](https://support.google.com/business/answer/7091), which it calls prominence and which draws on things such as how many sites link to you and how many reviews you have. You cannot change distance, but you can improve relevance with complete information and prominence with reviews and links from local organisations such as your chamber of commerce.
 
 ### Location pages that are not thin
 
@@ -149,6 +149,8 @@ A page for each town you serve can help, but only if it says something true and 
 ### Technical basics
 
 Your pages should load quickly on a mobile phone, pass Google's Core Web Vitals, use HTTPS and carry structured data (schema.org has an AccountingService type) so search engines read your name, address, phone and opening hours correctly.
+
+Make the site easy for everyone to use: aim for WCAG 2.2 level AA, with readable text contrast, labelled form fields, keyboard access and alt text on images.
 
 ### Being quoted by AI answers
 
@@ -162,7 +164,7 @@ Bookkeeping website design follows the same principles, with a sharper focus on 
 
 A bookkeeper is often hired by an owner who is behind on receipts and dreading it. Calm that worry: show the monthly routine in three or four steps and say plainly how you handle client data.
 
-If you are an AAT licensed member, say so: AAT runs a public directory of licensed members who offer accounting and bookkeeping services, and prospects can check it. Many bookkeepers now support MTD quarterly updates too, so a short MTD page earns its place here as well.
+If you are an AAT licensed member, say so: AAT runs a [public directory of licensed members](https://www.aat.org.uk/businesses-employers/find-accountant-bookkeeper) who offer accounting and bookkeeping services, and prospects can check it. Many bookkeepers now support MTD quarterly updates too, so a short MTD page earns its place here as well.
 
 ## What affects the cost of accountant website design?
 
@@ -188,15 +190,15 @@ Ask any agency to price these separately so you can compare like with like.
 - Phone number, short form and "Book a call" on every page.
 - Company details, VAT number, regulator and PII insurer on a linked legal page.
 - Professional descriptions and logos used only within ICAEW, ACCA or AAT rules.
-- A privacy notice and a cookie banner that allows refusal.
+- A privacy notice, and consent or a simple opt-out for every non-essential cookie.
 - A Making Tax Digital page for sole traders and landlords.
-- Fast mobile pages with structured data for your practice.
+- Fast, accessible mobile pages with structured data for your practice.
 - A system that replies to every enquiry and reminds you to follow up.
 
 ## How Nirman can help accountants and bookkeepers
 
-Nirman designs and builds websites for professional services firms, with the pages this guide describes: specialism pages, a proper legal and regulatory page, MTD content and short enquiry forms that work on a phone. Our [SEO team](/services/seo/) then works on your Google Business Profile, local pages and answers that AI tools can quote. You can see the sites, apps and search results we have delivered on [our work page](/work/).
+For an accountancy practice, Nirman would design and build a website with the pages this guide describes: specialism pages, a proper legal and regulatory page, MTD content and short enquiry forms that work on a phone. Our [SEO team](/services/seo/) then works on your Google Business Profile, local pages and answers that AI tools can quote. You can see the sites, apps and search results we have delivered on [our work page](/work/).
 
 Start by running your current site through the [free SEO audit](/tools/seo-audit/) to see what is holding it back. When you are ready, tell us about your practice and [get a quote](/get-a-quote/).
 
-If enquiries slip through the cracks in January, Nirman CRM gathers every form, email, call and message into one inbox and reminds your team to follow up. [Book a demo](/nirman-crm/).
+If enquiries go unanswered in January, Nirman CRM gathers every form, email, call and message into one inbox and reminds your team to follow up. [Book a demo](/nirman-crm/).

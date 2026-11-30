@@ -166,3 +166,116 @@ the front matter. All are quick fixes.
 6. Northern Ireland: tourist accommodation there must be certified by
    Tourism NI. If you verify it, name it instead of "Wales and Northern
    Ireland have their own rules".
+
+## Round 2
+
+Re-reviewed 2026-11-30 against the revised draft.
+
+### Checks run
+
+- Sanity check: 2,344 body words (within 1,800 to 2,400), 6 FAQs, images
+  B08-1 to B08-4, no PROBLEM lines (only the expected missing image files).
+  There are no `:::note` blocks in the draft, so the plain-text rule for
+  notes does not apply.
+- Answers under question H2s: 56, 59, 55 (new), 55, 52, 56, 59 words. FAQ
+  answers: 65, 61, 58, 59, 63, 60. All within range.
+- External links in the body: exactly 8. Internal links unchanged (six distinct
+  pages, all exist). No em dashes, no banned words, British spelling.
+- Hard rules: still no breaks. The new H2 names no prices and offers no
+  ads or social media services. CTAs unchanged and correct.
+- Image brief: unchanged, and every placement it names still exists in the draft.
+
+### Round 1 required changes
+
+1. Airbnb repeat bookings: **done**, and correctly. Line 51 (intro), line 59
+   (£186 is now "For example", net of card and booking-system costs), line 61
+   (repeat-booking sentence) and line 109 (no "book direct next time"
+   message for Airbnb guests) all match Airbnb help article 2799.
+2. ICO links: **done**. The soft opt-in link (line 113) goes to the
+   electronic mail marketing page. The cookies link (line 171) goes to the
+   root page of the ICO's storage and access guidance, not the exceptions
+   page. I re-opened it: it is the guidance hub, "last updated 29 April 2026",
+   says the guidance was finalised after the consultation "on the changes
+   to PECR following the Data (Use and Access) Act", and its contents list
+   the statistical and appearance exceptions and "what does 'a simple means
+   of objecting' mean?". The exceptions page does not mention the Act, so
+   the root page fits the sentence better, since that sentence now cites the
+   Act. **Accepted.**
+3. Structured data: **done** ("and reviews" removed; line 150).
+4. England registration: **done** ("is expected to begin in March 2027",
+   line 157). The FHL tax sentence was also cut, as suggested.
+
+Suggestions taken: the "How do I build" section, "several days to several
+weeks" in the FAQ, softened generalisations at lines 73 and 114.
+
+### New section: "How do I build a holiday let website?"
+
+The answer is 55 words, followed by a three-item bullet list. It answers
+the head-term intent the vendor results cover (booking-system site, builder
+plus widget, custom site), makes no factual claims that need a source and
+contains no prices. It closes the main coverage gap from round 1.
+
+### Front-matter-only sources (Google programmes, VisitEngland)
+
+**Acceptable.** These are product and programme facts, not statistics or
+legal claims. Each names its primary source in the text ("Google says",
+"Google's holiday rentals programme", "VisitEngland publishes"), and I
+checked all three in round 1. The body is at the 8-link cap, and every
+current link carries a statistic, a legal rule or a platform rule, so none
+should be swapped out. No swap required.
+
+### New issues found
+
+- Line 73: "Guests often browse on a mobile phone, often from a link a
+  friend sent": "often" twice, from the round 1 softening.
+- Line 171: the data paragraph is now one 81-word sentence with a nested
+  parenthesis and four "and"s. It breaks the voice rule (one idea per
+  paragraph, short sentences), and "the analytics and display-preference
+  cookies that no longer need consent" reads as if all analytics cookies
+  are exempt. The FAQ says "some" correctly.
+
+### Round 2 scores
+
+- Search intent and coverage vs UK top 3: 23/25
+- On-page SEO: 19/20
+- AEO: 14/15 (the FAQ "Is a website builder good enough" now overlaps the
+  new H2)
+- GEO: 13/15
+- Writing quality and voice: 8/10
+- Conversion: 9/10
+- Image brief: 5/5
+
+**Total: 91/100**
+
+Verdict: PASS
+
+All round 1 facts are now accurate, sourced and verified, and no client
+rule is broken. The two copy edits below are required before publishing.
+They change no facts and need no further review.
+
+### Required changes (copy edits before publishing)
+
+1. Line 73: replace "Guests often browse on a mobile phone, often from a
+   link a friend sent, so the button must be reachable with a thumb." with
+   "Guests often browse on a mobile phone, sometimes from a link a friend
+   sent, so the button must be reachable with a thumb."
+2. Line 171: replace the paragraph with:
+   "A booking form collects names, addresses and sometimes details of
+   children or disabilities. You need a privacy notice that says what you
+   keep and why, and a payment provider that handles card details so your
+   site never stores them.
+
+   Cookies for advertising and most tracking need consent first. Since the
+   Data (Use and Access) Act 2025, some analytics cookies and cookies that
+   remember display preferences can be set without consent, but only if you
+   tell visitors and give them a simple, free way to object (see [the ICO's
+   guidance](https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guidance-on-the-use-of-storage-and-access-technologies/))."
+
+### Suggestions (optional)
+
+1. Reword the FAQ "Is a website builder good enough for a holiday let?" so
+   it does not repeat the new H2. For example: "Can I use the free website
+   my booking system gives me?", with the answer focused on when to move on
+   from it.
+2. As in round 1: visitor levies (Edinburgh, Wales) and Tourism NI
+   certification would add UK depth, if verified and if a link slot is freed.

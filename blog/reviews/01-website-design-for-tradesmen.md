@@ -223,3 +223,14 @@ R2-2. **Trim the "What is the best website for tradesmen?" answer to 60 words or
 Once R2-1 and R2-2 are done, and the sanity check shows no PROBLEM line, the
 article passes. A full round 3 is not needed; a check of those two edits and
 the sanity output is enough.
+
+## Round 3
+
+2026-11-30. R2-1 done: the note is plain text and the CMA full guidance is
+linked in the paragraph above, so there are still 8 external links in the
+body. R2-2 done: the answer under "What is the best website for tradesmen?"
+is 57 words. The sanity check shows no PROBLEM line (2,255 words, 7 FAQs;
+only the expected missing image files). There are no rule breaks and no
+unverified facts. Score: 95 / 100 (AEO 15 / 15).
+
+Verdict: PASS

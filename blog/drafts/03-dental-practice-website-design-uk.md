@@ -31,7 +31,7 @@ sources:
   - url: "https://www.w3.org/WAI/standards-guidelines/wcag/"
     supports: "WCAG 2 (2.0, 2.1 and 2.2) is the international standard for making web content accessible to people with disabilities."
   - url: "https://support.google.com/contributionpolicy/answer/7400114"
-    supports: "Google's Maps content policy forbids merchants to selectively solicit positive reviews (front matter only; no spare body link slot)."
+    supports: "Google's Maps content policy forbids merchants to selectively solicit positive reviews."
   - url: "https://www.cqc.org.uk/cqc-ratings-and-promotional-graphics/how-providers-must-display-ratings"
     supports: "Primary dental services are exempt from CQC ratings; registered providers may use 'Regulated by' graphics; providers must not display false or misleading ratings information."
   - url: "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/lawful-basis/a-guide-to-lawful-basis/special-category-data/"
@@ -54,11 +54,11 @@ Patients arrive in different states of mind. One has cracked a tooth on a Saturd
 
 ### Design for the phone first
 
-Many patients will first see your site on a mobile phone, often on the way to somewhere else. Design for that: a tap-to-call number at the top of every page, a booking button that stays in reach, text large enough to read without zooming and pages that load quickly on a weak signal. A slow page costs you twice: patients leave before it loads, and Google ranks it below faster rivals.
+Many patients will first see your site on a mobile phone, often on the way to somewhere else. Design for that: a tap-to-call number at the top of every page, a booking button that stays in reach, text large enough to read without zooming and pages that load quickly on a weak signal. A slow page loses patients before it has even loaded.
 
 ### Make it accessible
 
-Build to [WCAG 2.2](https://www.w3.org/WAI/standards-guidelines/wcag/) level AA, the international standard for accessible web content. In practice that means strong colour contrast, text that can be enlarged without breaking the layout, alt text on every photo, and forms and booking tools that work with a keyboard and a screen reader. Older patients and anxious ones gain most, and they are often the patients a practice most wants to keep.
+Build to [WCAG 2.2](https://www.w3.org/WAI/standards-guidelines/wcag/) level AA, the international standard for accessible web content. In practice that means strong colour contrast, text that can be enlarged without breaking the layout, alt text on every photo, and forms and booking tools that work with a keyboard and a screen reader. Older patients and anxious ones gain most.
 
 ### Show the real practice
 
@@ -81,7 +81,7 @@ The structure that works for most UK practices:
 
 ![A simple map of the pages on a dental practice website, from home page to treatment, team, fees and booking.](B03-2 "Every page leads to one next step: book, call or ask.")
 
-Treatment pages deserve the most effort. A patient researching implants wants to know if they are suitable, how many visits it takes and what it costs before giving you a phone number. A thin page that says "we offer implants, call us" gives Google nothing to rank. The GDC asks that promoted treatments make clear they [may not be appropriate for every patient](https://www.gdc-uk.org/standards-guidance/standards-and-guidance/gdc-guidance-for-dental-professionals/guidance-on-advertising) and depend on assessment; say the same on each treatment page.
+Treatment pages deserve the most effort. A patient researching implants wants to know if they are suitable, how many visits it takes and what it costs before giving you a phone number. A thin page that says "we offer implants, call us" gives Google nothing to rank. When you promote treatments on marketing or social media sites, the GDC requires you to say they [may not be appropriate for every patient](https://www.gdc-uk.org/standards-guidance/standards-and-guidance/gdc-guidance-for-dental-professionals/guidance-on-advertising) and depend on assessment; saying the same on each treatment page is good practice.
 
 This is the work we do at Nirman: we [design and build websites](/services/websites/) around the questions real patients ask, then make sure they load fast and are easy to update when your team or fees change. [Get a quote](/get-a-quote/).
 
@@ -156,7 +156,7 @@ The moment a form asks "what is the problem?" it is likely to collect health inf
 - Ask only for what you need to reply: name, contact details, treatment of interest, preferred time.
 - Do not ask for medical histories on an open web form; collect them at the appointment through your clinical systems.
 - Make sure form submissions are sent securely and do not sit in a shared inbox forever.
-- Link to a privacy notice that explains how you use the data.
+- Link to a privacy notice that explains how you use the data, and use a cookie banner that lets visitors refuse non-essential cookies.
 
 ![A diagram of a patient enquiry moving from website form to the practice team, a same-day reply and a booked appointment.](B03-3 "Speed of reply matters as much as the form itself.")
 
@@ -190,7 +190,7 @@ Ask any agency how they will keep the site compliant after launch and who update
 - "Last updated" date that is genuinely kept current.
 - Fees that are current, clear and separate for NHS and private care.
 - Genuine before and after photos with signed, dated consent and proof.
-- Short enquiry forms and a clear privacy notice.
+- Short enquiry forms, a clear privacy notice and a fair cookie banner.
 - Fast on a mobile phone and meets WCAG 2.2 AA accessibility.
 
 ## How Nirman can help dental practices
