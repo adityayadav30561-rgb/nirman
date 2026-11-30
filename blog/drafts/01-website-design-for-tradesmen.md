@@ -125,7 +125,7 @@ If you want to see where your own site stands on these points, run it through ou
 
 ## What is the best website for tradesmen?
 
-The best website for tradesmen is the one that wins enquiries in your area and that you can keep up to date. For some sole traders that is a well-built template. For a growing firm with several services and towns, a site designed around those services and the way your customers search gives you more control over how each page ranks and turns visits into calls.
+The best website for tradesmen is the one that wins enquiries in your area and that you can keep up to date. For some sole traders that is a well-built template. For a growing firm with several services and towns, a designed site gives you more control over how each page ranks and turns visits into calls.
 
 ### Website builder or designed for you?
 
@@ -158,10 +158,10 @@ Business Companion's guidance says the Digital Markets, Competition and Consumer
 
 ### Reviews on your own website
 
-The Competition and Markets Authority's [short guide for businesses](https://www.gov.uk/government/publications/fake-reviews-cma208/short-guide-for-businesses-publishing-consumer-reviews-and-complying-with-consumer-protection-law) applies to any trader that publishes reviews, including on its own website. It expects you to take reasonable and proportionate steps to prevent fake reviews and concealed incentivised reviews, and to publish a policy that prohibits fake reviews. For a small trade firm that can be a short paragraph on your reviews page saying where the reviews come from, that you do not write, buy or edit them, and that you do not offer rewards for reviews.
+The Competition and Markets Authority's [short guide for businesses](https://www.gov.uk/government/publications/fake-reviews-cma208/short-guide-for-businesses-publishing-consumer-reviews-and-complying-with-consumer-protection-law) applies to any trader that publishes reviews, including on its own website. It expects you to take reasonable and proportionate steps to prevent fake reviews and concealed incentivised reviews, and to publish a policy that prohibits fake reviews. For a small trade firm that can be a short paragraph on your reviews page saying where the reviews come from, that you do not write, buy or edit them, and that you do not offer rewards for reviews. The CMA's [full guidance](https://assets.publishing.service.gov.uk/media/67eeb64fe9c76fa33048c790/CMA208_-_Fake_reviews_guidance.pdf) adds that cherry-picking reviews can itself break the law.
 
 :::note Do not cherry-pick
-The CMA's [full guidance](https://assets.publishing.service.gov.uk/media/67eeb64fe9c76fa33048c790/CMA208_-_Fake_reviews_guidance.pdf) warns that selectively promoting positive reviews, or hiding genuine negative ones, can break the law. Link to your full Google reviews so customers see the whole picture.
+The CMA's full guidance warns that selectively promoting positive reviews, or hiding genuine negative ones, can break the law. Link to your full Google reviews so customers see the whole picture.
 :::
 
 ### Privacy and cookies

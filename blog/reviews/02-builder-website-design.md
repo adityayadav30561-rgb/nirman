@@ -149,3 +149,76 @@ Verdict: REVISE
 - FAQ "Should a builder show prices": "Homeowners are told to compare
   itemised written quotes" could say "The FMB tells homeowners..." to make
   the attribution explicit.
+
+## Round 2
+
+Re-reviewed 2026-11-30 (draft as committed in `9da2eb6`).
+
+### Checks run
+
+- Sanity check: 2,276 words, 7 FAQs, images B02-1 to B02-3. No PROBLEM
+  lines; the draft has no `:::note` blocks, so the new plain-text rule does
+  not bite. Only the expected missing image files.
+- Question-heading answers: 56, 55, 57, 57, 60 words. FAQ answers: 61, 56,
+  54, 53, 56, 64, 52 words. All within limits.
+- External links: 6, all in the body; internal links unchanged (6 pages,
+  all exist). Voice scan clean: no dashes, banned words or American
+  spellings.
+- New and changed sources re-opened: the 2026 business population release
+  (HTTP 200; "846,000 or 15%" of SMEs in construction at the start of
+  2026, published 5 November 2026) and the ICO "What are the exceptions?"
+  page (HTTP 200; statistical purposes exception, with clear information
+  and "a simple means of objecting, free of charge"). Both match the text.
+
+### Required changes from Round 1
+
+1. Statistic updated to 846,000 / 15%, start of 2026, linked to the 2026
+   release; `sources` updated. Done.
+2. Review step now reads "Ask every client for a review ... not only the
+   clients you expect to be pleased", and the reviews section adds the CMA
+   warning on asking only satisfied customers (para 4.5). Done.
+3. Cookie FAQ rewritten; checklist line and `sources` now point to the
+   ICO's current storage and access technologies guidance. The FAQ says
+   "Since the Data (Use and Access) Act 2025 changes" rather than a date.
+   Judgement: accurate and evergreen (the PECR changes came from that Act
+   and are in force), and the body link carries the detail, so this is
+   acceptable. The wording is slightly awkward (see suggestion). Done.
+4. Roofing line now separates NFRC membership from CompetentRoofer, the
+   NFRC's competent person scheme (confirmed on the GOV.UK list). Done.
+5. Closing section now says "we would build your site", with no implied
+   builder clients. Done.
+
+Suggestions also taken up: commercial accreditations named (CHAS,
+Constructionline, SafeContractor, ISO 9001, ISO 45001), an accessibility
+line (alt text, contrast, keyboard-usable form), and "The FMB tells
+homeowners..." in the prices FAQ. None of these adds a statistic or legal
+claim that needs a source.
+
+Nothing new broke: no prices, CTAs still "Get a quote" and "Book a demo",
+no PPC or social media services, no invented clients or UK claims.
+
+### Scores (Round 2)
+
+- Search intent and coverage against the UK top 3: 23 / 25
+- On-page SEO: 19 / 20
+- AEO: 14 / 15
+- GEO: 13 / 15
+- Writing quality and voice: 9 / 10
+- Conversion: 9 / 10
+- Image brief: 5 / 5
+
+**Total: 92 / 100**
+
+Verdict: PASS
+
+### Required changes
+
+None.
+
+### Suggestions (optional)
+
+- Cookie FAQ: "Since the Data (Use and Access) Act 2025 changes, the ICO
+  says" can read as if "changes" were a verb. Consider "Since the Data (Use
+  and Access) Act 2025 changed the rules, the ICO says".
+- Still open from Round 1: an Ofcom mobile-use figure (only if verified)
+  and a link to Google's service-area business help page.

@@ -200,3 +200,105 @@ that contradicts Google policy, one overstated ASA claim, and several unverified
    swapping one for a question people ask that the body does not answer, such as
    "Can I use patient reviews from the NHS website on my own site?" (only if you
    can source the answer) or "Who should own the practice website and domain?".
+
+---
+
+## Round 2 (2026-11-30)
+
+Re-checked the whole revised draft, not only the changed lines.
+
+### Checks run
+
+- Sanity check: 2,362 words, 6 FAQs, images B03-1 to B03-3, no PROBLEM lines
+  (`:::note` block is plain text; missing image files expected).
+- Answers under question headings: 57, 57, 60, CQC H3 now 45, 53, 56, 60, 57.
+  FAQ answers 53 to 60. All within range.
+- Title now 52 characters; seoTitle 55; seoDescription 159; excerpt 179.
+- Body external links: 8 distinct (GDC, W3C, CQC, ASA dental, ASA Botox,
+  Google 7091, NHSBSA, ICO). Within the limit of 8.
+- Voice: no banned words or dashes; British spelling throughout.
+- Re-opened: W3C WCAG overview ("the Web Content Accessibility Guidelines
+  (WCAG) international standard, including WCAG 2.0, WCAG 2.1, and WCAG 2.2"):
+  supports the new H3. Google Maps contribution policy: merchants may not
+  "selectively solicit positive reviews from customers": supports step 5.
+  Google Search Central, page experience: "Core Web Vitals are used by our
+  ranking systems" but "Google Search always seeks to show the most relevant
+  content, even if the page experience is sub-par" (relevant to change R2-1).
+- Hard rules (BRIEF section 3): all pass. No prices, CTAs right, no PPC or
+  social services, no invented claims, image brief unchanged and compliant.
+
+### Round 1 required changes
+
+1. Accessibility H3 with W3C link and checklist item: **done**, well written.
+2. Links within 8, Botox linked in body, Core Web Vitals claim cut: **done**,
+   but the replacement sentence overstates Google (see R2-1; my round 1 wording
+   was at fault).
+3. Review gating: **done**. The Google policy claim is verified; it is a
+   platform policy, not a legal claim, so front-matter-only sourcing is
+   acceptable.
+4. ASA overstatement in body and FAQ 2: **done**.
+5. Unverified experience claims (four places): **done**.
+6. Botox FAQ rewritten with the ASA nuance: **done** (59 words).
+7. CQC answer trimmed (45 words): **done**.
+8. England for the NHS profile; FAQ 1 wording: **done**.
+- Suggestions taken: prominence wording, schema.org Dentist, shorter title, a
+  new ownership FAQ in place of the specialist one, GDC "may not be appropriate"
+  line (but its scope is widened, see R2-2).
+
+### Cookie removal (judged)
+
+The writer removed the cookie banner advice from the forms list and the
+checklist "to stay within 8 links". It did not need a link: it was practical
+advice, not a cited legal claim. BRIEF section 5 names "UK GDPR and cookies" as
+expected depth and the leading competitor covers cookie consent, so removing it
+is a coverage loss for nothing. Restore it as advice (R2-3).
+
+### Scores (Round 2)
+
+- Search intent and coverage against the UK top 3: 22 / 25
+- On-page SEO: 18 / 20
+- AEO: 14 / 15
+- GEO: 13 / 15
+- Writing quality and voice: 9 / 10
+- Conversion: 9 / 10
+- Image brief: 5 / 5
+
+**Total: 90 / 100**
+
+Verdict: REVISE
+
+The score clears 85 and no hard rule is broken, but two claims overstate their
+source, and PASS needs no unverified facts. Three one-line edits; Round 3 will
+only check them.
+
+### Required changes (Round 2)
+
+R2-1. Line 57, overstated Google claim. Replace "A slow page costs you twice:
+patients leave before it loads, and Google ranks it below faster rivals." with
+"A slow page loses patients before it has even loaded." (Google says relevance
+comes first even when page experience is poor, so "ranks it below faster
+rivals" is not supported.)
+
+R2-2. Line 84, GDC scope widened. The GDC rule covers treatments promoted on
+marketing and social networking websites, not every promotion. Replace "The GDC
+asks that promoted treatments make clear they [may not be appropriate for every
+patient](...) and depend on assessment; say the same on each treatment page."
+with "When you promote treatments on marketing or social media sites, the GDC
+requires you to say they [may not be appropriate for every patient](...) and
+depend on assessment; saying the same on each treatment page is good practice."
+(keep the same GDC URL).
+
+R2-3. Restore the cookie advice, with no legal claim and no link needed:
+- Line 159: "Link to a privacy notice that explains how you use the data." to
+  "Link to a privacy notice that explains how you use the data, and use a cookie
+  banner that lets visitors refuse non-essential cookies."
+- Line 193: "Short enquiry forms and a clear privacy notice." to "Short enquiry
+  forms, a clear privacy notice and a fair cookie banner."
+
+### Suggestions (Round 2, optional)
+
+1. Line 61: "they are often the patients a practice most wants to keep" is an
+   unsourced generalisation; "Older and anxious patients gain most." is enough.
+2. Front matter `supports` for the Google policy URL contains a working note
+   ("front matter only; no spare body link slot"). Drop the bracket so only the
+   fact remains, in case `sources` is ever shown.

@@ -20,7 +20,7 @@ faq:
   - q: "Can I build my own builder website with a DIY website builder?"
     a: "You can, and a simple DIY site is better than none. The weak points are usually speed on mobile phones, thin service pages that never rank, and quote forms that ask too little. If your work comes from search rather than word of mouth, a site built for local search will usually pay its way faster."
   - q: "Does a builder website need a cookie banner?"
-    a: "Advertising and most tracking cookies still need the visitor's consent under PECR. Since the Data (Use and Access) Act 2025 changes, the ICO says simple analytics used only to see how your own site is used can be set without consent, if you explain them clearly and give an easy way to opt out. A site with only essential cookies may need no banner."
+    a: "Advertising and most tracking cookies still need the visitor's consent under PECR. Since the Data (Use and Access) Act 2025 changed the rules, the ICO says simple analytics used only to see how your own site is used can be set without consent, if you explain them clearly and give an easy way to opt out. A site with only essential cookies may need no banner."
   - q: "How long does it take to get a builder website ranking on Google?"
     a: "It depends on your competition, your area and how much useful content your site has. A Google Business Profile with reviews can bring calls within weeks. Service pages and project pages for a new site usually take months to rank well for competitive local searches. Adding a finished project each month helps."
 sources:

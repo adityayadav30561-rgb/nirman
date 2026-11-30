@@ -130,3 +130,96 @@ cost-factor bullets. FAQ: 7 questions, 51 to 58 words, none repeat an H2.
 5. Proof: no `work.ts` figure fits trades, and that is fine. If you want one line of proof, "we have built sites for service businesses such as [Aarika Fabric Care](/work/websites/aarika-fabric-care/), a laundry in Lucknow" is true and on-topic. It is not required.
 6. seoTitle is in Title Case while the title is in sentence case. Use one style site-wide (sentence case matches the voice).
 7. Image B01-1: "The phone screen faces the camera ... while he looks at it" is physically awkward and generators often get it wrong. Try "he holds the phone low and turned slightly towards the viewer, glancing down at it" or show the screen over his shoulder. Also add "no gas meter readings or dials with numbers" since boilers often show digits.
+
+## Round 2
+
+Reviewed: 2026-11-30. Sanity check re-run; every round 1 change and every
+new or changed source re-checked.
+
+**Sanity check:** 2,251 words, 7 FAQs, images B01-1 to B01-3. **One PROBLEM:**
+"links and bold are not supported inside a :::note (plain text only)". A note
+on the site is plain text, so the CMA link in "Do not cherry-pick" would show
+as raw brackets (see change R2-1).
+
+### Round 1 changes
+
+1. CMA full guidance linked: done, but inside the `:::note`, which renders as
+   plain text. **Not acceptable** (R2-1).
+2. ICO linked and cookie rule updated: done, and correct. I opened the new ICO
+   page "Guidance on the use of storage and access technologies". It is
+   finalised and was last updated on 29 April 2026, following the consultation
+   on the Data (Use and Access) Act changes to PECR. Its "What are the
+   exceptions?" chapter confirms the "statistical purposes" (analytics)
+   exception. It requires "clear and comprehensive information" and "a simple
+   means of objecting, free of charge", and says "There are no advertising
+   purposes that meet the strictly necessary exception". The body ("some
+   analytics cookies no longer need consent, as long as you tell visitors about
+   them and give a simple, free way to object") and the FAQ (55 words) match
+   it. The H2 answer under "What rules apply..." was also updated to match. The
+   sources entry is updated.
+3. Cost H3: done. The answer is 55 words, stands alone and gives no prices.
+4. CMA wording: done in the FAQ (52 words) and in the body.
+5. Closing section: done ("For a trade business, Nirman would build a site...").
+6. Unsupported claims: both reworded as asked. **Side effect:** the first
+   paragraph under "What is the best website for tradesmen?" is now 66 words,
+   over the 40 to 60 limit (R2-2).
+
+### Suggestions taken up
+
+- Accessibility: done. A checklist item names WCAG 2.2 AA, and "Make the
+  buttons big enough to tap with a cold thumb" was added.
+- "in England" removed from the competent person sentence.
+- Ofcom wording now reads "UK online adults ... on an average day in May
+  2025" with "(published December 2025)". It matches the report text I
+  checked in round 1.
+- seoTitle now uses sentence case.
+- Image B01-1: the phone is now "held low and turned slightly towards the
+  viewer", and "dials with numbers" is excluded.
+- Not taken up: MCS sentence and work.ts proof line (both optional).
+
+### Re-checks
+
+- **External links in the body:** 8, the new maximum. Every statistic and legal
+  claim in the body now has a linked source, apart from the CMA note (R2-1).
+  The service-area claim appears only in the FAQ, which is plain text.
+- **Internal links:** unchanged; all routes exist.
+- **Hard rules:** no prices; "Get a quote" and "Book a demo" are correct; no
+  PPC or social media services; no invented claims; the image prompts still
+  exclude text and logos. **No rule breaks.**
+- **Mechanics:** title 54 characters, seoTitle 47, seoDescription 156,
+  excerpt 198. Question headings answer in 57, 57, 53, **66**, 56, 55 and 56
+  words. Checklist has 12 items. FAQ answers are 52 to 58 words.
+- **Voice:** no em or en dashes, no banned words, British spelling.
+
+### Round 2 scores
+
+- Search intent and coverage against the UK top 3: 23 / 25. Accessibility
+  is now covered. MCS is still missing.
+- On-page SEO: 19 / 20
+- AEO: 13 / 15. One answer is too long, and one sourced link would render
+  broken.
+- GEO: 14 / 15
+- Writing quality and voice: 9 / 10
+- Conversion: 10 / 10
+- Image brief: 5 / 5
+
+**Total: 93 / 100**
+
+The score is above 85, but the sanity check reports a PROBLEM. The CMA legal
+claim would show as broken raw-bracket text on the site, so its source is not
+properly linked in the body. Both fixes below are mechanical.
+
+Verdict: REVISE
+
+### Required changes (round 2)
+
+R2-1. **Move the CMA link out of the note.**
+- In the note "Do not cherry-pick", change "The CMA's [full guidance](https://assets.publishing.service.gov.uk/media/67eeb64fe9c76fa33048c790/CMA208_-_Fake_reviews_guidance.pdf) warns" to plain text: "The CMA's full guidance warns".
+- In the paragraph above ("Reviews on your own website"), change "...and to publish a policy that prohibits fake reviews." to "...and to publish a policy that prohibits fake reviews. Its [full guidance](https://assets.publishing.service.gov.uk/media/67eeb64fe9c76fa33048c790/CMA208_-_Fake_reviews_guidance.pdf) adds that cherry-picking reviews can itself break the law."
+- The body still has 8 external links. Re-run the sanity check: it must show no PROBLEM line.
+
+R2-2. **Trim the "What is the best website for tradesmen?" answer to 60 words or fewer.** Replace the first paragraph with this (57 words): "The best website for tradesmen is the one that wins enquiries in your area and that you can keep up to date. For some sole traders that is a well-built template. For a growing firm with several services and towns, a designed site gives you more control over how each page ranks and turns visits into calls."
+
+Once R2-1 and R2-2 are done, and the sanity check shows no PROBLEM line, the
+article passes. A full round 3 is not needed; a check of those two edits and
+the sanity output is enough.
