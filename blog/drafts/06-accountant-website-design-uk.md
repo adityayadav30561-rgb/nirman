@@ -66,7 +66,7 @@ People do not search for "compliance services". They search for "self assessment
 
 ### Specialism pages
 
-This is where most practice websites fall short. If you know the construction industry scheme, furnished holiday lets, dental associates or IR35, each deserves a page. A landlord with four flats wants an accountant who understands landlords. These pages also win the specific searches that convert best.
+This is where most practice websites fall short. If you know the construction industry scheme, buy-to-let landlords, dental associates or IR35, each deserves a page. A landlord with four flats wants an accountant who understands landlords. These pages also win the specific searches that convert best.
 
 ### The people
 
@@ -84,7 +84,7 @@ A phone number in the header, a short enquiry form on each service page and a cl
 
 A UK accounting firm's website must carry the legal details for its business type, such as a limited company's registered number and registered office, and the information required by the Provision of Services Regulations 2009, including professional body, VAT number and professional indemnity insurer. It must also respect the rules on who may use "chartered accountants" and professional logos.
 
-### Company and partnership details
+### Company details
 
 If your practice is a limited company, GOV.UK says your website [must show](https://www.gov.uk/running-a-limited-company/signs-stationery-and-promotional-material) the company's registered number, its registered office address, where it is registered (England and Wales, Scotland or Northern Ireland) and the fact that it is a limited company. The usual place is the footer, on every page.
 

@@ -14,11 +14,11 @@ faq:
   - q: "Should the listings on my website match Rightmove exactly?"
     a: "The facts must match: price or rent, tenure, council tax band and anything a buyer or tenant needs to decide. Your own site can then add what portals leave out, such as a longer description, a local video, the negotiator's name and a direct line. A feed from your CRM to both keeps them in step, so a sold or let property never lingers on one."
   - q: "Is an instant online valuation tool worth adding?"
-    a: "It can be, if you treat what it produces as early interest, not a ready instruction. Owners who use these tools are often months from selling. Show the estimate, invite them to book an in-person valuation, and follow up within the hour while your agency is still in their mind. Without that follow-up, the tool mostly collects email addresses."
+    a: "It can be, if you treat what it produces as early interest, not a ready instruction. Some owners who use these tools are still months from selling. Show the estimate, invite them to book an in-person valuation, and follow up within the hour while your agency is still in their mind. Without that follow-up, the tool mostly collects email addresses."
   - q: "Do I need separate pages for sales and lettings?"
     a: "Yes. A vendor and a landlord want different things. The vendor asks what their home is worth and how fast you sell. The landlord asks about rent, compliance, tenant checks and management fees. One page trying to answer both will answer neither well, and separate pages let you rank for searches such as \"letting agents in Leeds\" and \"sell my house in Leeds\"."
   - q: "Do the same website rules apply in Scotland, Wales and Northern Ireland?"
-    a: "Not all of them. The duty to publish letting fees applies in England and Wales, the client money certificate rule applies in England, and the rental bidding rules apply in England. Estate agents across the UK must belong to a redress scheme. Scotland has its own letting agent registration regime, so agents there should check the Scottish rules before copying an English checklist."
+    a: "Not all of them. The duty to publish letting fees applies in England and Wales, the client money certificate rule applies in England, and the rental bidding rules apply in England. Estate agents across the UK must belong to a redress scheme. Letting agents in Scotland must be on the Scottish Letting Agent Register and follow its code of practice, so they should check the Scottish rules before copying an English checklist."
   - q: "Will AI tools such as ChatGPT or Google's AI Overviews mention my agency?"
     a: "They tend to draw on pages that answer a question plainly and come from a source they can trust. Area guides with real local detail, clear service pages, consistent branch details across the web and genuine reviews all help. There is no form to submit and no guarantee, but a thin site with copied area text gives them nothing to quote."
 sources:
@@ -36,6 +36,8 @@ sources:
     supports: "NTSELAT material information guidance withdrawn as the DMCC Act took effect on 6 April 2025; omitting material information is now automatically an unfair practice; drip pricing banned; agents must take steps against fake reviews."
   - url: "https://support.google.com/business/answer/7091?hl=en-GB"
     supports: "Google local results are mainly based on relevance, distance and prominence; prominence uses links and reviews; no way to pay for better local ranking."
+  - url: "https://www.mygov.scot/letting-agent-registration/"
+    supports: "FAQ: letting agents in Scotland must follow the Letting Agent Code of Practice and be on the Scottish Letting Agent Register."
   - url: "https://www.gov.uk/government/publications/fake-reviews/short-guide-for-businesses-publishing-consumer-reviews-and-complying-with-consumer-protection-law"
     supports: "Background: CMA guidance that businesses publishing consumer reviews on their websites must take reasonable and proportionate steps against fake and concealed incentivised reviews."
 ---
@@ -80,7 +82,7 @@ An area page for each town or neighbourhood you cover is where most agency sites
 
 Vendors instruct people, not logos. Show your team with real photos, their roles and how long they have worked the area. Show reviews from a source buyers recognise, such as Google, and recent sales and lets. Since 6 April 2025, the Digital Markets, Competition and Consumers Act has made fake and concealed incentivised reviews unlawful, so publish reviews as they come, good and bad, and never pay for them.
 
-This is the work we do at Nirman: we design and build [websites](/services/websites/) around the one action that matters to the business, which for an agent is the valuation request.
+This is the work we do at Nirman: we design and build [websites](/services/websites/) around the one action that matters to the business, which for an agent is the valuation request. [Get a quote](/get-a-quote/).
 
 ![A wireframe of an estate agent home page showing a header valuation button, a property search bar, area guide cards and a reviews strip.](B05-2 "Every part of the page leads to the valuation request.")
 
@@ -98,7 +100,7 @@ The redress duty is not just for lettings. [GOV.UK states](https://www.gov.uk/re
 
 ### Rents and material information in listings
 
-Since the Renters' Rights Act came into force, any written advert for a home to let in England, including an online listing, [must state a specific rent](https://www.gov.uk/assured-tenancy-agreements-a-guide-for-landlords/rental-bidding). A range is not allowed, and you cannot invite or accept offers above it. The fine is up to £7,000 for a first offence.
+Under the current rules for England, any written advert for a home to let, including an online listing, [must state a specific rent](https://www.gov.uk/assured-tenancy-agreements-a-guide-for-landlords/rental-bidding). A range is not allowed, and you cannot invite or accept offers above it. The fine is up to £7,000 for a first offence.
 
 For sales and lettings alike, the duty not to leave out material information now sits in the Digital Markets, Competition and Consumers Act. [Propertymark reports](https://propertymark.co.uk/resource/ntselat-flesh-out-expectations-on-material-information-part-a.html) that the National Trading Standards material information guidance (Parts A, B and C) was withdrawn when the Act took effect on 6 April 2025, and that leaving out material information is now automatically an unfair commercial practice. In practice, keep showing price or rent, tenure, council tax band and known issues such as flood risk, as the old guidance set out.
 
@@ -125,10 +127,10 @@ The order matters. Here is the sequence we would follow for an independent agenc
 3. **Make the valuation request obvious.** One button, the same wording, on every page and every listing.
 4. **Show proof next to the button.** Recent sales, genuine reviews and the negotiator's face sit where the decision is made.
 5. **Answer every enquiry fast.** A valuation request at 9 pm on a Sunday should get an acknowledgement at once and a call first thing Monday.
-6. **Keep in touch with the not-yet-ready.** Many owners who ask for an estimate will not sell for months. A monthly email with local sold prices keeps you in mind until they do.
+6. **Keep in touch with the not-yet-ready.** Some owners who ask for an estimate will not sell for months. A monthly email with local sold prices keeps you in mind until they do.
 7. **Measure what matters.** Track valuation requests and instructions by source, not page views.
 
-Step 5 is where most agencies leak. A web form that lands in a shared inbox and waits until someone checks it hands the instruction to whoever calls back first.
+Step 5 is where enquiries are most often lost. A web form that lands in a shared inbox and waits until someone checks it hands the instruction to whoever calls back first.
 
 ## How does local SEO for estate agents work?
 
@@ -141,10 +143,10 @@ Local SEO for estate agents means ranking in Google's map results and ordinary r
 - A page for each branch with its address, phone number and opening hours, matching the Google Business Profile exactly
 - Area pages written for real searches, such as "estate agents in Harrogate" or "letting agents in Clifton"
 - Property pages that stay live after a sale, marked as sold, so they build up links and search history
-- Fast loading on a mobile phone, since many vendors browse in the evening on the sofa
+- Fast loading on a mobile phone, measured by Google's Core Web Vitals
 - Clear headings and plain answers that Google, and AI tools such as ChatGPT, can quote
 
-If you want to see where your current site stands, our [free SEO audit](/tools/seo-audit/) checks any website for search, AI answers and speed, and tells you what to fix first. For agencies that want the work done for them, our [SEO service](/services/seo/) covers local pages, technical fixes and AI search.
+If you want to see where your current site stands, our [free SEO audit](/tools/seo-audit/) checks any website for search, AI answers and speed, and tells you what to fix first.
 
 ![A diagram showing a homeowner's local search leading to a branch profile, an area page and a valuation request, with a portal listing on a separate path for buyers.](B05-3 "Portals serve buyers and tenants; your own site serves vendors and landlords.")
 
@@ -179,7 +181,7 @@ Ask every supplier the same questions so you compare like with like, and be wary
 
 ## How Nirman can help estate and letting agents
 
-For an agency, we would build a fast website around the valuation request: vendor and landlord pages, a page for each area and branch, listings fed from your CRM, and a compliance block that keeps your fees, redress and CMP details in place. You can see the property and hospitality sites we have built, such as the one for [AshVille Homes](/work/websites/ashville-homes/), a set of pool villas in Goa, in [our website work](/work/websites/).
+For an agency, we would build a fast website around the valuation request: vendor and landlord pages, a page for each area and branch, listings fed from your CRM, and a compliance block that keeps your fees, redress and CMP details in place. For a sense of how we build around enquiries, see the site we made for [AshVille Homes](/work/websites/ashville-homes/), four pool villas in North Goa, where each villa has its own page and every page leads to an enquiry, and the rest of [our website work](/work/websites/). We also run [local SEO](/services/seo/) for the pages that need to rank.
 
 Start with the [free SEO audit](/tools/seo-audit/) to see how your current site performs, then [Get a quote](/get-a-quote/).
 
