@@ -1,11 +1,11 @@
 ---
-title: "Website design for tradesmen: what wins jobs in the UK"
+title: "Website Design for Tradesmen: What Wins Jobs in the UK"
 slug: "website-design-for-tradesmen"
 excerpt: "Good website design for tradesmen puts your trade, area, registration and a call button on the first screen of a phone. Add a page per service, real reviews and fast replies, and the site wins work."
 category: "Trades"
 primaryKeyword: "website design for tradesmen"
 secondaryKeywords: ["plumber website design UK", "electrician website UK", "gas engineer website design", "heating engineer website", "best website for tradesmen", "SEO for plumbers"]
-seoTitle: "Website design for tradesmen: what wins UK jobs"
+seoTitle: "Website Design for Tradesmen: What Wins UK Jobs"
 seoDescription: "Website design for tradesmen, explained for UK plumbers, electricians and heating engineers: the pages, proof and rules that turn searches into booked jobs."
 mainImage: { id: "B01-1", alt: "A heating engineer in a UK kitchen checks a simple trade website on his mobile phone beside a wall-mounted boiler." }
 faq:
@@ -170,7 +170,7 @@ Your enquiry form collects names, phone numbers and addresses, so your site need
 
 ## How Nirman can help plumbers, electricians and heating engineers
 
-For a trade business, Nirman would build a site around how your customers search and call: a first screen that answers "who, where, how to call", a page for each service, honest area pages, and your registrations and reviews where customers look for them. We also run [SEO for local service businesses](/services/seo/), including the work that helps your pages appear in Google's AI answers.
+For a trade business, Nirman would base its website design for tradesmen on how your customers search and call: a first screen that answers "who, where, how to call", a page for each service, honest area pages, and your registrations and reviews where customers look for them. We also run [SEO for local service businesses](/services/seo/), including the work that helps your pages appear in Google's AI answers.
 
 Start with our [free SEO, AEO and GEO audit](/tools/seo-audit/) to see where your current site stands. When you want a site built or rebuilt, [Get a quote](/get-a-quote/).
 

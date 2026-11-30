@@ -1,5 +1,5 @@
 ---
-title: "Restaurant website design UK: menus, bookings and orders"
+title: "Restaurant Website Design UK: Menus, Bookings and Orders"
 slug: "restaurant-website-design-uk"
 excerpt: "Good restaurant website design puts the menu, opening hours, bookings and direct ordering one tap away on a phone. In the UK it must also show allergen information before an online order is placed."
 category: "Restaurants"

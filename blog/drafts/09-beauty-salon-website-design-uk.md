@@ -210,6 +210,6 @@ The factors that move the figure most:
 
 ## How Nirman can help beauty salons and aesthetics clinics
 
-We design and build websites for salons and clinics that put booking first: a clear treatment menu, a page for every treatment, your booking software built in, and clinic copy written with the ASA rules in mind. Our [SEO service](/services/seo/) then works on your Google Business Profile, treatment pages and reviews so local searches find you. Check your current site with our free [SEO, AEO and GEO audit](/tools/seo-audit/), then [Get a quote](/get-a-quote/).
+For a salon or clinic, our beauty salon website design would put booking first: a clear treatment menu, a page for every treatment, your booking software built in, and clinic copy written with the ASA rules in mind. Our [SEO service](/services/seo/) then works on your Google Business Profile, treatment pages and reviews so local searches find you. Check your current site with our free [SEO, AEO and GEO audit](/tools/seo-audit/), then [Get a quote](/get-a-quote/).
 
 For clinics, a consultation enquiry that waits a day is often lost. [Nirman CRM](/nirman-crm/) brings website forms, WhatsApp, email and calls into one inbox, sends an instant first reply and reminds your team to follow up. [Book a demo](/nirman-crm/).
