@@ -220,6 +220,20 @@ def B09_1(im):
     return im
 
 
+def B06_3(im):
+    for b, s in zip([(63, 625, 254, 63), (390, 625, 251, 63), (714, 625, 251, 63), (1039, 625, 251, 63), (1363, 625, 251, 63)],
+                    ["Google search", "Specialism page", "Enquiry form", "Fast reply", "Booked call"]):
+        text(im, inset(b, 8), s, size=30)
+    return im
+
+
+def B07_2(im):
+    text(im, (70, 95, 640, 150), "Through a delivery app", size=30, align="left")
+    text(im, (500, 640, 1120, 695), "On your own website", size=30, color=BLUE)
+    text(im, (1130, 100, 1450, 150), "Commission", size=28, color=ORANGE, align="left")
+    return im
+
+
 LABELS = {k.replace("_", "-"): v for k, v in globals().items() if k[:1] == "B" and k[1:3].isdigit()}
 PHOTOS = {"B08-4", "B09-3"}  # body photos (3:2)
 
