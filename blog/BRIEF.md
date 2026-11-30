@@ -124,6 +124,13 @@ Never more than that: the article must read as useful first.
   Property Ombudsman and CMP for agents, ICAEW/ACCA for accountants, food
   hygiene ratings for restaurants), accessibility, UK GDPR and cookies,
   local SEO (Google Business Profile, reviews, service-area pages).
+- **Cookies (checked 2026-11-30):** the Data (Use and Access) Act 2025
+  cookie changes are in force. Some analytics cookies and cookies that
+  remember display preferences no longer need consent, if visitors are told
+  and can object simply and free of charge; other non-essential cookies
+  (advertising, most tracking) still need consent. Cite the ICO's current
+  guidance: https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guidance-on-the-use-of-storage-and-access-technologies/
+  (not the older "guide-to-pecr/cookies" page, which says it is superseded).
 - **External links:** 3 to 8 to authoritative sources (raised from 6 on
   2026-11-30: link the source of every statistic or legal claim) (open with a full
   `https://` address). **Internal links:** 4 to 7 to Nirman pages above.
