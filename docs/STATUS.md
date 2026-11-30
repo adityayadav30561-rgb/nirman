@@ -120,11 +120,9 @@ their prompts and saved in `blog/assets/` by `tools/blog/prepare_images.py`
 (banners 1600x900 JPG; diagrams labelled in code with Poppins, 256-colour PNG;
 a garbled background shop sign blurred in B09-1). B02-2, B02-3, B05-2 and
 B08-2 left without labels (they read as pictures; captions explain).
-`check` passes for 01-05 and 08-10. **Still missing: B06-3, B07-1, B07-2**
-(articles 06 and 07 wait for them). **Published (2026-11-30):** 01-05 and
-08-10 are live on /blog/ (checked: 200, one h1, images, FAQ JSON-LD). Next:
-publish 06 and 07 once their images arrive (`SANITY_WRITE_TOKEN=...
-python3 tools/blog/sanity_import.py publish blog/drafts/06-*.md`). The user
+`check` passes for 01-05 and 08-10. All 33 images in. **Published (2026-11-30): all 10
+round-1 articles are live on /blog/** (checked: 200, one h1, images, FAQ
+JSON-LD). Next: round 2 (40 articles, keywords in KEYWORDS.md). The user
 pasted the token in chat: they were advised to revoke it after use.
 Earlier: all 10 round-1 articles PASSED review (scores 91 to
 95, `blog/reviews/`). Waiting for the user: the 33 images
