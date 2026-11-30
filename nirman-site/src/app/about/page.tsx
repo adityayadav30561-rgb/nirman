@@ -58,7 +58,7 @@ export default function AboutPage() {
               <AccentTitle title={aboutPage.title} accent={aboutPage.accent} />
             </h1>
             <p className="gs-hide mx-auto mt-6 max-w-[42rem] text-[1.05rem] text-white/75">{aboutPage.line}</p>
-            <ul className="gs-hide mt-12 grid grid-cols-2 gap-3 text-left lg:grid-cols-4 lg:gap-4">
+            <ul className="gs-hide mt-12 grid grid-cols-2 gap-3 text-left md:grid-cols-3 lg:grid-cols-5 lg:gap-4">
               {serviceSlugs.map((slug) => {
                 const { Scene } = serviceArt[slug];
                 return (

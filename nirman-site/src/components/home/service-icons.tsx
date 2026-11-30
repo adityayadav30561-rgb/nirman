@@ -108,6 +108,38 @@ function Software({ u }: { u: string }) {
   );
 }
 
+/** App development: a phone with a grid of app tiles, one in the accent colour. */
+function Apps({ u }: { u: string }) {
+  return (
+    <>
+      <defs>
+        <linearGradient id={`${u}-ap-body`} x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stopColor="#4a5262" />
+          <stop offset="1" stopColor="#11151d" />
+        </linearGradient>
+        <linearGradient id={`${u}-ap-tile`} x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stopColor="#ffa36b" />
+          <stop offset="1" stopColor="#e2541a" />
+        </linearGradient>
+      </defs>
+      <Shadow />
+      <rect x="25" y="12" width="34" height="56" rx="9" fill="#05070c" />
+      <rect x="21" y="7" width="34" height="56" rx="9" fill={`url(#${u}-ap-body)`} />
+      <rect x="24.5" y="10.5" width="27" height="49" rx="6" fill="#f4f1ec" />
+      <rect x="33" y="12.5" width="10" height="3" rx="1.5" fill="#05070c" />
+      <rect x="28" y="20" width="8.5" height="8.5" rx="2.4" fill={`url(#${u}-ap-tile)`} />
+      <rect x="39.5" y="20" width="8.5" height="8.5" rx="2.4" fill="#2b3240" />
+      <rect x="28" y="31.5" width="8.5" height="8.5" rx="2.4" fill="#2b3240" />
+      <rect x="39.5" y="31.5" width="8.5" height="8.5" rx="2.4" fill="#c9ced6" />
+      <rect x="28" y="43" width="20" height="3" rx="1.5" fill="#c9ced6" />
+      <rect x="28" y="49" width="13" height="3" rx="1.5" fill="#c9ced6" />
+      <rect x="21" y="9" width="16" height="3" rx="1.5" fill="#fff" opacity="0.14" />
+      <circle cx="58" cy="54" r="9.5" fill={`url(#${u}-ap-tile)`} />
+      <path d="M54 54.4l2.7 2.7 5.3-5.6" fill="none" stroke="#fff" strokeWidth="2.8" strokeLinecap="round" strokeLinejoin="round" />
+    </>
+  );
+}
+
 function Marketing({ u }: { u: string }) {
   return (
     <>
@@ -138,6 +170,7 @@ function Marketing({ u }: { u: string }) {
 const shapes: Record<ServiceKey, (p: { u: string }) => React.JSX.Element> = {
   websites: Websites,
   seo: Seo,
+  apps: Apps,
   software: Software,
   marketing: Marketing,
 };

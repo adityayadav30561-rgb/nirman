@@ -40,6 +40,7 @@ const looks = [
   { panel: "bg-band text-white", dark: true },
   { panel: "bg-wash", dark: false },
   { panel: "bg-white ring-1 ring-line", dark: false },
+  { panel: "bg-band text-white", dark: true },
 ];
 
 export default function ServicesHubPage() {
@@ -58,7 +59,7 @@ export default function ServicesHubPage() {
           <Link href="/get-a-quote/" className="gs-hide mt-8 inline-flex h-13 items-center rounded-full bg-white px-8 text-[0.95rem] font-medium text-ink transition-colors hover:bg-[#ffe3d1] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
             Get a quote
           </Link>
-          <ul className="gs-hide mt-12 grid w-full max-w-[60rem] grid-cols-2 gap-3 lg:grid-cols-4">
+          <ul className="gs-hide mt-12 grid w-full max-w-[72rem] grid-cols-2 gap-3 md:grid-cols-3 lg:grid-cols-5">
             {serviceSlugs.map((slug) => (
               <li key={slug}>
                 <a href={`#${slug}`} className="group flex h-full items-center gap-3 rounded-[1.25rem] bg-white/6 p-3 pr-4 text-left ring-1 ring-white/12 transition-colors hover:bg-white/12 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
@@ -81,7 +82,7 @@ export default function ServicesHubPage() {
         </dl>
       </section>
 
-      <section aria-label="Our four services" className="py-16 lg:py-24">
+      <section aria-label="Our five services" className="py-16 lg:py-24">
         <div className="container-page flex flex-col gap-5">
           {serviceSlugs.map((slug, i) => {
             const s = servicePages[slug];

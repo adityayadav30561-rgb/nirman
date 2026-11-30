@@ -25,7 +25,8 @@ Option B list (each row says what the page is *for*):
 | 2 | `/services/` | All services | Compare the four service lines side by side |
 | 3 | `/services/seo/` | SEO | Local, e-commerce, technical and AI-search SEO in one page |
 | 4 | `/services/websites/` | Websites | Design, development, e-commerce, WordPress, redesign and care |
-| 5 | `/services/software/` | Custom software | CRM, web apps and SaaS, mobile apps, automation |
+| 5 | `/services/software/` | Custom software | CRM, web apps and SaaS, portals, automation |
+| 5b | `/services/apps/` | App development | Android, iPhone and web apps from one codebase, shown with our three real apps (added 2026-11-30) |
 | 6 | `/services/marketing/` | Marketing automation | WhatsApp and email campaigns and follow-ups via Nirman CRM |
 | 7 | `/nirman-crm/` | Nirman CRM | The product, with screens; the only call to action is Book a demo |
 | 8 | `/industries/` | Industries | Eight sectors, a short section each, linking to the right service |

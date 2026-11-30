@@ -38,6 +38,7 @@ best). Tick a task only when it is built, verified, recorded and pushed.
 ## P: Other pages (option B, 18 pages; order can change with the user)
 
 - [x] P1 `/services/` and the four service pages (one template; `docs/sections/p1-services.md`)
+- [x] P1b `/services/apps/` App development, its own page (`docs/sections/p1b-apps.md`, 2026-11-30)
 - [x] P2 `/nirman-crm/` (`docs/sections/p2-crm-page.md`; real CRM design, 8 screens)
 - [x] P3 `/get-a-quote/` multi-step form and `/thank-you/` (`docs/sections/p3-get-a-quote.md`)
 - [x] P4 `/contact/`, `/about/` (`docs/sections/p4-contact-about.md`; team, address and booking wait for the client)

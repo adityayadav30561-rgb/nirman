@@ -21,9 +21,9 @@ export function serviceMetadata(slug: ServiceSlug): Metadata {
   };
 }
 
-export function ServiceRoute({ slug }: { slug: ServiceSlug }) {
+export function serviceJsonLd(slug: ServiceSlug) {
   const s = servicePages[slug];
-  const jsonLd = {
+  return {
     "@context": "https://schema.org",
     "@graph": [
       {
@@ -47,6 +47,11 @@ export function ServiceRoute({ slug }: { slug: ServiceSlug }) {
       },
     ],
   };
+}
+
+export function ServiceRoute({ slug }: { slug: ServiceSlug }) {
+  const s = servicePages[slug];
+  const jsonLd = serviceJsonLd(slug);
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />

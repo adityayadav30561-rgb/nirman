@@ -27,6 +27,7 @@ export const serviceOptions: { key: ServiceKey; label: string; line: string }[] 
 export const fromQuoteBar: Record<string, ServiceKey> = {
   Websites: "website",
   SEO: "seo",
+  "App development": "app",
   "Custom software": "software",
   "Marketing automation": "marketing",
   "Not sure yet": "unsure",

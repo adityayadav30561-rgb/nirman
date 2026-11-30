@@ -49,6 +49,11 @@ the end of every session. Keep it under about 60 lines. Older history:
 
 ## Next task
 
+**2026-11-30 (later):** new App development page `/services/apps/`
+(`docs/sections/p1b-apps.md`), fifth service in menus, footer, hub, About,
+quote bar; mobile apps removed from custom software. Verified at 1440 and
+375, reduced motion, link crawl (41 pages, all 200), lint, tsc, build.
+
 **2026-11-30:** removed the 7 Seas Matrix and Fresh Light Photography SEO
 projects (redirects to `/work/seo/`). Next.js updated 16.4.2 to 16.4.6: the
 build now refuses versions with published security advisories (seven

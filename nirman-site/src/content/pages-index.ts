@@ -11,10 +11,11 @@ export type PageEntry = { path: string; title: string; line: string; priority: n
 
 export const fixedPages: PageEntry[] = [
   { path: "/", title: "Nirman", line: "Websites, SEO, custom software and Nirman CRM for businesses in India and abroad.", priority: 1 },
-  { path: "/services/", title: "Services", line: "The four services: websites, SEO, custom software and marketing automation.", priority: 0.9 },
+  { path: "/services/", title: "Services", line: "The five services: websites, SEO, app development, custom software and marketing automation.", priority: 0.9 },
   { path: "/services/websites/", title: "Websites", line: "Design, development, online stores and website care.", priority: 0.9 },
   { path: "/services/seo/", title: "SEO", line: "Local, technical, e-commerce and AI-search SEO.", priority: 0.9 },
-  { path: "/services/software/", title: "Custom software", line: "CRMs, web apps, mobile apps and automation built around a team.", priority: 0.9 },
+  { path: "/services/apps/", title: "App development", line: "Mobile apps for Android and iPhone, with a web version from the same code.", priority: 0.9 },
+  { path: "/services/software/", title: "Custom software", line: "CRMs, web apps, portals and automation built around a team.", priority: 0.9 },
   { path: "/services/marketing/", title: "Marketing automation", line: "WhatsApp and email follow-ups that run through Nirman CRM.", priority: 0.9 },
   { path: "/nirman-crm/", title: "Nirman CRM", line: "Nirman's own CRM: every lead in one inbox, with reminders and reports. Book a demo.", priority: 0.9 },
   { path: "/work/", title: "Our work", line: "Selected websites, SEO projects and apps, shown as screenshots and figures.", priority: 0.8 },

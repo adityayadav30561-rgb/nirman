@@ -172,25 +172,38 @@ function WebApp() {
   );
 }
 
-function Mobile() {
+/** A customer portal of the fictional FixIt Pro (like the other pictures here): what a business client sees after logging in. */
+function Portal() {
+  const orders: [string, string, string, string][] = [
+    ["SR-2418", "AC service, 12 rooms", "Technician on the way", "bg-[#dbeafe] text-[#1d4ed8]"],
+    ["SR-2411", "Lift maintenance", "Booked for 18 Nov", "bg-[#fef3c7] text-[#b45309]"],
+    ["SR-2397", "Kitchen exhaust repair", "Completed", "bg-[#dcfce7] text-[#15803d]"],
+  ];
   return (
-    <Vis className="relative h-full">
-      <Phone className="an-pop absolute top-[2.4em] left-1/2 h-[22em] w-[10.6em] -translate-x-[104%] -rotate-6">
-        <div className="flex h-full flex-col bg-[#f8fafc] px-[0.7em]">
-          <span className="block text-[0.52em] text-[#64748b]">FixIt Pro</span>
-          <span className="block text-[0.8em] font-semibold text-[#0f172a]">Book a service</span>
-          <span className="mt-[0.5em] grid grid-cols-2 gap-[0.35em]">
-            {["AC service", "Gas refill", "Repair", "Install"].map((t, i) => (
-              <span key={t} className={`rounded-[0.6em] bg-white p-[0.5em] ring-1 ${i === 0 ? "ring-2 ring-[#2563eb]" : "ring-[#e2e8f0]"}`}>
-                <span className="mb-[0.3em] grid size-[1.5em] place-items-center rounded-[0.4em] bg-[#dbeafe] text-[#1d4ed8]"><Zap className="size-[0.75em]" /></span>
-                <span className="block text-[0.54em] font-medium text-[#0f172a]">{t}</span>
+    <Vis className="h-full px-[1.4em] pt-[1.4em]">
+      <Browser url="portal.fixitpro.in/requests" tab="Your requests · FixIt Pro" fav={blue} className="an-pop mx-auto h-[24em] max-w-[26em]">
+        <div className="flex h-full flex-col bg-[#f8fafc] p-[0.9em]">
+          <span className="flex items-center justify-between">
+            <span><span className="block text-[0.52em] text-[#64748b]">Welcome back, Hotel Sunrise</span><span className="block text-[0.86em] font-semibold text-[#0f172a]">Your service requests</span></span>
+            <span className="flex items-center gap-[0.3em] rounded-full bg-white px-[0.6em] py-[0.3em] ring-1 ring-[#e2e8f0]"><Search className="size-[0.6em] text-[#64748b]" /><span className="text-[0.5em] text-[#94a3b8]">Search</span></span>
+          </span>
+          <span className="mt-[0.6em] flex flex-col gap-[0.35em]">
+            {orders.map(([id, what, st, tone], i) => (
+              <span key={id} className={`an-pop flex items-center gap-[0.6em] rounded-[0.6em] bg-white p-[0.55em] ring-1 ${i === 0 ? "ring-2 ring-[#2563eb]" : "ring-[#e2e8f0]"}`}>
+                <span className="grid size-[1.8em] place-items-center rounded-[0.45em] bg-[#dbeafe] text-[#1d4ed8]"><ClipboardList className="size-[0.85em]" /></span>
+                <span className="min-w-0 flex-1"><span className="block text-[0.6em] font-semibold text-[#0f172a]">{id}</span><span className="block truncate text-[0.5em] text-[#64748b]">{what}</span></span>
+                <span className={`rounded-full px-[0.6em] py-[0.2em] text-[0.48em] font-medium ${tone}`}>{st}</span>
               </span>
             ))}
           </span>
-          <span className="mt-[0.5em] block rounded-[0.5em] py-[0.5em] text-center text-white" style={{ background: blue }}><span className="block text-[0.58em] font-medium">Choose a time</span></span>
+          <span className="mt-[0.6em] grid grid-cols-2 gap-[0.35em]">
+            {["Invoice SR-2397.pdf", "Service report.pdf"].map((d) => (
+              <span key={d} className="flex items-center gap-[0.4em] rounded-[0.5em] bg-white px-[0.5em] py-[0.45em] ring-1 ring-[#e2e8f0]"><FileText className="size-[0.7em] text-[#dc2626]" /><span className="truncate text-[0.5em] text-[#0f172a]">{d}</span></span>
+            ))}
+          </span>
+          <span className="mt-auto flex items-center gap-[0.4em] rounded-[0.5em] bg-[#2563eb] px-[0.6em] py-[0.45em] text-white"><MessageCircle className="size-[0.7em]" /><span className="text-[0.52em] font-medium">Request a new service</span></span>
         </div>
-      </Phone>
-      <TechPhone pop className="absolute top-[1.2em] left-1/2 h-[22em] w-[10.6em] translate-x-[4%] rotate-3" />
+      </Browser>
     </Vis>
   );
 }
@@ -222,4 +235,4 @@ function Flow() {
   );
 }
 
-export const softwareTiles = [Crm, WebApp, Mobile, Flow];
+export const softwareTiles = [Crm, WebApp, Portal, Flow];

@@ -21,6 +21,7 @@ export const footerColumns: { title: string; links: NavLink[] }[] = [
     links: [
       { label: "SEO", href: "/services/seo/" },
       { label: "Websites", href: "/services/websites/" },
+      { label: "App development", href: "/services/apps/" },
       { label: "Custom software", href: "/services/software/" },
       { label: "Marketing automation", href: "/services/marketing/" },
       { label: "Nirman CRM", href: "/nirman-crm/" },

@@ -1,4 +1,5 @@
 import type { ComponentType } from "react";
+import { AppsScene } from "@/components/apps/scene";
 import { MarketingScene, marketingTiles } from "@/components/services/visuals/marketing";
 import { SeoScene, seoTiles } from "@/components/services/visuals/seo";
 import { SoftwareScene, softwareTiles } from "@/components/services/visuals/software";
@@ -9,6 +10,7 @@ import type { ServiceSlug } from "@/content/service-pages";
 export const serviceArt: Record<ServiceSlug, { Scene: ComponentType<{ className?: string }>; tiles: ComponentType[] }> = {
   websites: { Scene: WebScene, tiles: webTiles },
   seo: { Scene: SeoScene, tiles: seoTiles },
+  apps: { Scene: AppsScene, tiles: [] }, // the app page has its own sections, not the shared tiles
   software: { Scene: SoftwareScene, tiles: softwareTiles },
   marketing: { Scene: MarketingScene, tiles: marketingTiles },
 };

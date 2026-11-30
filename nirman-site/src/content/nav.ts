@@ -5,7 +5,8 @@ export type NavLink = { label: string; href: string; description?: string };
 export const serviceLinks: NavLink[] = [
   { label: "SEO", href: "/services/seo/", description: "Local, e-commerce, technical and AI-search SEO" },
   { label: "Websites", href: "/services/websites/", description: "Design, development, e-commerce and care" },
-  { label: "Custom software", href: "/services/software/", description: "CRM, web apps, mobile apps, automation" },
+  { label: "App development", href: "/services/apps/", description: "Android, iPhone and web apps" },
+  { label: "Custom software", href: "/services/software/", description: "CRM, web apps, portals, automation" },
   { label: "Marketing automation", href: "/services/marketing/", description: "WhatsApp and email follow-ups" },
 ];
 

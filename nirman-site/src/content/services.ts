@@ -1,8 +1,8 @@
-// The four service lines shown in "What we do" (docs/sections/03-services.md).
+// The five service lines shown in "What we do" (docs/sections/03-services.md).
 // Copy is a draft for the user to change. No prices; no PPC or social media
 // marketing.
 
-export type ServiceKey = "websites" | "seo" | "software" | "marketing";
+export type ServiceKey = "websites" | "seo" | "apps" | "software" | "marketing";
 
 export type ServiceLine = { key: ServiceKey; title: string; line: string; href: string; cta: string };
 
@@ -22,9 +22,16 @@ export const serviceLines: ServiceLine[] = [
     cta: "Explore SEO",
   },
   {
+    key: "apps",
+    title: "App development",
+    line: "Mobile apps for Android and iPhone, with a web version from the same code.",
+    href: "/services/apps/",
+    cta: "Explore apps",
+  },
+  {
     key: "software",
     title: "Custom software",
-    line: "CRMs, web apps and mobile apps built around the way your team works.",
+    line: "CRMs, web apps and portals built around the way your team works.",
     href: "/services/software/",
     cta: "Explore software",
   },
@@ -39,5 +46,5 @@ export const serviceLines: ServiceLine[] = [
 
 export const servicesIntro = {
   title: "Everything your business needs to grow online.",
-  line: "Four services from one team, so your website, search, software and follow-ups work together.",
+  line: "Five services from one team, so your website, search, apps, software and follow-ups work together.",
 };

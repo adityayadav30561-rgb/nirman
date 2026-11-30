@@ -1,5 +1,5 @@
 // Service pages (PAGE-PLAN section 3; docs/sections/p1-services.md). One
-// template, four services. Sub-services from the handoff become "What is
+// template, five services (app development has its own page: app/services/apps/). Sub-services from the handoff become "What is
 // included" cards (option B: no separate sub-pages). Rules: no prices, every
 // page ends in Get a quote, no PPC or social media marketing, no invented
 // results or stats (only the approved facts: 2 h reply, 48 h proposal,
@@ -7,7 +7,7 @@
 
 import type { ServiceKey as QuoteKey } from "@/content/quote";
 
-export type ServiceSlug = "websites" | "seo" | "software" | "marketing";
+export type ServiceSlug = "websites" | "seo" | "apps" | "software" | "marketing";
 
 export type ServicePage = {
   slug: ServiceSlug;
@@ -127,28 +127,77 @@ export const servicePages: Record<ServiceSlug, ServicePage> = {
       { q: "What is AI search optimization?", a: "Making your site easy for AI assistants to understand and quote: clear answers, structured data and consistent business details." },
     ],
   },
+  apps: {
+    slug: "apps",
+    quoteKey: "app",
+    name: "App development",
+    metaTitle: "Mobile app development for Android and iPhone",
+    metaDescription: "Nirman designs and builds mobile apps for Android and iPhone, with a web version from the same code. Every screen planned with you first; you own the code.",
+    eyebrow: "Mobile app development",
+    title: "Apps people open every day, for Android and iPhone",
+    accent: "open every day",
+    includedTitle: "Four kinds of apps we build",
+    line: "We design and build mobile apps for your customers and your team: one codebase for Android, iPhone and the web, with every screen planned with you before any code.",
+    points: ["Android, iPhone and web from one codebase", "Clickable screens before any code", "You own the code and the store listings"],
+    audiences: [
+      { name: "Shops and brands", line: "An app customers keep on their phone: browse, buy, reorder and track." },
+      { name: "Clinics and service businesses", line: "Bookings, consultations and reminders in one app." },
+      { name: "Teams in the field", line: "Jobs, checklists and notes on the phone, even without signal." },
+      { name: "Founders with an idea", line: "A first version on real phones, ready to show users and investors." },
+    ],
+    included: [
+      { title: "Shopping and booking apps", line: "Catalogues, carts, payments, order tracking and bookings for your customers." },
+      { title: "Apps for your team", line: "Internal tools for field staff, sales and operations, with offline mode." },
+      { title: "First versions for founders", line: "The core of your idea on Android and iPhone, built to grow." },
+      { title: "App and website together", line: "The same app as an installable web app, plus a web admin panel." },
+    ],
+    steps: [
+      call,
+      proposal,
+      { title: "Design the screens", line: "Every screen and flow designed with you, clickable on your own phone.", receive: "A clickable prototype to try on your phone" },
+      { title: "Build in stages", line: "We build in short stages and send a test version after each.", receive: "A test version on your phone after each stage" },
+      { title: "Launch and support", line: "We publish to the App Store and Google Play and keep improving it.", receive: "Live apps in your store accounts, the code and documentation" },
+    ],
+    deliverables: [
+      { title: "Android and iPhone apps", line: "One codebase, tested on real phones of both kinds." },
+      { title: "A web version and admin panel", line: "An installable web app, and a panel where your team manages content, orders and users." },
+      { title: "Store listings", line: "App Store and Google Play pages, screenshots and review submission, in your own accounts." },
+      { title: "Code and documentation", line: "The source code and notes on how it works, handed to you." },
+    ],
+    tools: ["React Native", "Expo", "TypeScript", "Node.js", "PostgreSQL", "App Store Connect", "Google Play Console"],
+    faqs: [
+      { q: "How much does it cost to build an app?", a: "It depends on the screens, features and integrations. We quote after a short call and send a written proposal within 48 hours. There is no cost to ask." },
+      { q: "How long does it take to build an app?", a: "It depends on the size of the app. We plan it in stages and the proposal gives a timeline; you test a first version on your own phone early, not at the end." },
+      { q: "Do you build for both Android and iPhone?", a: "Yes. We build with React Native and Expo, so one codebase gives an Android app, an iPhone app and, if you want it, a web version. Where a feature needs native code, we write it." },
+      { q: "Will you publish the app to the App Store and Google Play?", a: "Yes. We prepare the store pages and screenshots, submit the app for review and publish it, in your own developer accounts, so the apps are yours." },
+      { q: "Can the app work without internet?", a: "Yes, where it makes sense. Screens and data the user needs can be saved on the phone, as in the Event Day screen of Event Intelligence India, which works without signal." },
+      { q: "Do I also get an admin panel?", a: "If your app needs one, yes: a web panel where your team manages products, content, bookings, orders and users." },
+      { q: "Can you take over an app someone else built?", a: "Often, yes. We review the code first and tell you honestly whether it is better to continue it or rebuild parts of it." },
+      { q: "Do I own the code?", a: "Yes. The code, the store listings and the data are yours." },
+    ],
+  },
   software: {
     slug: "software",
     quoteKey: "software",
     name: "Custom software",
-    metaTitle: "Custom software development: CRM, web apps and mobile apps",
-    metaDescription: "Nirman builds custom CRMs, web apps, mobile apps and automations around the way your team works. Written plan and proposal within 48 hours of the call.",
+    metaTitle: "Custom software development: CRM, web apps and portals",
+    metaDescription: "Nirman builds custom CRMs, web apps, customer portals and automations around the way your team works. Written plan and proposal within 48 hours of the call.",
     eyebrow: "Custom software development",
     title: "Software built around the way your team works",
     accent: "the way your team works",
     includedTitle: "Four kinds of software, built for your process",
-    line: "Custom CRMs, web apps, mobile apps and automations that replace spreadsheets and copy-paste with one system your team actually uses.",
+    line: "Custom CRMs, web apps, portals and automations that replace spreadsheets and copy-paste with one system your team actually uses.",
     points: ["Planned with your team", "Built in stages you can test", "You own the code and data"],
     audiences: [
       { name: "Teams on spreadsheets", line: "One system instead of files emailed back and forth." },
       { name: "Businesses with a unique process", line: "Software that follows your steps, not the other way round." },
-      { name: "Founders with an idea", line: "A first version of your web or mobile app, ready to show users." },
+      { name: "Founders with an idea", line: "A first version of your web product, ready to show users." },
       { name: "Companies with many tools", line: "Connections so data flows between them without retyping." },
     ],
     included: [
       { title: "CRM development", line: "A CRM built around your stages, fields and team, or Nirman CRM customised for you." },
       { title: "Web apps and SaaS", line: "Portals, dashboards and products that run in the browser." },
-      { title: "Mobile apps", line: "Android and iPhone apps for your customers or your team." },
+      { title: "Customer and partner portals", line: "A login where customers or partners see orders, documents and status themselves." },
       { title: "Automation and integrations", line: "Connect forms, payments, WhatsApp, email and your other tools." },
     ],
     steps: [
@@ -159,12 +208,12 @@ export const servicePages: Record<ServiceSlug, ServicePage> = {
       { title: "Launch and support", line: "We go live, train your team and keep improving it.", receive: "The live system, code and documentation" },
     ],
     deliverables: [
-      { title: "Working software", line: "Web, mobile or both, tested with your team." },
+      { title: "Working software", line: "Running in the browser, tested with your team. Need a phone app too? See app development." },
       { title: "Screens and flows", line: "Every screen designed and agreed before it is built." },
       { title: "Code and documentation", line: "The source code and notes on how it works, handed to you." },
       { title: "Training and support", line: "Your team shown how to use it, with help after launch." },
     ],
-    tools: ["Next.js", "React", "React Native", "Node.js", "PostgreSQL", "WhatsApp Business Platform", "REST APIs"],
+    tools: ["Next.js", "React", "Node.js", "PostgreSQL", "WhatsApp Business Platform", "REST APIs"],
     faqs: [
       { q: "How long does custom software take?", a: "It depends on the size of the system. We plan it in stages and share a timeline in the written proposal, so you see working parts early." },
       { q: "How much does custom software cost?", a: "It depends on the features and integrations. We quote after a short call and send a written proposal within 48 hours." },
@@ -219,13 +268,13 @@ export const servicePages: Record<ServiceSlug, ServicePage> = {
   },
 };
 
-export const serviceSlugs: ServiceSlug[] = ["websites", "seo", "software", "marketing"];
+export const serviceSlugs: ServiceSlug[] = ["websites", "seo", "apps", "software", "marketing"];
 
 /** /services/ hub */
 export const servicesHub = {
   title: "Services that grow your business online",
   accent: "grow your business",
-  line: "Websites, SEO, custom software and WhatsApp and email marketing, from one team in India working with businesses in India and abroad.",
+  line: "Websites, SEO, mobile apps, custom software and WhatsApp and email marketing, from one team in India working with businesses in India and abroad.",
   steps: [
     { title: "A short call", line: "We learn about your business and goals." },
     { title: "Written proposal", line: "Scope, plan and cost within 48 hours of the call." },

@@ -236,7 +236,7 @@ export function ServiceOthers({ s }: { s: ServicePage }) {
     <section aria-labelledby="svc-more" className="pb-20 lg:pb-28">
       <div className="container-page">
         <h2 id="svc-more" className="rv text-[1.5rem] font-semibold tracking-[-0.02em]">Works even better together</h2>
-        <ul className="mt-8 grid grid-cols-1 gap-4 md:grid-cols-3">
+        <ul className="mt-8 grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-4">
           {serviceSlugs.filter((x) => x !== s.slug).map((slug) => {
             const o = servicePages[slug];
             return (

@@ -29,6 +29,6 @@ export const mapIntro = {
 };
 
 export const quoteBar = {
-  services: ["Websites", "SEO", "Custom software", "Marketing automation", "Not sure yet"],
+  services: ["Websites", "SEO", "App development", "Custom software", "Marketing automation", "Not sure yet"],
   timelines: ["As soon as possible", "1 to 3 months", "3 to 6 months", "Just exploring"],
 };
