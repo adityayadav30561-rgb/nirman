@@ -171,3 +171,102 @@ on rule 12.25 is replaced, not added.
   quote; leave it out if it cannot be verified.
 - The CAP Copy Advice note could link the service page if a link slot
   frees up; not required.
+
+## Round 2
+
+Re-reviewed 2026-11-30 against the revised draft and image brief.
+
+### Checks run
+
+- `sanity_import.py check`: 2,386 words (under the 2,400 ceiling), 7 FAQs,
+  images B09-1 to B09-4. No PROBLEM lines (only the expected missing image
+  files). The `:::note` block is plain text.
+- Re-opened with curl: ASA "Cosmetic interventions and the CAP Code"
+  (before-and-after must reflect genuine results; no retouching of the
+  treated area; rule 12.25 covers marketers' own websites, social media and
+  influencer marketing; no media aimed at under-18s or with 25% or more
+  under-18s), the 2023 licensing response (updated 7 August 2025: officials
+  will "develop and implement local authority licensing for lower-risk
+  procedures"; further public consultations and Parliamentary debate before
+  implementation), and the ASA Botox FAQs (homepage price or a direct
+  "Prices" link naming Botox unlikely to be acceptable; price promotions
+  unlikely to be acceptable even on your own website). All match the draft.
+- New cookie source: ICO "Guidance on the use of storage and access
+  technologies" (finalised 29 April 2026, reflecting the Data (Use and
+  Access) Act 2025) and its chapter "What are the exceptions?". It confirms
+  the strictly necessary, statistical purposes (analytics) and appearance
+  exceptions; the last two require clear and comprehensive information and
+  "a simple means of objecting, free of charge"; advertising purposes can
+  never rely on an exception. The writer's choice of this page over the old
+  PECR cookies guide is correct and better. One wording slip (change 2
+  below).
+- Links: 8 external (maximum), 6 internal (`/services/websites/`,
+  `/work/websites/`, `/get-a-quote/`, `/tools/seo-audit/`, `/services/seo/`,
+  `/nirman-crm/`; all routes exist).
+- Answers under question headings: 57, 52, 58, 58, 53, 58, 50 words (all 40
+  to 60). FAQs 57 to 69 words. Closing section about 114 words. Title 52,
+  seoTitle 52, seoDescription 151, excerpt 216. No em dashes, banned words or
+  American spellings.
+- Cuts and the barber example: "skin fade Croydon" and the switch to
+  "client"/"they" read well and fix the pronoun point. The cost answer is
+  still a complete 50-word answer after losing "Ongoing SEO and hosting are
+  separate." (the bullets cover it). One cut left a dangling pronoun
+  (change 1 below).
+- Hard rules (BRIEF section 3): all still pass. `/work/websites/` is linked
+  as "websites we have built" with no claim of salon or UK clients.
+- Image brief: B09-2 alt and caption now say "four stages" / "the seven
+  steps in four stages"; B09-4 moved under "A page for each treatment that
+  earns money", and the brief's Use line matches.
+
+### Round 1 required changes
+
+1. Cosmetic-interventions link with rule 12.25 folded in: done, accurate;
+   front-matter `supports` extended.
+2. Two homepage and price-list bullets: done, word for word.
+3. Inner pages reached from the consultation page, not the main menu: done.
+4. "is likely to treat them as efficacy claims": done.
+5. H3 renamed "Proposed rules for clinics"; licensing claim hedged and
+   linked: done, accurate.
+6. Cookie rule linked: done, to the newer ICO guidance (see above).
+7. FAQ 1 replaced; ASA Botox FAQs added to `sources`: done.
+8. FAQ 3 replaced: done.
+9. Body within 2,400 words: done (2,386).
+
+### Scores (Round 2)
+
+- Search intent and coverage against the UK top 3: 23/25
+- On-page SEO: 19/20
+- AEO: 14/15
+- GEO: 14/15
+- Writing quality and voice: 9/10
+- Conversion: 10/10
+- Image brief: 5/5
+
+**Total: 94/100**
+
+Verdict: PASS
+
+No section 3 rule is broken and every fact is verified against an opened
+source. The three edits below are copy-level fixes. Apply them before
+publishing. They do not need another review.
+
+### Edits to apply before publishing
+
+1. Dangling pronoun after the cut. Replace
+   "An aesthetics clinic website design that ignores them can be the subject of an upheld ASA ruling"
+   with
+   "An aesthetics clinic website design that ignores the code can be the subject of an upheld ASA ruling".
+2. Cookie conditions apply only to analytics and appearance cookies, not to
+   strictly necessary ones. Replace
+   "lets you set strictly necessary cookies, some analytics cookies and cookies that remember display choices without consent, as long as visitors are told and can object simply and free of charge."
+   with
+   "lets you set strictly necessary cookies without consent, and also some analytics cookies and cookies that remember display choices, as long as visitors are clearly told and can object simply and free of charge."
+3. Unclear "it". Replace "Good booking software keeps it out of shared inboxes." with "Good booking software keeps this data out of shared inboxes."
+
+### Suggestions (Round 2)
+
+- The front-matter `supports` for the cosmetic-interventions source has a
+  stray ".;" ("prescription-only medicine.; rule 12.25"). Tidy it.
+- "CAP Code" now appears without saying who CAP is. Consider "the CAP Code
+  (written by the Committee of Advertising Practice)" at its first mention,
+  if the word budget allows.

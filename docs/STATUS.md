@@ -115,7 +115,12 @@ reviewer agent (SEO) writes `blog/reviews/NN-*.md`, must say
 user generates the images (prompts in `blog/images/`), Claude saves them as
 `blog/assets/BNN-k.jpg` and publishes with `tools/blog/sanity_import.py`
 (needs a Sanity Editor token in `SANITY_WRITE_TOKEN`, never committed).
-**Now:** all 10 drafts written; reviews in progress.
+**Now (2026-11-30):** all 10 round-1 articles PASSED review (scores 91 to
+95, `blog/reviews/`). Waiting for the user: the 33 images
+(`blog/IMAGE-PROMPTS.md`) and a Sanity Editor token. Then per article:
+save images as `blog/assets/BNN-k.*` (crop banner 1600x900; add labels to
+diagrams), run `tools/blog/sanity_import.py check`, then `publish`, check
+the live page. Next: rounds 2+ (40 articles, keywords in KEYWORDS.md).
 
 **Blog on Sanity, connected (2026-11-11)** to the user's project
 `iymga1c7`. **First article published (2026-11-11)**, "How to Choose an SEO

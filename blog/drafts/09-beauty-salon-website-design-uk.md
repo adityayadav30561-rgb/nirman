@@ -29,7 +29,7 @@ sources:
   - url: "https://www.asa.org.uk/news/new-targeting-rules-for-cosmetic-interventions-advertising-come-into-force-today.html"
     supports: "CAP Code rule 12.25: marketing communications for cosmetic interventions must not be directed at those aged below 18; in force from 25 May 2022; covers surgical and non-surgical procedures."
   - url: "https://www.asa.org.uk/news/cosmetic-interventions-and-the-cap-code.html"
-    supports: "Before-and-after images for cosmetic interventions must accurately reflect genuine results; retouching must not enhance the area the treatment relates to; 'anti-wrinkle injections' is an indirect reference to a prescription-only medicine.; rule 12.25 applies to marketers' own websites, social media and influencer marketing; no placement in media aimed at under-18s or where 25% or more of the audience is under 18."
+    supports: "Before-and-after images for cosmetic interventions must accurately reflect genuine results; retouching must not enhance the area the treatment relates to; 'anti-wrinkle injections' is an indirect reference to a prescription-only medicine; rule 12.25 applies to marketers' own websites, social media and influencer marketing; no placement in media aimed at under-18s or where 25% or more of the audience is under 18."
   - url: "https://www.asa.org.uk/news/botox-frequently-asked-questions-faqs.html"
     supports: "A Botox price on the homepage or a direct 'Prices' link is unlikely to be acceptable; price promotions such as money off are unlikely to be acceptable even on your own website."
   - url: "https://www.asa.org.uk/advice-and-resources/bespoke-copy-advice.html"
@@ -110,9 +110,9 @@ A hair salon needs the tool to handle long colour appointments with processing t
 
 ## What are the advertising rules for aesthetics clinic websites?
 
-Botulinum toxin, sold as Botox, Azzalure and other brands, is a prescription-only medicine, and CAP Code rule 12.12 bars advertising it to the public. That includes your website. You may promote a consultation for lines and wrinkles, but not the medicine by name or by hint, and no ad for a cosmetic treatment may be aimed at under-18s.
+Botulinum toxin, sold as Botox, Azzalure and other brands, is a prescription-only medicine, and CAP Code (the Committee of Advertising Practice's rules) rule 12.12 bars advertising it to the public. That includes your website. You may promote a consultation for lines and wrinkles, but not the medicine by name or by hint, and no ad for a cosmetic treatment may be aimed at under-18s.
 
-The Advertising Standards Authority (ASA) enforces the CAP Code on websites, social media posts, paid ads and influencers. An aesthetics clinic website design that ignores them can be the subject of an upheld ASA ruling, published with the clinic's name.
+The Advertising Standards Authority (ASA) enforces the CAP Code on websites, social media posts, paid ads and influencers. An aesthetics clinic website design that ignores the code can be the subject of an upheld ASA ruling, published with the clinic's name.
 
 ### What you cannot say
 
@@ -150,9 +150,9 @@ Your website can get ahead of this. Name each practitioner, state their professi
 
 Treat medical history, allergies and medication as health data, which the ICO lists as [special category data](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/lawful-basis/special-category-data/what-is-special-category-data/) under the UK GDPR. Ask only what the treatment needs, collect it through a secure form rather than open email, explain in your privacy notice why you hold it, and limit which staff can see it.
 
-Clinic forms may cover pregnancy, skin conditions and medicines, and a salon's skin test records count too. Good booking software keeps it out of shared inboxes.
+Clinic forms may cover pregnancy, skin conditions and medicines, and a salon's skin test records count too. Good booking software keeps this data out of shared inboxes.
 
-Cookies are the other half. Since the Data (Use and Access) Act 2025, the ICO's [guidance on cookies and similar technologies](https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guidance-on-the-use-of-storage-and-access-technologies/) lets you set strictly necessary cookies, some analytics cookies and cookies that remember display choices without consent, as long as visitors are told and can object simply and free of charge. Advertising and most tracking cookies still need consent, so your banner should offer a clear choice.
+Cookies are the other half. Since the Data (Use and Access) Act 2025, the ICO's [guidance on cookies and similar technologies](https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guidance-on-the-use-of-storage-and-access-technologies/) lets you set strictly necessary cookies without consent, and also some analytics cookies and cookies that remember display choices, as long as visitors are clearly told and can object simply and free of charge. Advertising and most tracking cookies still need consent, so your banner should offer a clear choice.
 
 ## Beauty salon SEO: how do clients find you on Google?
 

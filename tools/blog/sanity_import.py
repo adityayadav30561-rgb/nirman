@@ -207,7 +207,10 @@ def mutate(mutations, token):
 
 def review_passed(path):
     rev = os.path.join(ROOT, "blog", "reviews", os.path.basename(path))
-    return os.path.exists(rev) and re.search(r"Verdict:\s*\**PASS", open(rev, encoding="utf-8").read())
+    if not os.path.exists(rev):
+        return False
+    verdicts = re.findall(r"Verdict:\s*\**\s*(PASS|REVISE)", open(rev, encoding="utf-8").read())
+    return bool(verdicts) and verdicts[-1] == "PASS"  # the latest round counts
 
 
 def publish(path, meta, body, token, date):

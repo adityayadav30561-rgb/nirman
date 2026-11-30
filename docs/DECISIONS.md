@@ -101,3 +101,4 @@ from the client are in `docs/handoff.md` §1 and are not repeated here.
 | 2026-10-21 | Photos and device mockups are real downloads (Unsplash/Pexels), self-hosted | User: no generated/drawn mockups |
 | 2026-10-21 | Typography: Mona Sans (display) + Funnel Sans (body) | User likes it; keep |
 | 2026-10-21 | Hero headline "Build better. Grow smarter." | User chose it (handoff suggests a different one: see PLAN conflict C4) |
+| 2026-11-30 | Blog series for UK businesses: 10 industries x 5 articles (50); round 1 = one per industry. SEO, AEO and GEO optimised, each mentions Nirman. Every article is written by a writer agent and must pass an SEO reviewer agent (85+/100, no rule breaks) before publishing. User supplies images from prompts | User; industries, keywords and the review gate designed by Claude (`blog/`) |
