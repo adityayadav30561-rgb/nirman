@@ -170,7 +170,7 @@ paragraphs, **bold**, *italic*, [links](/services/seo/ or https://...)
 > a quote (only real, attributed quotes)
 ![alt text, one plain sentence](BNN-2 "optional caption")
 :::note Optional title
-A highlighted note, one to three sentences.
+A highlighted note, one to three sentences. Plain text only: no links or bold.
 :::
 ```
 

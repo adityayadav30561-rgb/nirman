@@ -106,6 +106,8 @@ def to_portable_text(md, problems):
                 body.append(lines[i].strip())
                 i += 1
             note = {"_type": "note", "_key": key(), "text": " ".join(x for x in body if x)}
+            if re.search(r"\]\(|\*\*", note["text"]):
+                problems.append("links and bold are not supported inside a :::note (plain text only); move the link into a paragraph")
             if title:
                 note["title"] = title
             blocks.append(note)

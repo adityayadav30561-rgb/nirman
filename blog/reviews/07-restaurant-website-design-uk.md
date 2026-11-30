@@ -165,3 +165,84 @@ the body, plus one AEO slip. Fix these and it passes.
 - A newer source on delivery-app commission (published 2024 to 2026 by an
   authoritative UK body) would improve freshness; keep Which? 2021 if none
   is found.
+
+## Round 2
+
+Re-reviewed 2026-11-30 against the revised draft.
+
+### Checks run
+
+- `sanity_import.py check`: 2,208 words, 6 FAQs, images B07-1 to B07-3.
+  No PROBLEM lines (only the expected missing image files).
+- Sources: the PPDS page is removed from `sources`. No new URLs were added.
+  The two links now in the body (Food Standards Scotland FHIS and Google's
+  local business structured data) are the same pages opened in round 1:
+  they still say what the draft claims (Pass / Improvement Required; a
+  Restaurant example with a `menu` property for the menu URL). The
+  allergen guidance entry now also lists the PPDS labelling rule, which
+  the page supports (section 3.4).
+- External links in the body: 8 (Which?, GBP food ordering, Google
+  structured data, FSA allergen guidance, FHRS guidance, FSS FHIS, calorie
+  labelling guidance, Google local ranking). This is the cap. Internal
+  links unchanged (5 unique, all routes exist).
+- Opening paragraph, hard rules, CTAs, Guru's Indian Cuisine wording and
+  FAQ unchanged and still correct. No em dashes, banned words or
+  American spellings.
+
+### Required changes from round 1
+
+1. Scotland claim linked to Food Standards Scotland: done, correct.
+2. Structured data claim linked to Google's documentation, "even" removed:
+   done, correct.
+3. Natasha's Law sentence now cites "the same FSA guidance", the
+   unlinked date is gone, the PPDS source entry is removed, and the allergen
+   entry's `supports` text has the PPDS rule added: done, correct.
+4. The answer under "Café website design and takeaways: what changes?" is
+   now 55 words and stands alone: done.
+5. "slip through the cracks" replaced with "go unanswered": done.
+
+Suggestions taken: the title is now "Restaurant website design UK: menus,
+bookings and orders" (56 characters); "exactly" removed; the allergen list
+says "such as".
+
+### The removed cookies/GDPR subsection
+
+The subsection had no external link, so removing it did not affect the link
+count. Its one legal claim ("Under UK GDPR you need a clear privacy
+notice...") would have needed a ninth link (the ICO), so cutting it rather
+than leaving an unsourced legal claim is a defensible choice. The
+cost is a little UK depth: the article no longer names UK GDPR. What
+remains, the checklist line "A privacy page explaining what you do with
+booking and order data.", is advice rather than a legal claim and needs no
+source. The intro sentence under "What UK rules apply" was updated to drop
+GDPR, so nothing now promises a section that is missing. I count this as a
+small GEO deduction, not a required change.
+
+### Scores (round 2)
+
+- Search intent and coverage against the UK top 3: 21/25
+- On-page SEO: 19/20
+- AEO: 15/15
+- GEO: 13/15
+- Writing quality and voice: 10/10
+- Conversion: 10/10
+- Image brief: 5/5
+
+**Total: 93/100**
+
+Verdict: PASS
+
+No rule breaks. Every fact is verified at a source linked in the body.
+
+### Remaining required changes
+
+None.
+
+### Suggestions (optional, round 2)
+
+- If a later edit frees an external link slot, put back one sentence on UK
+  GDPR for booking and order data, linked to the ICO's guidance for small
+  businesses. For example, swap it for the Google local ranking link and
+  source that claim another way.
+- The round 1 optional suggestions on accessibility, a verified UK diner
+  statistic and a newer source on commission still apply.
