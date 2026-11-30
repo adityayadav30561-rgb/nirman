@@ -124,7 +124,8 @@ Never more than that: the article must read as useful first.
   Property Ombudsman and CMP for agents, ICAEW/ACCA for accountants, food
   hygiene ratings for restaurants), accessibility, UK GDPR and cookies,
   local SEO (Google Business Profile, reviews, service-area pages).
-- **External links:** 3 to 6 to authoritative sources (open with a full
+- **External links:** 3 to 8 to authoritative sources (raised from 6 on
+  2026-11-30: link the source of every statistic or legal claim) (open with a full
   `https://` address). **Internal links:** 4 to 7 to Nirman pages above.
 - **FAQ** (`faq`): 5 to 7 questions people really ask (not repeats of the
   H2s), each answered in 40 to 70 words, self-contained.
