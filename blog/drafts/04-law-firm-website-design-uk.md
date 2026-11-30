@@ -1,18 +1,18 @@
 ---
 title: "Law Firm Website Design: A Practical UK Guide for Solicitors"
-slug: "law-firm-website-design-uk-solicitors"
-excerpt: "Good law firm website design puts SRA-required information in plain view and makes it easy for a worried client to choose you and get in touch. This guide covers the rules, the pages, SEO and cost factors."
+slug: "law-firm-website-design-uk"
+excerpt: "Good law firm website design earns a worried client's trust and makes contact easy. It must show your SRA number, live digital badge, complaints procedure and, for listed services, prices; the rest is clear pages per problem and fast replies."
 category: "Solicitors"
 primaryKeyword: "law firm website design"
 secondaryKeywords: ["website design for solicitors", "solicitor website", "law firm SEO", "best solicitor websites", "how to get more clients for a law firm"]
-seoTitle: "Law Firm Website Design UK: A Guide for Solicitors"
+seoTitle: "Law Firm Website Design UK: SRA Rules, Pages and SEO"
 seoDescription: "Law firm website design for UK solicitors: what the SRA says your site must show, the pages that win clients, law firm SEO and what drives the cost."
 mainImage: { id: "B04-1", alt: "A solicitor and a client look at a law firm's website on a laptop in a bright office meeting room." }
 faq:
   - q: "Do solicitors need a website?"
-    a: "In practice, yes. The SRA Transparency Rules assume a website: firms that have one must publish their complaints procedure, show their SRA number and digital badge, and publish price information for certain services. A firm with no website must make that information available on request, but it will also be invisible to the many clients who compare firms online first."
+    a: "In practice, yes. The SRA Transparency Rules assume a website: firms that have one must publish their complaints procedure, show their SRA number and digital badge, and publish price information for certain services. A firm with no website must make that information available on request, but it will also be invisible to the many clients who compare firms before choosing."
   - q: "Where should the SRA digital badge go on a law firm website?"
-    a: "The rules say a prominent place but do not define it. Most firms put the badge in the site-wide footer, so it appears on every page, and some also show it on the homepage. It must be the live code snippet from the SRA's partner Yoshki, not a saved image, because the badge shows the current date to prove it is genuine."
+    a: "The rules say a prominent place but do not define it. A common choice is the site-wide footer, so the badge appears on every page, often with a second badge on the homepage. It must be the live code snippet from the SRA's partner Yoshki, not a saved image, because the badge shows the current date to prove it is genuine."
   - q: "Do the SRA website rules apply to law firms in Scotland?"
     a: "No. The SRA regulates solicitors and most law firms in England and Wales. Scottish solicitors are regulated under the Law Society of Scotland's own practice rules, and complaints about Scottish lawyers go first to the Scottish Legal Complaints Commission. A firm with offices in both jurisdictions should check each set of rules for the pages that serve each office."
   - q: "Can a law firm website show client reviews?"
@@ -23,11 +23,9 @@ faq:
     a: "It can. AI answers draw on pages that state facts clearly and show who wrote them. Answer common client questions in plain language, put a named, qualified author on each guide, keep pages accurate as the law changes, and mark up your firm details with structured data. Google treats legal topics as 'Your Money or Your Life', so accuracy and expertise matter more."
 sources:
   - url: "https://www.sra.org.uk/solicitors/standards-regulations/transparency-rules/"
-    supports: "Rules 1 to 4: price information for listed services (conveyancing, probate, immigration, employment tribunal claims, summary-only road traffic offences, business debt recovery up to £100,000, licensing), what it must include (total or average cost, basis of charges, experience of staff, disbursements, VAT, key stages and timescales), 'clear and accessible and in a prominent place'; complaints procedure with how and when to complain to the Legal Ombudsman and SRA; firms without a website make information available on request; SRA number and digital badge in a prominent place; letterhead and emails show 'authorised and regulated by the Solicitors Regulation Authority'; current version in effect from 11 April 2025; SRA publishes guidance on publishing the complaints procedure."
-  - url: "https://www.sra.org.uk/solicitors/resources/transparency/digital-badge/digital-badge-q-a/"
-    supports: "Badge mandatory since 25 November 2019; provided by Yoshki as code; website must be registered in mySRA; clicking leads to an SRA page confirming the firm is regulated; the badge shows the current date to prevent copying; firms must still state they are regulated by the SRA and give their SRA number; free to use; only on the website; SRA online trial of nearly 2,000 people: 79% felt more comfortable choosing a provider that displayed a regulator's logo."
-  - url: "https://www.sra.org.uk/solicitors/resources/transparency/digital-badge/"
-    supports: "Allow at least 24 hours after updating website details in mySRA before using the badge; three colour variations and a Welsh version."
+    supports: "Rules 1 to 4: price information (rule 1.2: not for publicly funded work) for listed services (conveyancing, probate, immigration, employment tribunal claims, summary-only road traffic offences, business debt recovery up to £100,000, licensing), what it must include (total or average cost, basis of charges, experience of staff, disbursements, VAT, key stages and timescales), 'clear and accessible and in a prominent place'; complaints procedure with how and when to complain to the Legal Ombudsman and SRA; firms without a website make information available on request; SRA number and digital badge in a prominent place; letterhead and emails show 'authorised and regulated by the Solicitors Regulation Authority'; current version in effect from 11 April 2025; SRA publishes guidance on publishing the complaints procedure."
+  - url: "https://www.sra.org.uk/solicitors/resources/fees/digital-badge-q-a/"
+    supports: "Badge mandatory since 25 November 2019; provided by Yoshki as code; website must be registered in mySRA; clicking leads to an SRA page confirming the firm is regulated; the badge shows the current date to prevent copying; firms must still state they are regulated by the SRA and give their SRA number; free to use; only on the website; allow at least 24 hours after updating mySRA, up to 5 working days for multiple websites; SRA online trial of nearly 2,000 people: 79% felt more comfortable choosing a provider that displayed a regulator's logo."
   - url: "https://www.sra.org.uk/sra/research-publications/year-three-evaluation-sra-transparency-rules/"
     supports: "Economic Insight research for the SRA (published 24 October 2023): 55% of individuals and 60% of SMEs compared prices and services before choosing; 51% of individuals aware of review websites, 21% used them; share of individual clients who saw the badge rose from 15% to 55%; 48% believed all legal services providers are regulated; firms surveyed: 88% said they displayed the clickable logo, but only 42% said they published all the required price and service information."
   - url: "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/"
@@ -40,17 +38,15 @@ sources:
     supports: "Google gives more weight to strong E-E-A-T on 'Your Money or Your Life' topics affecting financial stability or well-being; content should make clear who created it, e.g. bylines."
   - url: "https://support.google.com/business/answer/3038177?hl=en-GB"
     supports: "Google Business Profile guidelines: lawyers are individual practitioners who may have their own profile if public-facing and contactable at the verified location; one profile per location; no multiple profiles for each specialisation."
-  - url: "https://web.dev/articles/vitals"
-    supports: "Core Web Vitals good thresholds: LCP within 2.5 seconds, INP 200 milliseconds or less, CLS 0.1 or less."
-  - url: "https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guide-to-pecr/cookies-and-similar-technologies/"
-    supports: "Tell people about cookies, explain them and get active consent, except for cookies essential to the service; non-essential cookies must not be set before consent."
-  - url: "https://www.w3.org/WAI/standards-guidelines/wcag/"
-    supports: "WCAG 2.2 is the current W3C accessibility standard, with success criteria at levels A, AA and AAA."
+  - url: "https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guidance-on-the-use-of-storage-and-access-technologies/"
+    supports: "ICO guidance on storage and access technologies, updated for the Data (Use and Access) Act 2025: new exceptions such as 'statistical purposes' and 'appearance' with a simple means of objecting; other non-essential technologies (advertising, most tracking) still need consent."
+  - url: "https://www.sra.org.uk/news/news/releases/2023/first-fixed-fines/"
+    supports: "SRA's first fixed penalties (November 2023): £750 to three firms for transparency breaches (key stages and timescales, experience and qualifications, disbursements and VAT); a further £1,500 possible for continued non-compliance."
 ---
 
 Law firm website design is the craft of building a site that wins a worried client's trust in seconds, shows everything the Solicitors Regulation Authority (SRA) requires, and makes getting in touch easy. A good solicitor website answers three questions fast: can this firm handle my problem, can I trust it, and what happens next?
 
-This guide covers what the SRA rules say a site must show, the pages that turn visitors into clients, law firm SEO, the factors that drive cost, and a checklist you can work through with your own site. It is written for firms in England and Wales; Scotland has its own rules, noted below.
+This guide covers what the SRA rules say a site must show, the pages that turn visitors into clients, law firm SEO, the factors that drive cost, and a checklist you can work through with your own site. It is written for firms in England and Wales; Scottish firms have their own rules, covered in the FAQ.
 
 ## What makes good law firm website design?
 
@@ -64,19 +60,19 @@ The fix is structure. Think of the site as a set of answers, one per problem a c
 
 Under the [SRA Transparency Rules](https://www.sra.org.uk/solicitors/standards-regulations/transparency-rules/), an SRA-authorised firm's website must show its SRA number and the SRA digital badge in a prominent place, publish its complaints procedure including how to complain to the Legal Ombudsman and the SRA, and publish price and service information for certain services.
 
-These are not optional extras. The current version of the rules has been in effect since 11 April 2025, and the SRA monitors compliance. Its [year three evaluation](https://www.sra.org.uk/sra/research-publications/year-three-evaluation-sra-transparency-rules/) found that 88% of firms surveyed said they displayed the badge, but only 42% said they were publishing all the required price and service information. That is the gap most firms still need to close.
+These are not optional extras. The current version of the rules has been in effect since 11 April 2025, and the SRA enforces them: in November 2023 it issued its [first fixed penalties](https://www.sra.org.uk/news/news/releases/2023/first-fixed-fines/), £750 each to three firms whose price pages left out key stages and timescales, staff experience or disbursements and VAT, with a further £1,500 possible if they still did not comply. Its [year three evaluation](https://www.sra.org.uk/sra/research-publications/year-three-evaluation-sra-transparency-rules/), published in October 2023, found that 88% of firms surveyed said they displayed the badge, but only 42% of firms offering the listed services said they published all the required price and service information. That is the gap most firms still need to close.
 
 ### SRA number and the digital badge
 
-The digital badge (the SRA calls it the clickable logo on its resource pages) has been mandatory since 25 November 2019. It is not an image you save and upload. It is a snippet of code from the SRA's partner Yoshki, and it only works on web addresses registered to your firm in mySRA. When clicked, it opens an SRA page confirming your firm is regulated and explaining the protections that brings.
+The digital badge (the SRA calls it the clickable logo in its [badge Q&A](https://www.sra.org.uk/solicitors/resources/fees/digital-badge-q-a/)) has been mandatory since 25 November 2019. It is not an image you save and upload. It is a snippet of code from the SRA's partner Yoshki, and it only works on web addresses registered to your firm in mySRA. When clicked, it opens an SRA page confirming your firm is regulated and explaining the protections that brings.
 
 Three practical points catch firms out:
 
 - The badge carries the current date, refreshed by daily checks, so a copied static image is easy to spot.
-- After you add or change a web address in mySRA, allow at least 24 hours before the badge will work.
+- After you add or change a web address in mySRA, allow at least 24 hours before the badge will work (up to 5 working days if you add several websites).
 - You must still state in words that you are regulated by the SRA and give your SRA number.
 
-It is worth the effort. According to the [SRA's badge Q&A](https://www.sra.org.uk/solicitors/resources/transparency/digital-badge/digital-badge-q-a/), an SRA online trial of nearly 2,000 people found that 79% felt more comfortable choosing a provider that displayed a regulator's logo.
+It is worth the effort. The same Q&A reports that an SRA online trial of nearly 2,000 people found that 79% felt more comfortable choosing a provider that displayed a regulator's logo.
 
 ### Complaints procedure
 
@@ -84,19 +80,15 @@ Rule 2 requires your complaints handling procedure on the website, with details 
 
 ### Price and service information
 
-Rule 1 applies if you offer any of these services: residential conveyancing, uncontested probate, immigration applications and tribunal appeals (excluding asylum), summary-only road traffic offences, employment tribunal claims for unfair or wrongful dismissal (for employees and employers), business debt recovery up to £100,000, and licensing applications for business premises.
+Rule 1 applies if you offer any of these services: residential conveyancing, uncontested probate, immigration applications and tribunal appeals (excluding asylum), summary-only road traffic offences, employment tribunal claims for unfair or wrongful dismissal (for employees and employers), business debt recovery up to £100,000, and licensing applications for business premises. The rule does not apply to publicly funded (legal aid) work.
 
-For each one, the page must give the total cost or, where that is not practicable, an average or range; the basis of your charges; the experience and qualifications of the people doing the work and their supervisors; likely disbursements; whether VAT applies and how much; the key stages and likely timescales; and what is not included. The rules say this must be "clear and accessible and in a prominent place". In design terms, that means a proper web page linked from the service page, not a scanned PDF.
+For each one, the page must give the total cost or, where that is not practicable, an average or range; the basis of your charges; the experience and qualifications of the people doing the work and their supervisors; likely disbursements; whether VAT applies and how much; the key stages and likely timescales; and what is not included. The rules say this must be "clear and accessible and in a prominent place". The safest way to meet that is a proper web page linked from the service page; a scanned PDF three clicks deep risks failing it.
 
 ### Publicity and regulation
 
 The [SRA Code of Conduct for Solicitors](https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/) adds broader duties. Paragraph 8.8 requires publicity to be accurate and not misleading, including about charges. Paragraph 8.10 requires you to make clear which services are regulated and by whom. Every headline, review and "success" claim on your site falls under these.
 
-:::note Scotland differs
-The SRA regulates solicitors and most law firms in England and Wales only. Scottish firms follow the Law Society of Scotland's practice rules, and complaints go first to the Scottish Legal Complaints Commission, not the Legal Ombudsman.
-:::
-
-![A diagram of a law firm website footer showing where the SRA badge, SRA number, complaints link and price information link sit.](B04-2 "Most firms meet the SRA's 'prominent place' test with a site-wide footer.")
+![A diagram of a law firm website footer showing where the SRA badge, SRA number, complaints link and price information link sit.](B04-2 "A site-wide footer puts the SRA details on every page.")
 
 ## What should a law firm website include?
 
@@ -108,17 +100,17 @@ Clients search for their problem, not your department name. "Divorce solicitor L
 
 ### People pages that show expertise
 
-Clients instruct a person, not a logo. Each profile should give the solicitor's role, admission year, specialisms, accreditations (such as Law Society accreditation schemes), and a recent photograph. This also serves the SRA rule that price pages name the experience of those doing the work.
+Clients instruct a person, not a logo. Each profile should give the solicitor's role, admission year, specialisms, accreditations (such as Law Society accreditation schemes), and a recent photograph. It also gives you the material for the SRA rule that price pages describe the experience and qualifications of the people doing the work and their supervisors.
 
 ### An enquiry route that works at 9 pm
 
 Legal problems do not keep office hours: the letter from the landlord, the call from the police station, the estate agent chasing a conveyancing quote. Your site should make it easy to leave details at any hour, ask only what you need (name, contact, matter type, a short description), and tell the person exactly when they will hear back. Keep in mind that clients may share sensitive facts in a form, so explain how you use the data in your privacy notice.
 
-This is the work we do at Nirman: [website design](/services/websites/) built around a firm's real practice areas, with the compliance pages, enquiry forms and search foundations in place from day one. [Get a quote](/get-a-quote/).
+This is the kind of site we build at Nirman: [website design](/services/websites/) built around a firm's real practice areas, with the compliance pages, enquiry forms and search foundations in place from day one. [Get a quote](/get-a-quote/).
 
 ### Reviews and evidence of trust
 
-Clients compare firms before choosing. In the same SRA evaluation, 55% of individuals and 60% of small businesses said they compared prices and services first, and 51% of individuals were aware of customer review websites. Show genuine reviews, link to the platform they came from, and never edit them.
+Clients compare firms before choosing. In the same SRA evaluation, 55% of individual clients and 60% of small and medium-sized businesses said they compared prices and services first, and 51% of individuals were aware of customer review websites. Show genuine reviews, link to the platform they came from, and never edit them.
 
 ## How do law firms get more clients from their website?
 
@@ -132,15 +124,19 @@ Most legal searches have a place in them, stated or implied. Google's [Business 
 
 Google says its systems give more weight to experience, expertise, authoritativeness and trust (E-E-A-T) for "Your Money or Your Life" topics, those that could affect someone's financial stability or well-being ([Google Search Central](https://developers.google.com/search/docs/fundamentals/creating-helpful-content)). Legal advice sits squarely in that group. Put a named, qualified author on every guide, date it, review it when the law changes, and link it to the author's profile.
 
+### Structured data helps Google and AI read your firm
+
+Add structured data (schema markup) so search engines and AI tools can read your firm's details without guessing: your firm name, offices, opening hours and phone number, each practice area as a service, each solicitor as a person linked to the firm, and the questions and answers on your guides. It does not guarantee a rich result, but it removes doubt about who you are and what you do.
+
 ### Speed, accessibility and cookies
 
-A site that loads slowly on a mobile phone loses the client before they read a word. Google's Core Web Vitals set clear targets: the main content should load within 2.5 seconds, the page should respond to a tap within 200 milliseconds, and the layout should not jump around. Build to the WCAG 2.2 AA accessibility standard, since clients include older people and people with disabilities. Follow ICO guidance on cookies: get active consent before setting any cookie that is not essential to the service the visitor asked for.
+A site that loads slowly on a mobile phone loses the client before they read a word. Google's Core Web Vitals measure how fast the main content loads, how quickly the page responds to a tap and whether the layout jumps about; aim for a 'good' rating on all three on mobile. Build to the WCAG 2.2 AA accessibility standard, since clients include older people and people with disabilities. Follow the [ICO's guidance on cookies and similar technologies](https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guidance-on-the-use-of-storage-and-access-technologies/): advertising and most tracking cookies still need the visitor's consent before they are set, while the Data (Use and Access) Act 2025 added narrow exceptions, such as some analytics, that still need a simple way to object.
 
 Want to see how your current site measures up? Run it through our [free SEO, AEO and GEO audit](/tools/seo-audit/), which checks speed, structure and how well your pages can be read by Google and AI answers.
 
 ### Follow up every enquiry
 
-A website that produces enquiries nobody answers until next week is a leaky bucket. Agree who replies to each matter type and how fast, send an immediate acknowledgement, and track every enquiry to an outcome. If you already run ads, a well-built landing page per service will make that spend work harder too.
+A website that produces enquiries nobody answers until next week wastes the work that won them. Agree who replies to each matter type and how fast, send an immediate acknowledgement, and track every enquiry to an outcome. If you already run ads, a well-built landing page per service will make that spend work harder too.
 
 ![An illustration of the path from a Google search to a practice area page, an enquiry form and a reply from the firm.](B04-3 "Each step from search to instruction is a place to win or lose a client.")
 
@@ -186,14 +182,14 @@ Plan a law firm website redesign in this order:
 - An enquiry form that says when the client will hear back
 - Genuine reviews, linked to their source
 - Google Business Profile for each office, kept up to date
-- Cookie consent and a clear privacy notice
+- Cookie consent where needed and a clear privacy notice
 - Fast load on mobile and WCAG 2.2 AA accessibility
 
 ![A checklist card listing the twelve items a UK law firm website needs.](B04-4 "Use this list to check your own site before a redesign.")
 
 ## How Nirman can help solicitors and law firms
 
-Nirman designs and builds websites for professional firms that need to be trusted and found. For a law firm, we would build one clear page per practice area, people profiles, price and service pages laid out to meet the SRA Transparency Rules, the badge and complaints pages in place, and a fast, accessible site that works on a phone. Our [SEO service](/services/seo/) then helps those pages rank in Google and appear in AI answers. You can see the sites and search results we have delivered in [our work](/work/).
+Nirman designs and builds websites for businesses that need to be trusted and found. For a law firm, we would build one clear page per practice area, people profiles, price and service pages laid out to meet the SRA Transparency Rules, the badge and complaints pages in place, and a fast, accessible site that works on a phone. Our [SEO service](/services/seo/) then helps those pages rank in Google and appear in AI answers. You can see the sites and search results we have delivered in [our work](/work/).
 
 If enquiries reach you by web form, email, WhatsApp and phone, Nirman CRM brings them into one inbox, sends an instant first reply and reminds your team to follow up. [Book a demo](/nirman-crm/).
 

@@ -23,7 +23,7 @@ faq:
     a: "It is wise to. Patients comparing private treatments want to know the cost before they call, and a clear fee list builds trust. If you show fees, keep them current, say what each fee includes, and separate NHS charge bands from private fees so patients are not misled. The GDC requires practice information to be current, accurate and clear."
 sources:
   - url: "https://www.gdc-uk.org/standards-guidance/standards-and-guidance/gdc-guidance-for-dental-professionals/guidance-on-advertising"
-    supports: "GDC guidance on advertising: standard 1.3.3; the information a practice website must display; GDC numbers and qualifications for each professional; NHS, mixed or private status; regular updates; no skill comparisons; specialist titles; abbreviated memberships; promoted treatments may not be appropriate for every patient and depend on assessment."
+    supports: "GDC guidance on advertising: standard 1.3.3; the information a practice website must display; GDC numbers and qualifications for each professional; NHS, mixed or private status; regular updates; no skill comparisons; specialist titles; abbreviated memberships; treatments promoted on marketing or social media sites must say they may not be appropriate for every patient and depend on assessment."
   - url: "https://www.asa.org.uk/advice-online/dental-general.html"
     supports: "CAP advice for dentists: before and after photos must be genuine and representative with signed and dated proof; whitening claims need evidence; care with the title 'Dr'; Botox is prescription-only and cannot be advertised to the public."
   - url: "https://www.asa.org.uk/news/a-fine-line-the-dos-and-don-ts-of-advertising-botox.html"

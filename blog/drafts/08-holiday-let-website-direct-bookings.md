@@ -70,7 +70,7 @@ A good holiday let website answers every question a guest would otherwise messag
 
 ### A first screen that sells the stay
 
-One strong photo, the property's name, the place ("Three-bedroom barn near Keswick, sleeps six"), and a date picker or a clear "Check availability" button. Guests often browse on a mobile phone, often from a link a friend sent, so the button must be reachable with a thumb.
+One strong photo, the property's name, the place ("Three-bedroom barn near Keswick, sleeps six"), and a date picker or a clear "Check availability" button. Guests often browse on a mobile phone, sometimes from a link a friend sent, so the button must be reachable with a thumb.
 
 ### A page for each property
 
@@ -168,7 +168,9 @@ GOV.UK's guide to [letting out a self-catering holiday home in England](https://
 
 ### Data, cookies and payments
 
-A booking form collects names, addresses and sometimes details of children or disabilities. You need a privacy notice that says what you keep and why, consent before setting advertising and most tracking cookies, and, since the Data (Use and Access) Act 2025, a clear notice and a simple, free way to object for the analytics and display-preference cookies that no longer need consent (see [the ICO's guidance](https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guidance-on-the-use-of-storage-and-access-technologies/)), and a payment provider that handles card details so your site never stores them.
+A booking form collects names, addresses and sometimes details of children or disabilities. You need a privacy notice that says what you keep and why, and a payment provider that handles card details so your site never stores them.
+
+Cookies for advertising and most tracking need consent first. Since the Data (Use and Access) Act 2025, some analytics cookies and cookies that remember display preferences can be set without consent, but only if you tell visitors and give them a simple, free way to object (see [the ICO's guidance](https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guidance-on-the-use-of-storage-and-access-technologies/)).
 
 ## Checklist: what a holiday let website needs
 
