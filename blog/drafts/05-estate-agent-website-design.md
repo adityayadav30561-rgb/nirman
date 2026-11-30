@@ -1,7 +1,7 @@
 ---
 title: "Estate Agent Website Design: How UK Agents Win More Instructions"
 slug: "estate-agent-website-design"
-excerpt: "Good estate agent website design turns local vendors and landlords into valuation requests, which Rightmove and Zoopla do not do for you. It needs a clear valuation journey, area pages, real proof and the details the law requires."
+excerpt: "Good estate agent website design turns local vendors and landlords into valuation requests, which portals do not. It needs a clear valuation journey, area pages, real proof and the details the law requires."
 category: "Estate agents"
 primaryKeyword: "estate agent website design"
 secondaryKeywords: ["estate agent websites UK", "letting agent website design", "local SEO for estate agents", "property portal vs own website", "valuation leads"]
@@ -18,7 +18,7 @@ faq:
   - q: "Do I need separate pages for sales and lettings?"
     a: "Yes. A vendor and a landlord want different things. The vendor asks what their home is worth and how fast you sell. The landlord asks about rent, compliance, tenant checks and management fees. One page trying to answer both will answer neither well, and separate pages let you rank for searches such as \"letting agents in Leeds\" and \"sell my house in Leeds\"."
   - q: "Do the same website rules apply in Scotland, Wales and Northern Ireland?"
-    a: "Not all of them. The duty to publish letting fees applies in England and Wales, the client money certificate rule applies in England, and the rental bidding rules apply in England. Estate agents across the UK must belong to a redress scheme. Letting agents in Scotland must be on the Scottish Letting Agent Register and follow its code of practice, so they should check the Scottish rules before copying an English checklist."
+    a: "Not all of them. The duty to publish letting fees covers England and Wales; the client money certificate and rental bidding rules cover England. Estate agents across the UK must belong to a redress scheme. Letting agents in Scotland must be on the Scottish Letting Agent Register and follow its code of practice, so they should check the Scottish rules before copying an English checklist."
   - q: "Will AI tools such as ChatGPT or Google's AI Overviews mention my agency?"
     a: "They tend to draw on pages that answer a question plainly and come from a source they can trust. Area guides with real local detail, clear service pages, consistent branch details across the web and genuine reviews all help. There is no form to submit and no guarantee, but a thin site with copied area text gives them nothing to quote."
 sources:
@@ -54,7 +54,7 @@ Think about who visits each. A portal visitor is looking for a home and sees you
 
 The portal also owns the relationship. If you stopped paying tomorrow, every enquiry it generated would stop with it. Leads from your own site, by contrast, cost nothing extra each month, sit in your own CRM, and come from people who already know your name.
 
-So the case is not portal *or* website. It is portal for buyers and tenants, website for vendors and landlords. Most agency websites fail because they are built as a second property catalogue, when they should be built to win instructions.
+So the case is not portal *or* website. It is portal for buyers and tenants, website for vendors and landlords. Many agency websites fall short because they are built as a second property catalogue, when they should be built to win instructions.
 
 ## What should an estate agent website include?
 
@@ -64,7 +64,7 @@ An estate agent website should include a valuation request on every page, separa
 
 The valuation button is your most important link. Put it in the header, at the end of every page and on every listing, because the person reading about a sold three-bed semi may own the one next door. Keep the form short: name, phone or email, the property address and whether they want to sell or let. Every extra question loses people.
 
-Make the wording local and specific. "Find out what your Headingley home is worth" earns more clicks than "Contact us". Then tell people what happens next: who will call, when, and that the valuation is free with no obligation to instruct you.
+Make the wording local and specific. "Find out what your Headingley home is worth" tells the reader exactly what they will get; "Contact us" does not. Then tell people what happens next: who will call, when, and that the valuation is free with no obligation to instruct you.
 
 ### Separate paths for vendors and landlords
 
@@ -76,7 +76,7 @@ Your listings should come straight from your CRM through a property feed, so a p
 
 ### Area pages with genuine local knowledge
 
-An area page for each town or neighbourhood you cover is where most agency sites leave easy ground. Write what only a local agent knows: which streets sell fastest, which primary schools families queue for, how the new tram stop changed demand. Add your recent sales there. A page copied from Wikipedia helps no one and ranks for nothing.
+An area page for each town or neighbourhood you cover is where many agency sites leave easy ground. Write what only a local agent knows: which streets sell fastest, which primary schools families queue for, how the new tram stop changed demand. Add your recent sales there. A page copied from Wikipedia helps no one and ranks for nothing.
 
 ### Proof and people
 
@@ -150,9 +150,9 @@ If you want to see where your current site stands, our [free SEO audit](/tools/s
 
 ![A diagram showing a homeowner's local search leading to a branch profile, an area page and a valuation request, with a portal listing on a separate path for buyers.](B05-3 "Portals serve buyers and tenants; your own site serves vendors and landlords.")
 
-## How much does an estate agent website cost?
+## How much does estate agent website design cost?
 
-The cost of an estate agent website depends on whether you use a template or a custom design, how many branches and area pages you need, which CRM the property feed connects to, how much content is written for you, and the ongoing hosting, support and SEO work. A multi-branch site with lettings and sales costs more than a single-office template.
+The cost of estate agent website design depends on whether you choose a template or a custom design, how many branches and area pages you need, which CRM the property feed connects to, who writes the content, and the ongoing hosting and support. A multi-branch sales and lettings site costs more than a one-office template.
 
 The main factors to compare when you get quotes:
 
@@ -181,8 +181,8 @@ Ask every supplier the same questions so you compare like with like, and be wary
 
 ## How Nirman can help estate and letting agents
 
-For an agency, we would build a fast website around the valuation request: vendor and landlord pages, a page for each area and branch, listings fed from your CRM, and a compliance block that keeps your fees, redress and CMP details in place. For a sense of how we build around enquiries, see the site we made for [AshVille Homes](/work/websites/ashville-homes/), four pool villas in North Goa, where each villa has its own page and every page leads to an enquiry, and the rest of [our website work](/work/websites/). We also run [local SEO](/services/seo/) for the pages that need to rank.
+For an agency, we would build a fast website around the valuation request: vendor and landlord pages, a page for each area and branch, listings fed from your CRM, and a compliance block that keeps your fees, redress and CMP details in place. To see how we build around enquiries, look at the site we made for [AshVille Homes](/work/websites/ashville-homes/), four pool villas in North Goa, where every page leads to an enquiry, and the rest of [our website work](/work/websites/). We also run [local SEO](/services/seo/).
 
 Start with the [free SEO audit](/tools/seo-audit/) to see how your current site performs, then [Get a quote](/get-a-quote/).
 
-Valuation requests are only worth something if someone answers them quickly. [Nirman CRM](/nirman-crm/) puts website forms, WhatsApp, email and calls into one inbox, sends an instant first reply and reminds your team to follow up. [Book a demo](/nirman-crm/).
+A valuation request is only worth something if someone answers it quickly. [Nirman CRM](/nirman-crm/) puts website forms, WhatsApp, email and calls into one inbox, sends an instant first reply and reminds your team to follow up. [Book a demo](/nirman-crm/).

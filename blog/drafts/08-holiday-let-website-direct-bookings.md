@@ -88,7 +88,7 @@ A map is not enough. List travel times: "Eight minutes' drive to Bamburgh beach,
 
 ### Reviews, house rules and accessibility
 
-Show guest reviews close to the booking button, and spell out the cancellation policy, check-in times and house rules. For accessibility, VisitEngland publishes free questionnaires for self-catering and serviced accommodation that help you list the features disabled guests look for, such as step-free access and shower types, in an accessibility section on your website.
+Show guest reviews close to the booking button, and spell out the cancellation policy, check-in times and house rules. For accessibility, VisitEngland publishes free questionnaires for self-catering and serviced accommodation that help you list the features disabled guests look for in an accessibility section on your website.
 
 This is the work we do at Nirman: we [design and build websites](/services/websites/) around how guests decide and book. [Get a quote](/get-a-quote/).
 
@@ -101,8 +101,8 @@ Get direct bookings by making your website easy to find, easy to trust and easie
 3. **Take payment securely on your own site.** Use a booking system or payment provider that handles card details for you, with clear deposit and balance dates.
 4. **Give a reason to book direct.** A better rate, a free late checkout or a welcome hamper, stated next to the booking button. Keep this on your own site and in your own emails, not on the platforms.
 5. **Collect email addresses from direct guests properly.** The ICO's "soft opt-in" rule lets you email your own previous customers about similar stays, as long as you offered a way to opt out when you took their details and in every message.
-6. **Reply fast.** A family comparing three cottages for half-term will book the first one that answers. An inbox that sends an instant first reply and reminds you to follow up turns more enquiries into bookings.
-7. **Publish pages people search for.** "Dog-friendly cottage in the Peak District" or "holiday let near Cheltenham racecourse" are real searches; a useful page on each brings guests who have never heard of you.
+6. **Reply fast.** A family comparing three cottages for half-term often books the first one that answers. An inbox that sends an instant first reply and reminds you to follow up turns more enquiries into bookings.
+7. **Publish pages people search for.** "Dog-friendly cottage in the Peak District" and "holiday let near Cheltenham racecourse" are the kind of searches guests make; a useful page on each brings guests who have never heard of you.
 
 ## What changes for hotel, B&B and guest house websites?
 

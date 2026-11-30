@@ -16,7 +16,7 @@ faq:
   - q: "Can an aesthetics clinic mention Botox anywhere on its website?"
     a: "Not on the homepage, in logos, testimonials, hover text or sponsored ads, says the ASA. Clinic websites may give balanced, factual information about a prescription-only treatment, but only as a possible option after a consultation, on inner pages. Lead with the consultation, for example \"a consultation for the treatment of lines and wrinkles\", and let the prescriber decide on treatment face to face."
   - q: "Is Wix or Squarespace good enough for a salon website?"
-    a: "They can be, for a new salon with a short menu that needs a simple site quickly. The limits show later: slower pages on mobile, less control over how each treatment page is built for search, and templates that look like many other salons. A custom site makes sense once you rely on Google for new clients or run more than one location."
+    a: "They can be, for a new salon with a short menu that needs a simple site quickly. The limits show later: pages that can be slow on mobile, less control over how each treatment page is built for search, and templates that look like many other salons. A custom site makes sense once you rely on Google for new clients or run more than one location."
   - q: "Do I need a separate website for each salon location?"
     a: "No. One website with a page for each location is usually stronger, because every page adds to the same domain's reputation with Google. Give each location its own page with its address, phone number, opening hours, team, parking notes and booking link, and link each Google Business Profile to its own location page rather than the homepage."
   - q: "Which booking system should a salon website use?"
@@ -76,7 +76,7 @@ Put a "Book now" button in the header of every page and repeat it under each tre
 
 ### Photos of your own work
 
-Clients book on what they see. Use your own photographs of finished work in good daylight, your real treatment rooms and your real team. A stock model with a towel on her head tells a client nothing about you. Hair salons should show colour work above all, because colour is what clients compare. Aesthetics clinics have stricter rules on photos, covered below.
+Clients book on what they see. Use your own photographs of finished work in good daylight, your real treatment rooms and your real team. A stock model with a towel on her head tells a client nothing about you. Good hair salon website design puts colour work up front, because colour is where clients most want proof. Aesthetics clinics have stricter rules on photos, covered below.
 
 ### The people, their training and your reviews
 
@@ -108,7 +108,7 @@ Each trade bends this a little. A hair salon needs the tool to handle long colou
 
 ## What are the advertising rules for aesthetics clinic websites?
 
-Botulinum toxin, sold as Botox, Azzalure and other brands, is a prescription-only medicine, and CAP Code rule 12.12 bars advertising it to the public. That includes your website. You may promote a consultation for lines and wrinkles, but not the medicine by name or by hint, and you must not aim any cosmetic treatment at under-18s.
+Botulinum toxin, sold as Botox, Azzalure and other brands, is a prescription-only medicine, and CAP Code rule 12.12 bars advertising it to the public. That includes your website. You may promote a consultation for lines and wrinkles, but not the medicine by name or by hint, and no ad for a cosmetic treatment may be aimed at under-18s.
 
 The rules come from the Advertising Standards Authority (ASA) and the Committee of Advertising Practice (CAP), which writes the code. They apply to websites, social media posts, paid ads and influencers. An aesthetics clinic website design that ignores them can be the subject of an upheld ASA ruling, published with the clinic's name.
 
@@ -126,9 +126,9 @@ Hints count. In December 2024 the ASA upheld a complaint against Valterous Ltd: 
 
 ### What you can do
 
-Lead with the consultation. The ASA says a phrase such as "a consultation for the treatment of lines and wrinkles" is likely to be acceptable. Inner pages may give balanced, factual information about treatment options, but only as possible outcomes of that consultation. Fillers are not prescription-only medicines, and the ASA says clinics may advertise them as "cosmetic fillers" or "injected fillers".
+Lead with the consultation. The ASA says a phrase such as "a consultation for the treatment of lines and wrinkles" is likely to be acceptable. Inner pages may give balanced, factual information about treatment options, but only as possible outcomes of that consultation. Dermal fillers are not prescription-only medicines, and the ASA says clinics may advertise them as "cosmetic fillers" or "injected fillers".
 
-For every other cosmetic procedure, the ASA's note on [cosmetic interventions and the CAP Code](https://www.asa.org.uk/news/cosmetic-interventions-and-the-cap-code.html) says before-and-after images must reflect genuine results, and retouching must not improve the treated area. Since 25 May 2022, CAP rule 12.25 has said that [ads for cosmetic interventions must not be directed at under-18s](https://www.asa.org.uk/news/new-targeting-rules-for-cosmetic-interventions-advertising-come-into-force-today.html), so keep teenagers out of your imagery and your targeting.
+For every other cosmetic procedure, the ASA's note on cosmetic interventions and the CAP Code says before-and-after images must reflect genuine results, and retouching must not improve the treated area. Since 25 May 2022, CAP rule 12.25 has said that [ads for cosmetic interventions must not be directed at under-18s](https://www.asa.org.uk/news/new-targeting-rules-for-cosmetic-interventions-advertising-come-into-force-today.html), so keep teenagers out of your imagery and your targeting.
 
 :::note Check before you publish
 The CAP Copy Advice team gives free advice on standard enquiries about non-broadcast ads, including web pages. For a new clinic site, it is worth asking before launch.
@@ -136,9 +136,9 @@ The CAP Copy Advice team gives free advice on standard enquiries about non-broad
 
 ### Rules that are coming
 
-On 21 October 2026 the Department of Health and Social Care [opened a consultation](https://www.gov.uk/government/consultations/restrictions-on-the-performance-of-high-risk-cosmetic-and-wellbeing-procedures-in-england) on high-risk cosmetic procedures in England. It closes on 13 January 2027. The proposals would allow procedures such as non-resorbable facial fillers, deep chemical peels, PRP and specified high-risk laser treatments only by doctors, dentists and independent prescribing nurses, midwives and pharmacists, in providers registered with the Care Quality Commission (CQC), for clients aged 18 and over. A local authority licensing scheme for lower-risk treatments is to follow.
+On 21 October 2026 the Department of Health and Social Care [opened a consultation](https://www.gov.uk/government/consultations/restrictions-on-the-performance-of-high-risk-cosmetic-and-wellbeing-procedures-in-england) on high-risk cosmetic procedures in England. It closes on 13 January 2027. The proposals would allow procedures such as non-resorbable facial fillers, deep chemical peels, PRP and specified high-risk laser treatments only by doctors, dentists and independent prescribing nurses, midwives and pharmacists, at providers registered with the Care Quality Commission (CQC), for clients aged 18 and over. A local authority licensing scheme for lower-risk treatments is to follow.
 
-Your website can get ahead of this. Name each practitioner, state their profession and regulator (the GMC, NMC, GDC or General Pharmaceutical Council), and show the clinic's CQC registration where you hold one. Clients look for that reassurance already.
+Your website can get ahead of this. Name each practitioner, state their profession and regulator (the GMC, NMC, GDC or General Pharmaceutical Council), and show the clinic's CQC registration where you hold one.
 
 ![A nurse prescriber in a calm UK clinic room talks a client through a consultation at a desk, with a tablet between them.](B09-3 "Aesthetics clinics promote the consultation, not the medicine.")
 
@@ -152,7 +152,7 @@ Cookies are the other half. The ICO's guidance says you must tell visitors about
 
 ## Beauty salon SEO: how do clients find you on Google?
 
-Most new clients find a salon through Google's local results and Maps. Google says these are based mainly on [relevance, distance and prominence](https://support.google.com/business/answer/7091?hl=en-GB), meaning how well known a business is. You cannot move your shop, but you can improve the other two with a complete Business Profile, a page for each treatment, steady reviews and a fast site.
+Many new clients find a salon through Google's local results and Maps. Google says these are based mainly on [relevance, distance and prominence](https://support.google.com/business/answer/7091?hl=en-GB), meaning how well known a business is. You cannot move your shop, but you can improve the other two with a complete Business Profile, a page for each treatment, steady reviews and a fast site.
 
 ### Your Google Business Profile
 
@@ -189,7 +189,7 @@ The factors that move the figure most:
 - SEO after launch: treatment pages, reviews and content built month by month.
 - Hosting, security updates and who makes changes when your menu changes.
 
-## Checklist: what a beauty salon website needs
+## Checklist: beauty salon website design essentials
 
 - A "Book now" button in the header of every page.
 - A treatment menu with plain names, durations and prices.

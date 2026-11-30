@@ -10,7 +10,7 @@ seoDescription: "Restaurant website design for UK owners: what to put on the sit
 mainImage: { id: "B07-1", alt: "A diner in a UK high street restaurant checks the menu on a mobile phone before booking a table." }
 faq:
   - q: "Should my restaurant menu be a PDF?"
-    a: "Publish the menu as text on a web page and offer a PDF only as an extra for printing. Text loads faster on mobile data, can be read by screen readers, is easy to update when a dish changes, and gives Google words to match against searches such as \"vegan curry near me\". A photo or scan of a menu is much harder for search engines and screen readers to use."
+    a: "Publish the menu as text on a web page and offer a PDF only as an extra for printing. Text loads faster, works with screen readers, is easy to update, and gives Google words to match against searches such as \"vegan curry near me\". A photo or scan of a menu is much harder for search engines and screen readers to use."
   - q: "Can I take orders on my own website and stay on Deliveroo or Just Eat?"
     a: "Yes. Many restaurants use the apps to reach new customers and their own site for regulars. Add your own ordering link to your Google Business Profile and mark it as preferred, print the web address on bags and menus, and give a reason to order direct, such as a collection discount. Check your app contract for any terms on pricing."
   - q: "Do I have to show my food hygiene rating on my website?"
