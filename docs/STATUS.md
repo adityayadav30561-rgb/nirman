@@ -106,6 +106,17 @@ WhatsApp number and social profiles (hidden until given); legal review of
 the two legal pages. Not set
 yet on Vercel: `SANITY_REVALIDATE_SECRET` and the Sanity webhook.
 
+**UK industry blog series (started 2026-11-30, user request):** 10 UK
+industries, 5 articles each (50); round 1 is one article per industry. Plan
+and rules: `blog/KEYWORDS.md`, `blog/BRIEF.md`. Pipeline: writer agent
+drafts `blog/drafts/NN-*.md` + image prompts `blog/images/NN-*.md`;
+reviewer agent (SEO) writes `blog/reviews/NN-*.md`, must say
+"Verdict: PASS" (85+/100, no rule breaks); writer applies changes; then the
+user generates the images (prompts in `blog/images/`), Claude saves them as
+`blog/assets/BNN-k.jpg` and publishes with `tools/blog/sanity_import.py`
+(needs a Sanity Editor token in `SANITY_WRITE_TOKEN`, never committed).
+**Now:** all 10 drafts written; reviews in progress.
+
 **Blog on Sanity, connected (2026-11-11)** to the user's project
 `iymga1c7`. **First article published (2026-11-11)**, "How to Choose an SEO
 Company for UK Photography Websites"; it was hidden because blog data was
