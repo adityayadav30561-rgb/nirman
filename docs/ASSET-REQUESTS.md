@@ -20,7 +20,7 @@ and updates the row below.
 | ID | Section | What | Status | File in the repo |
 |---|---|---|---|---|
 | A05-1 | 05 Nirman CRM | Sheet of 6 3D-style cartoon avatars (optional upgrade) | requested | |
-| B01-1 to B10-3 | Blog round 1 | 33 images for the 10 UK industry articles (banners and body images); prompts in `blog/IMAGE-PROMPTS.md` | requested | `blog/assets/` |
+| B01-1 to B10-3 | Blog round 1 | 33 images for the 10 UK industry articles (banners and body images); prompts in `blog/IMAGE-PROMPTS.md` | used (30); B06-3, B07-1, B07-2 requested | `blog/assets/` |
 
 Status values: `requested` (prompt written, waiting for the user),
 `received` (file sent, not yet processed), `used` (in the site),
