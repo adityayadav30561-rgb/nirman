@@ -302,3 +302,29 @@ R2-3. Restore the cookie advice, with no legal claim and no link needed:
 2. Front matter `supports` for the Google policy URL contains a working note
    ("front matter only; no spare body link slot"). Drop the bracket so only the
    fact remains, in case `sources` is ever shown.
+
+---
+
+## Round 3 (2026-11-30)
+
+Checked only the Round 2 edits, plus the sanity check.
+
+- Sanity check: 2,368 words, 6 FAQs, images B03-1 to B03-3, no PROBLEM lines
+  (missing image files expected). No em dashes.
+- R2-1 (line 57): now "A slow page loses patients before it has even loaded."
+  **Done.**
+- R2-2 (line 84): now scoped to marketing or social media sites, same GDC URL,
+  and treatment pages framed as good practice. **Done.**
+- R2-3 (lines 159 and 193): cookie banner advice restored in the forms list and
+  the checklist (still 12 items). **Done.**
+- Optional edits: line 61 now ends "Older patients and anxious ones gain most.";
+  the Google policy `supports` note no longer has the working note. **Done.**
+- Body external links unchanged at 8; no new claims introduced.
+
+Score: 91 / 100 (coverage 23 / 25 with cookies restored; other lines as Round 2).
+
+Verdict: PASS
+
+Small point that does not block the pass: the GDC `supports` text in the front
+matter still says "promoted treatments may not be appropriate"; it could read
+"treatments promoted on marketing or social media sites" to match the body.
