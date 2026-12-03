@@ -9,7 +9,7 @@ export const site = {
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.nirmandigital.com", // live since 2026-11-11
   email: "contact@nirmandigital.com", // user, 2026-11-11; receives every form
   /** Calling numbers, in order (user, 2026-11-12). The first is also the WhatsApp number. */
-  phones: ["+91 88583 49017", "+91 79052 04380"] as readonly string[],
+  phones: ["+91 88583 49017"] as readonly string[],
   whatsapp: "918858349017", // digits only, for wa.me links; same number as the phone (user, 2026-11-11). Empty hides the WhatsApp row on Contact
   address: "India", // placeholder: the full office address comes from the client
   copyrightYear: 2026,

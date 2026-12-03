@@ -5,6 +5,7 @@ from the client are in `docs/handoff.md` §1 and are not repeated here.
 
 | Date | Decision | Why |
 |---|---|---|
+| 2026-12-03 | Second calling number +91 79052 04380 (Ankit's) removed; the site lists only +91 88583 49017 for calls and WhatsApp | User request |
 | 2026-12-03 | Cookie banner and Consent Mode removed: Google Analytics measures every visitor from the first page; privacy policy says so and points to browser settings and Google's opt-out | User: "i want to track all the users" (with the banner, visitors who did not accept were not in GA4 reports) |
 | 2026-11-30 | App development is its own service and page (`/services/apps/`), built around the real screens of our three apps in code-built iPhone and Android frames; custom software no longer covers mobile apps (its tile is now customer portals) | User request; page design (hero variant A, 62/70) by Claude, `docs/sections/p1b-apps.md` |
 | 2026-11-30 | 7 Seas Matrix and Fresh Light Photography removed from the work pages; their old addresses redirect to the SEO projects list | User request; redirects by Claude so old links and search results do not 404 |

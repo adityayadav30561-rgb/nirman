@@ -49,6 +49,9 @@ the end of every session. Keep it under about 60 lines. Older history:
 
 ## Next task
 
+**2026-12-03:** second number +91 79052 04380 (Ankit's) removed; only
++91 88583 49017 is listed.
+
 **2026-12-03:** tracking check: GA4 (G-FKKC6CYK4V in GTM-5H9HWP85) only
 counted visitors who clicked Accept. Cookie banner removed at the user's
 request; every visitor is now measured. GTM-5PBWGV8Z is published empty
