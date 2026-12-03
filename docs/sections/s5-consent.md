@@ -32,3 +32,9 @@ choice sends the update and hides the banner; the next page load starts
 from the saved choice; the footer link reopens it with the saved switches;
 "Only necessary" sends denied. 375 wide: no horizontal scroll. Not shown in
 the editor. The privacy policy describes all of this.
+
+## Removed (2026-12-03)
+
+The user asked to measure every visitor. The banner, `cookie-consent.tsx`, the
+footer Cookie settings link and the Consent Mode default are gone; GTM loads
+plainly from `app/layout.tsx`. Privacy policy updated the same day.

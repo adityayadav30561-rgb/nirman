@@ -49,6 +49,12 @@ the end of every session. Keep it under about 60 lines. Older history:
 
 ## Next task
 
+**2026-12-03:** tracking check: GA4 (G-FKKC6CYK4V in GTM-5H9HWP85) only
+counted visitors who clicked Accept. Cookie banner removed at the user's
+request; every visitor is now measured. GTM-5PBWGV8Z is published empty
+(no tags): ask the user who owns it. Search Console side (verification
+meta, robots, sitemap of 61 URLs on www) checked fine.
+
 **2026-11-30 (later):** new App development page `/services/apps/`
 (`docs/sections/p1b-apps.md`), fifth service in menus, footer, hub, About,
 quote bar; mobile apps removed from custom software. Verified at 1440 and

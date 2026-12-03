@@ -12,7 +12,7 @@ import { site } from "@/content/site";
 export type LegalSection = { id: string; title: string; text: (string | string[])[] };
 export type LegalDoc = { slug: "privacy-policy" | "terms"; title: string; description: string; updated: string; intro: string; sections: LegalSection[] };
 
-const UPDATED = "2026-11-11";
+const UPDATED = "2026-12-03";
 
 export const privacy: LegalDoc = {
   slug: "privacy-policy",
@@ -37,7 +37,7 @@ export const privacy: LegalDoc = {
         ["Your name, email address and phone number", "Your business name and website address, if you give them", "What you tell us about your project, timeline and needs"],
         "The free SEO audit. When you run an audit we read the public pages of the website address you enter (the page, its robots.txt and its sitemap) and send that address to Google's PageSpeed Insights service to measure its speed. To download the PDF report you give us your email address and phone number, and optionally your name; we receive these together with the address audited and its score.",
         "Information collected automatically. Like most websites, the servers that deliver this site record basic technical details of each visit, such as the IP address, browser and device type, the pages requested and the time. We use these records to keep the site secure and working.",
-        "Cookies and measurement. This site uses Google Tag Manager to load measurement tools such as Google Analytics. With your agreement these tools set cookies and record how the site is used (for example which pages are viewed, roughly where visitors are and what device they use) so that we can understand and improve it. Nothing of this kind is stored until you choose in the cookie banner; you can accept everything, only what is necessary, or pick analytics and marketing separately. Your choice is remembered in your browser for six months and you can change it at any time with the Cookie settings link at the bottom of every page.",
+        "Cookies and measurement. This site uses Google Tag Manager to load Google Analytics, which sets cookies and records how the site is used (for example which pages are viewed, roughly where visitors are and what device they use) so that we can understand and improve it. We do not use this to identify you personally. You can block or delete these cookies in your browser settings at any time, or stop Google Analytics everywhere with Google's opt-out browser add-on (tools.google.com/dlpage/gaoptout); the site keeps working without them.",
       ],
     },
     {
